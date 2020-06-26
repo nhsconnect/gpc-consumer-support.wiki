@@ -7,7 +7,7 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 * [Hazard log - draft](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP_Connect_Hazard_Log-Consumers_v0.6.xlsx) (Excel spreadsheet)
 
-* [Clinical safety principles](https://github.com/mijohitch/crafty-satsuma/blob/master/pages/clinical_safety/designprinciples_clinical_safety_principles.md)
+* [Clinical safety principles](https://developer.nhs.uk/apis/gpconnect-1-2-7/designprinciples_clinical_safety_principles.html) (v.1-2-7 specification page)
 
 
 
