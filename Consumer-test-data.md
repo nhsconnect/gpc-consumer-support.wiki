@@ -39,5 +39,5 @@ Furosemide 40mg tablets
 Magic Tincture
 Medication and medical devices
 
-Medications template
+[Medications template](https://github.com/nhsconnect/gpc-consumer-support/wiki/Medications-template)Medications template
 
