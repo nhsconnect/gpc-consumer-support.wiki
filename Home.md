@@ -18,7 +18,7 @@ Welcome to the GP Connect Consumer Support Hub - a repository of technical infor
 
 ## Consumer test data
 
-[Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
+* [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
 
 ***
 
