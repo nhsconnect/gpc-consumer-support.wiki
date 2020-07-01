@@ -2,8 +2,6 @@
 
 The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is designed to reflect a variety of data statuses and permutation rather than to be clinically correct. The test data is intended to expose features of the FHIR resources so as to support technical and clinical testing of consumer systems prior to and during assurance. The test data will evolve with changes in the specification or additional scenarios identified to support testing. It is not intended to cover every data permutation but to provide a useful, cross-section of common cases. Some scenarios may be specific to some providers but not all.
 
-## Consumer test data
-
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) (Draft - Excel spreadsheet)
 
 This page lists the medication included in the test data and describes the some of the features the record is provided to demonstrate. The full details of each record can be seen in the supporting [Medications consumer test data spreadsheet](https://github.com/mijohitch/crafty-satsuma/blob/master/pages/clinical_safety/Medications%20consumer%20test%20data%20v0.1.xlsx), which has the data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
