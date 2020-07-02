@@ -10,4 +10,8 @@ Welcome to the GP Connect Consumer Support Hub - a repository of technical infor
 
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
 
+* [Medications template](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
+
+
+
 
