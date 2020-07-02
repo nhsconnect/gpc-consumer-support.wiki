@@ -4,5 +4,4 @@
 
 **[Hazard log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Hazard-log)**
 
-**[New page](https://github.com/nhsconnect/gpc-consumer-support/wiki/New-page)**
 
