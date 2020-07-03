@@ -4,4 +4,4 @@
 
 **[Hazard log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Hazard-log)**
 
-
+**[INT setup](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)**
