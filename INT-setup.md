@@ -1,14 +1,11 @@
-# Heading 1 dfkdfldlkjf
+# INT Set Up 
 
-## dsdsdsds
 
-**dogs** and _cats_
+This is a step by step guide to getting access to the INT environment to complete GP Connect testing.
 
-[Medications template](https://github.com/nhsconnect/gpc-consumer-support/wiki/Medications-template)
+[INT Set Up Guide](https://github.com/nhsconnect/gpc-consumer-support/wiki/Medications-template)
 
-* 
-* 
-1. 
+
 
 
 
