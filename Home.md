@@ -2,7 +2,9 @@
 
 ... Under construction ...
 
-Welcome to the GP Connect Consumer Support Hub - a repository of technical information to help developers of applications using GP Connect FHIR® APIs. The information here is provided in addition to the GP Connect [specifications](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers) and [website](https://digital.nhs.uk/services/gp-connect).
+Welcome to the GP Connect Consumer Support Hub 
+
+This a repository of information to support consuming suppliers through their assurance against the GP Connect FHIR® APIs. This information is designed for consumers who have had their use case approved and are pursuing assurance against the GP Connect capabilities. The information here is provided in addition to the GP Connect [specifications](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers) and [website](https://digital.nhs.uk/services/gp-connect).
 
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
 
