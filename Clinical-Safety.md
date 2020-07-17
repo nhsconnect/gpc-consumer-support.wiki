@@ -1,7 +1,7 @@
 ###  Clinical Safety Guidance
 
-* [Guide for Access Record HTML and Appointments]
-* [Guide for Access Record Structured]
+* [Guide for Access Record HTML and Appointments](https://github.com/nhsconnect/gpc-consumer-support/blob/master/Clinical%20Safety%20Officer%20Guidance%20for%20GP%20Connect%20V0.6%20HTMLAM.pdf)
+* [Guide for Access Record Structured](https://github.com/nhsconnect/gpc-consumer-support/blob/master/Clinical%20Safety%20Officer%20Guidance%20for%20GP%20Connect%20V0.6%20Structured.pdf)
 
 
 ### Clinical Safety Principals
