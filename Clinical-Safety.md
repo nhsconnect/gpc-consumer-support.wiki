@@ -1,6 +1,7 @@
 ###  Clinical Safety Guidance
 
-
+* [Guide for Access Record HTML and Appointments]
+* [Guide for Access Record Structured]
 
 
 ### Clinical Safety Principals
