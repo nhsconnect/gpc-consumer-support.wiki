@@ -16,6 +16,5 @@ This a repository of information to support consuming suppliers through their as
 
 * [Clinical Safety](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety)
 
-* [Clinical safety principles](https://developer.nhs.uk/apis/gpconnect-1-2-7/designprinciples_clinical_safety_principles.html) (v.1-2-7 specification page)
 
 
