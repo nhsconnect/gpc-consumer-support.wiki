@@ -1,5 +1,3 @@
-# INT Set Up 
-
 
 This is a step by step guide to getting access to the INT environment to complete GP Connect testing.
 
