@@ -8,6 +8,10 @@ This a repository of information to support consuming suppliers through their as
 
 * [Assurance Process Overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview)
 
+* [Consumer Onboarding Guide](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Onboarding-Guide)
+
+* [SCAL - Supplier Conformance Assessment List](https://github.com/nhsconnect/gpc-consumer-support/wiki/SCAL--Supplier-Conformance-Assessment-List)
+
 * [INT setup](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
@@ -16,7 +20,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [Clinical Safety](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety)
 
-* [Consumer Onboarding Guide](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Onboarding-Guide)
+
 
 
 
