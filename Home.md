@@ -10,7 +10,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [Consumer Onboarding Guide](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Onboarding-Guide)
 
-* [SCAL - Supplier Conformance Assessment List](https://github.com/nhsconnect/gpc-consumer-support/wiki/SCAL--Supplier-Conformance-Assessment-List)
+* [SCAL - Supplier Conformance Assessment List](https://github.com/nhsconnect/gpc-consumer-support/wiki/SCAL---Supplier-Conformance-Assessment-List)
 
 * [INT setup](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
