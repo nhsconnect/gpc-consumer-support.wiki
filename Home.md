@@ -24,7 +24,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [Clinical Safety](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety)
 
-* [Service Support]
+* [Service Support](https://github.com/nhsconnect/gpc-consumer-support/wiki/Service-Support)
 
 
 
