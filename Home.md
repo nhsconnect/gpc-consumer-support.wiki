@@ -12,6 +12,8 @@ This a repository of information to support consuming suppliers through their as
 
 * [SCAL - Supplier Conformance Assessment List](https://github.com/nhsconnect/gpc-consumer-support/wiki/SCAL---Supplier-Conformance-Assessment-List)
 
+* [DPIA - Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/wiki/DPIA---Data Protection Impact Assessment)
+
 * [INT setup](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
