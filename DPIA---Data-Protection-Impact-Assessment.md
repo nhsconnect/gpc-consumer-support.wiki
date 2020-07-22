@@ -1,2 +1,4 @@
 # DPIA - Data Protection Impact Assessment
 This Data Protection Impact Assessment (DPIA) has been undertaken during the development of the GP Connect service to enable NHS Digital to systematically identify and minimise the privacy and data protection risks of the introduction of this new service. Organisations who use GP Connect and consumers who have developed a system that incorporates GP Connect capabilities should use this document to understand NHS Digital’s and their responsibilities as a Controller or Processor as part of GP Connect. 
+
+[DPIA](https://github.com/nhsconnect/gpc-consumer-support/blob/master/Data%20Protection%20Impact%20Assessment%20%20-%20%20IAR0000767%20GP%20Connect%20externally%20facing%201.0.pdf)
