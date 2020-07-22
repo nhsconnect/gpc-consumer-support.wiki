@@ -20,7 +20,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
 
-* [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Hazard-log)
+* [Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Hazard-log)
 
 * [Clinical Safety](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety)
 
