@@ -1,3 +1,0 @@
-# Discovery Pack
-
-## Service Model
