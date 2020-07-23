@@ -26,6 +26,8 @@ This a repository of information to support consuming suppliers through their as
 
 * [Service Support](https://github.com/nhsconnect/gpc-consumer-support/wiki/Service-Support)
 
+* [FAQ's](https://github.com/nhsconnect/gpc-consumer-support/wiki/FAQ's)
+
 
 
 
