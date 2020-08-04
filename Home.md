@@ -16,7 +16,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [Connection Agreement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Connection-Agreement)
 
-* [Demonstrator] (https://github.com/nhsconnect/gpc-consumer-support/wiki/Demonstrator)
+* [Demonstrator](https://github.com/nhsconnect/gpc-consumer-support/wiki/Demonstrator)
 
 * [INT setup](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
