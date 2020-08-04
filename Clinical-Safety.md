@@ -10,3 +10,4 @@ These documents provide guidance questions for Clinical Safety Officers to use w
 [Clinical Safety Principals](https://developer.nhs.uk/apis/gpconnect-1-2-7/designprinciples_clinical_safety_principles.html) (v.1-2-7 specification page)
 
 ### Hazard Log
+This hazard log identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system. Consumers should consider whether any of the hazards could apply to their system and the way users are going to use the system. If necessary, the consumer should take mitigating action to ensure the consumer is safe.
