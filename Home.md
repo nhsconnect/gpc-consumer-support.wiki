@@ -22,7 +22,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Hazard-log)
 
-* [Clinical Safety](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety)
+* [Clinical Safety and Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety)
 
 * [Service Support](https://github.com/nhsconnect/gpc-consumer-support/wiki/Service-Support)
 
