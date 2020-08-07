@@ -3,4 +3,3 @@ There is a maximum of four gates of testing that you will be required to complet
 
 ### Process Overview 
 
-![Process Overview](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Assurance%20process%20as%20picture.jpg)
