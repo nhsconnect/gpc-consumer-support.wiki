@@ -23,7 +23,10 @@ All medications were recorded as VMP unless otherwise stated.
 * [Timolol 0.25% eye drops](https://github.com/nhsconnect/gpc-consumer-support/wiki/Timolol-0.25%25-eye-drops)
 
 ## **Interoperability Test Data**
-
+The interoperability test data will be used to test your consumer system against all of the requirements in the SCAL.
+The data can be found  [Test Data](https://github.com/nhsconnect/gpconnect-provider-testing/tree/master/Data).  Please choose the correct test data according to the specification you have developed against by using the dropdown box labelled master in the left hand side of the screen.  Once you have selected the correct specification please use the following two documents to obtain your data:
+* Test Suite Prerequisites.xlsx
+* NHSNoMap.csv 
 
 
 
