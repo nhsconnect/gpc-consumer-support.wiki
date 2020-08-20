@@ -6,7 +6,7 @@ This is a step by step guide to getting access to the INT environment to complet
 
 ## Path to Live Test/Assurance Environments
 
-The link below directs you to the Environments page for NHS Digital
+The link below directs you to the Environments page for NHS Digital.
 
 [Path to Live Test Assurance Environments](https://digital.nhs.uk/services/path-to-live-environments/integration-environment)
 
