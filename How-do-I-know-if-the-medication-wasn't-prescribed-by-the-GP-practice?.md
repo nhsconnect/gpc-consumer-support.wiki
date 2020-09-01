@@ -1,3 +1,15 @@
+## Clinical relevance
+
+## Associated hazard
+
+## Overview of how GP Connect supports this
+
+## GP Connect data items
+
+## GP Connect test data examples
+
+## Related items
+
 Sometimes GPs need to record information about medication that was prescribed elsewhere, for example by a hospital or bought over the counter in a pharmacy. These types of records are highlighted in GP Connect using the prescribingAgency extension to the MedicationStatement resource. Depending on your use case it may be necessary to indicate the origin of these medications to the end user of your system. 
 
 Related data items
