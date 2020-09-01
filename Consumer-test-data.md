@@ -14,7 +14,7 @@ How do I find out if a patient has taken a med before? Were there any issues?
 
 How should I handle stopped/discontinued medication? 
 
-How do I know if the med wasn't prescribed by the GP practice? 
+[[How do I know if the medication wasn't prescribed by the GP practice?]] 
 
 How do I know if patient's dosage/medication item has changed over time? 
 
