@@ -4,7 +4,7 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 This page lists the medication included in the test data and describes some of the features the record will demonstrate. The full details of each record can be seen in the supporting [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) spreadsheet, which has the data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
-##Test data FAQ
+## Test data FAQ
 
 [[Which fields do I need to display to my users?]]
  
