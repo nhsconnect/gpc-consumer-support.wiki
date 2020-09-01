@@ -4,33 +4,35 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 This page lists the medication included in the test data and describes some of the features the record will demonstrate. The full details of each record can be seen in the supporting [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) spreadsheet, which has the data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
-Which fields do I need to display to my users?
- 
-If I need to display the prescription type what types are there?
- 
-How do I know what the patient's current meds are? 
+##Test data FAQ
 
-How do I find out if a patient has taken a med before? Were there any issues? 
+[[Which fields do I need to display to my users?]]
+ 
+[[If I need to display the prescription type what types are there?]]
+ 
+[[How do I know what the patient's current meds are?]] 
 
-How should I handle stopped/discontinued medication? 
+[[How do I find out if a patient has taken a med before? Were there any issues?]] 
+
+[[How should I handle stopped/discontinued medication?]] 
 
 [[How do I know if the medication wasn't prescribed by the GP practice?]] 
 
-How do I know if patient's dosage/medication item has changed over time? 
+[[How do I know if patient's dosage/medication item has changed over time?]] 
 
-How are repeat-dispense meds represented? 
+[[How are repeat-dispense meds represented?]] 
 
-How do I know if the medication was dispensed/taken? 
+[[How do I know if the medication was dispensed/taken?]] 
 
-How does the date filter work? 
+[[How does the date filter work?]] 
 
-How should I interpret information about repeat courses? 
+[[How should I interpret information about repeat courses?]] 
 
-How should I process medications that are not SNOMED coded? 
+[[How should I process medications that are not SNOMED coded?]] 
 
-How are medical devices treated in GP Connect? 
+[[How are medical devices treated in GP Connect?]] 
 
-How do I know if the patient is allergic to the medication? 
+[[How do I know if the patient is allergic to the medication?]] 
 
 # Interoperability Test Data
 The interoperability test data will be used to test your consumer system against all of the requirements in the SCAL.
