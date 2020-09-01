@@ -7,19 +7,19 @@ This page lists the medication included in the test data and describes some of t
 
 ## FAQ
 
-###Building a user interface
+### Building a user interface
 
 [[Which fields do I need to display to my users?]]
  
 [[If I need to display the prescription type what types are there?]]
 
-###Using search and filters
+### Using search and filters
 
 [[How does the date filter work?]] 
 
 [[How do I know what the patient's current meds are?]] 
 
-###Medication prescribing and dispensing process
+### Medication prescribing and dispensing process
 
 [[How do I find out if a patient has taken a med before? Were there any issues?]] 
 
@@ -33,13 +33,13 @@ This page lists the medication included in the test data and describes some of t
 
 [[How should I interpret information about repeat courses?]] 
 
-###Handling different types of medication and device
+### Handling different types of medication and device
 
 [[How should I process medications that are not SNOMED coded?]] 
 
 [[How are medical devices treated in GP Connect?]] 
 
-###Stopped medications and allergies
+### Stopped medications and allergies
 
 [[How should I handle stopped/discontinued medication?]] 
 
