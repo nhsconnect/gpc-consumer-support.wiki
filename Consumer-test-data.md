@@ -1,3 +1,4 @@
+# ----Please note this page is currently under construction----
 
 # Clinical Test Data
 The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is designed to reflect a variety of data statuses and permutation rather than to be clinically correct. The test data is intended to expose features of the FHIR resources to support technical and clinical testing of the consumer systems prior to and during assurance. The test data will evolve with changes in the specification or additional scenarios identified to support testing. It is not intended to cover every data permutation but to provide a useful, cross-section of common cases. Some scenarios may be specific to some providers but not all.
@@ -6,31 +7,41 @@ This page lists the medication included in the test data and describes some of t
 
 ## FAQ
 
+**Building a user interface**
+
 [[Which fields do I need to display to my users?]]
  
 [[If I need to display the prescription type what types are there?]]
- 
+
+**Using search and filters**
+
+[[How does the date filter work?]] 
+
 [[How do I know what the patient's current meds are?]] 
 
-[[How do I find out if a patient has taken a med before? Were there any issues?]] 
+**Medication prescribing and dispensing process**
 
-[[How should I handle stopped/discontinued medication?]] 
+[[How do I find out if a patient has taken a med before? Were there any issues?]] 
 
 [[How do I know if the medication wasn't prescribed by the GP practice?]] 
 
 [[How do I know if patient's dosage/medication item has changed over time?]] 
 
-[[How are repeat-dispense meds represented?]] 
-
 [[How do I know if the medication was dispensed/taken?]] 
 
-[[How does the date filter work?]] 
+[[How are repeat-dispense meds represented?]] 
 
 [[How should I interpret information about repeat courses?]] 
+
+**Handling different types of medication and device**
 
 [[How should I process medications that are not SNOMED coded?]] 
 
 [[How are medical devices treated in GP Connect?]] 
+
+**Stopped medications and allergies**
+
+[[How should I handle stopped/discontinued medication?]] 
 
 [[How do I know if the patient is allergic to the medication?]] 
 
