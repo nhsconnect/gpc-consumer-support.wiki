@@ -17,4 +17,19 @@ Data type: extension (CodeableConcept)	Optionality: Mandatory	Cardinality: 0..1
 
 ## GP Connect test data examples
 
+
+            "url": "https://fhir.nhs.uk/STU3/StructureDefinition/Extension-CareConnect-GPC-PrescriptionType-1",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "code": "repeat",
+                  "display": "Repeat",
+                  "system": "https://fhir.nhs.uk/STU3/CodeSystem/CareConnect-PrescriptionType-1"
+                }
+              ]
+            }
+          }
+
+
+
 ## Related items
