@@ -11,4 +11,6 @@ The medicationSearchFromDate identifies the start date of the requested medicati
 
 ## GP Connect test data examples
 
+![](https://gpc-structured-1-5-0.netlify.app/images/access_structured/data_filter_scenario2.jpg)
+
 ## Related items
