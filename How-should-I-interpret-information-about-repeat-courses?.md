@@ -1,6 +1,9 @@
 ## Clinical relevance
 
-## Associated hazard
+## Associated hazards
+
+55 Unable to distinguish if a repeat medication is current or not
+87 First issue date repeat prescribing (dispensing)
 
 ## Overview of how GP Connect supports this
 A repeat prescription enables a patient to be issued more than one prescription without it being necessary to see their doctor after each individual prescription.
