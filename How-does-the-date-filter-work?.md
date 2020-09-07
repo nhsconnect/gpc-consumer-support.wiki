@@ -18,7 +18,7 @@ _Part parameter: may only be provided if includeMedication is set._
 
 ## GP Connect data items
 
-{  
+    {  
       "name": "includeMedication",  
       "part": [  
         {   
