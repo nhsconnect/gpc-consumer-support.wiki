@@ -17,19 +17,8 @@ medicationSearchFromDate MUST be populated with a date less than or equal to the
 medicationSearchFromDate MUST be populated with whole dates only (for example, 2017-02-01) - that is, no partial dates, or with a time period or offset.
 
 ## GP Connect test data examples
-
-
- {  
-          "name": "includeMedication",  
-      "part": [  
-        {  
-          "name": "medicationSearchFromDate",  
-          "valueDate": "2018-03-01"  
-        }  
-      ]  
-    }  
-
-The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request, as shown above. 
+ 
+The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request.
 Medications that have been greyed out are not returned in the response because the associated end date is prior to the medicationSearchFromDate, which in this example is 01/03/2018.
 
 ![](https://gpc-structured-1-5-0.netlify.app/images/access_structured/data_filter_scenario2.jpg)
