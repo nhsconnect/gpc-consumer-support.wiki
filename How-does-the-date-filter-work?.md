@@ -36,5 +36,5 @@ Medications that have been greyed out are not returned in the response because t
 
 ## Related items
 
-Additional scenarios using different medicationSearchFromDate values can be found here: 
+Additional scenarios using different medicationSearchFromDate values can be found here:  
 https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date
