@@ -39,3 +39,20 @@ The following medication records have a change across repeat courses and include
 * Omeprazole 20mg gastro-resistant capsules 
 
 ## Related items
+
+# Change of Medication Item
+
+## Clinical relevance
+
+The medication item may also be changed between generic and trade form. 
+Being able to recognise these changes may be key to understanding how long a medication has been taken by the patient and how that medication has changed over time.
+
+## Associated hazard
+
+## Overview of how GP Connect supports this
+
+## GP Connect data items
+
+## GP Connect test data examples
+
+## Related items
