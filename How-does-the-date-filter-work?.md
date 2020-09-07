@@ -19,8 +19,8 @@ medicationSearchFromDate MUST be populated with whole dates only (for example, 2
 ## GP Connect test data examples
 
 
- {. 
-      "name": "includeMedication",  
+ {  
+          "name": "includeMedication",  
       "part": [  
         {  
           "name": "medicationSearchFromDate",  
