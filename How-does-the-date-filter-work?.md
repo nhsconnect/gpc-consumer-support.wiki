@@ -4,9 +4,6 @@ The medicationSearchFromDate identifies the start date of the requested medicati
 ## Associated hazard
 
 ## Overview of how GP Connect supports this
-
-
-
 ## GP Connect data items
 
 ## GP Connect test data examples
@@ -17,3 +14,5 @@ Medications that have been greyed out are not returned in the response because t
 ![](https://gpc-structured-1-5-0.netlify.app/images/access_structured/data_filter_scenario2.jpg)
 
 ## Related items
+
+Additional scenarios using different medicationSearchFromDate values can be found here: https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date
