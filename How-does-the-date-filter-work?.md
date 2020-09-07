@@ -8,13 +8,14 @@ None identified
 ## Overview of how GP Connect supports this
 
 
-## GP Connect data items
-
 The rules for restricting medications returned on or after the date specified, are:  
 * If the medicationSearchFromDate is not specified, all medication will be returned.  
 * If the medicationSearchFromDate is populated, all medications which are active on or after the medicationSearchFromDate MUST be returned.  
 * medicationSearchFromDate MUST be populated with a date less than or equal to the current date.  
-* medicationSearchFromDate MUST be populated with whole dates only (for example, 2017-02-01) - that is, no partial dates, or with a time period or offset.  
+* medicationSearchFromDate MUST be populated with whole dates only (for example, 2017-02-01) - that is, no partial dates, or with a time period or offset. 
+
+## GP Connect data items
+ 
 
 ## GP Connect test data examples
  
