@@ -15,8 +15,7 @@ The rules for restricting medications returned on or after the date specified, a
 * medicationSearchFromDate MUST be populated with whole dates only (for example, 2017-02-01) - that is, no partial dates, or with a time period or offset. 
 
 ## GP Connect data items
- 
-![](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date)
+
 ## GP Connect test data examples
  
 The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request.
