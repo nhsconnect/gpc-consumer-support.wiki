@@ -1,5 +1,6 @@
 ## Clinical relevance
-The medicationSearchFromDate identifies the start date of the requested medications search period. An end date cannot be requested, so that all searches go to the end of the patient’s record.
+Medications can be requested for a given period e.g. a date in the past until todays date, or alternatively, all medications can be requested regardless of date.
+If a date range is required, the medicationSearchFromDate field is used to identify the start date of the requested medications search period. An end date cannot be requested, so that all searches go to the end of the patient’s record.
 
 ## Associated hazard
 
