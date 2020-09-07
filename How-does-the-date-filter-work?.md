@@ -8,7 +8,6 @@ None identified
 
 ## Overview of how GP Connect supports this
 
-
 The rules for restricting medications returned on or after the date specified, are:  
 * If the medicationSearchFromDate is not specified, all medication will be returned.  
 * If the medicationSearchFromDate is populated, all medications which are active on or after the medicationSearchFromDate MUST be returned.  
@@ -17,7 +16,7 @@ The rules for restricting medications returned on or after the date specified, a
 
 ## GP Connect data items
  
-
+![](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date)
 ## GP Connect test data examples
  
 The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request.
