@@ -4,6 +4,8 @@ It is vital that consuming systems understand the fields that are available in G
 
 It is the responsibility of consuming systems to understand their user needs and display/process all the information that the user/clinicians require in an efficient and concise manner.
 
+![Mock up of medical record](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/Meds_mockup.png)
+
 ## Associated hazard
 
 
