@@ -11,7 +11,7 @@ Which fields do I need to display to my users?
  
 If I need to display the prescription type what types are there?
 
-[[Display medications to users]]
+[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Display-medications-to-users)
 
 ## Use search and filters
 
