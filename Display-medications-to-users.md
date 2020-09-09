@@ -2,23 +2,23 @@
 
 ####  Clinical relevance
 
-### Overview of how GP Connect supports this
+#### Overview of how GP Connect supports this
 
-### GP Connect data items
+#### GP Connect data items
 
-### GP Connect test data examples
+#### GP Connect test data examples
 
-### Associated hazards
+#### Associated hazards
 
 
 ## If I need to display the prescription type what types are there?
 
-###  Clinical relevance
+####  Clinical relevance
 
-### Overview of how GP Connect supports this
+#### Overview of how GP Connect supports this
 
-### GP Connect data items
+#### GP Connect data items
 
-### GP Connect test data examples
+#### GP Connect test data examples
 
-### Associated hazards
+#### Associated hazards
