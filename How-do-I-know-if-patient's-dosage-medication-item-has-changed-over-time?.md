@@ -51,8 +51,21 @@ Being able to recognise these changes may be key to understanding how long a med
 
 ## Overview of how GP Connect supports this
 
+Generally separate prescription for equivalent but different medications will not be linked in any way in the message.
+The medication item will be coded and the consumer could use that information to identify similar or equivalent medications.
+In some cases, where the prescription has been directly changed from one medication to another such as a generic / trade switch, there may be a direct reference to the previous prescription thereby enabling the records to be linked.
+
 ## GP Connect data items
 
+Identification of a linked prior prescription (for any reason not just generic / trade switch)
+* Prior prescription: MedicationRequest.priorPrescription
+
 ## GP Connect test data examples
+
+Linked records for a generic / trade switch
+* Aspirin 300mg gastro-resistant tablets / Nu-Seals 300 gastro-resistant tablets (Alliance Pharmaceuticals Ltd)
+
+Same medications which are not linked
+* Amoxicillin 250mg capsules / Amoxicillin 500mg capsules
 
 ## Related items
