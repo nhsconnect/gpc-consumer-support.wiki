@@ -1,3 +1,6 @@
+How does the date filter work?
+
+How do I know what the patient's current meds are?
 
 ## Clinical relevance
 
