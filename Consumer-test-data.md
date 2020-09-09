@@ -19,7 +19,7 @@ How does the date filter work?
 
 How do I know what the patient's current meds are?
 
-[[Use search and filters]]
+[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
 
 ## Understand the medication prescribing and dispensing process
 
@@ -35,7 +35,7 @@ How are repeat-dispense meds represented?
 
 How should I interpret information about repeat courses?
 
-[[Medication prescribing and dispensing process]]
+[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Medication-prescribing-and-dispensing-process)
 
 ## Handle different types of medication and device
 
@@ -43,7 +43,7 @@ How should I process medications that are not SNOMED coded?
 
 How are medical devices treated in GP Connect?
 
-[[Different types of medication]]
+[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Different-types-of-medication)
 
 ## Handle stopped medications and allergies
 
@@ -51,7 +51,7 @@ How should I handle stopped/discontinued medication?
 
 How do I know if the patient is allergic to the medication?
 
-[[Handle stopped medications]]
+[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-stopped-medications)
 
 # Interoperability test data
 The interoperability test data will be used to test your consumer system against all of the requirements in the SCAL.
