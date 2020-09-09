@@ -12,7 +12,7 @@
 
 ### Related items
 
-How do I know what the patient's current meds are?
+## How do I know what the patient's current meds are?
 
 ###  Clinical relevance
 
