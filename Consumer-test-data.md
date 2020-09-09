@@ -43,7 +43,7 @@ How should I process medications that are not SNOMED coded?
 
 How are medical devices treated in GP Connect?
 
-[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Different-types-of-medication)
+[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device)
 
 ## Handle stopped medications and allergies
 
