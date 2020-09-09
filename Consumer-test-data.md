@@ -5,15 +5,15 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 The [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
-[Displaying medications to users](https://github.com/nhsconnect/gpc-consumer-support/wiki/Display-medications-to-users)
+* [Displaying medications to users](https://github.com/nhsconnect/gpc-consumer-support/wiki/Display-medications-to-users)
 
-[Using search and filters](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
+* [Using search and filters](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
 
-[Understanding the medication prescribing and dispensing process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
+* [Understanding the medication prescribing and dispensing process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
 
-[Handling different types of medication and device](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device)
+* [Handling different types of medication and device](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device)
 
-[Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-stopped-medications)
+* [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-stopped-medications)
 
 # Interoperability test data
 The interoperability test data will be used to test your consumer system against all of the requirements in the SCAL.
