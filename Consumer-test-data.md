@@ -35,7 +35,7 @@ How are repeat-dispense meds represented?
 
 How should I interpret information about repeat courses?
 
-[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Medication-prescribing-and-dispensing-process)
+[Learn more > ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
 
 ## Handle different types of medication and device
 
