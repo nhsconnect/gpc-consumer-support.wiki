@@ -1,4 +1,4 @@
-## How should I handle stopped/discontinued medication?
+## How should I process medications that are not SNOMED coded?
 
 ####  Clinical relevance
 
@@ -10,7 +10,7 @@
 
 #### Associated hazards
 
-## How do I know if the patient is allergic to the medication?
+## How are medical devices treated in GP Connect?
 
 ####  Clinical relevance
 
