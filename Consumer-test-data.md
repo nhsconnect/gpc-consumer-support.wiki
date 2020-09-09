@@ -5,45 +5,53 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 This page lists the medication included in the test data and describes some of the features the record will demonstrate. The full details of each record can be seen in the supporting [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) spreadsheet, which has the data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
-## FAQ
+## Display medications to users
 
-### Building a user interface
-
-[[Which fields do I need to display to my users?]]
+Which fields do I need to display to my users?
  
-[[If I need to display the prescription type what types are there?]]
+If I need to display the prescription type what types are there?
 
-### Using search and filters
+[[Display medications to users]]
 
-[[How does the date filter work?]] 
+## Use search and filters
 
-[[How do I know what the patient's current meds are?]] 
+How does the date filter work?
 
-### Medication prescribing and dispensing process
+How do I know what the patient's current meds are?
 
-[[How do I find out if a patient has taken a med before? Were there any issues?]] 
+[[Use search and filters]]
 
-[[How do I know if the medication wasn't prescribed by the GP practice?]] 
+## Understand the medication prescribing and dispensing process
 
-[[How do I know if patient's dosage/medication item has changed over time?]] 
+How do I find out if a patient has taken a med before? Were there any issues? 
 
-[[How do I know if the medication was dispensed/taken?]] 
+How do I know if the medication wasn't prescribed by the GP practice? 
 
-[[How are repeat-dispense meds represented?]] 
+How do I know if patient's dosage/medication item has changed over time? 
 
-[[How should I interpret information about repeat courses?]] 
+How do I know if the medication was dispensed/taken? 
 
-### Handling different types of medication and device
+How are repeat-dispense meds represented?
 
-[[How should I process medications that are not SNOMED coded?]] 
+How should I interpret information about repeat courses?
 
-[[How are medical devices treated in GP Connect?]] 
+[[Medication prescribing and dispensing process]]
 
-### Stopped medications and allergies
+## Handle different types of medication and device
 
-[[How should I handle stopped/discontinued medication?]] 
+How should I process medications that are not SNOMED coded? 
 
-[[How do I know if the patient is allergic to the medication?]] 
+How are medical devices treated in GP Connect?
+
+[[Different types of medication]]
+
+## Handle stopped medications and allergies
+
+How should I handle stopped/discontinued medication? 
+
+How do I know if the patient is allergic to the medication?
+
+[[Handle stopped medications]]
 
 # Interoperability test data
 The interoperability test data will be used to test your consumer system against all of the requirements in the SCAL.
