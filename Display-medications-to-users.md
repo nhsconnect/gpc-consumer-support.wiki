@@ -1,6 +1,6 @@
 ## Which fields do I need to display to my users?
 
-###  Clinical relevance
+####  Clinical relevance
 
 ### Overview of how GP Connect supports this
 
