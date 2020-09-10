@@ -33,6 +33,9 @@ Medications that have been greyed out are not returned in the response because t
 
 ![](https://gpc-structured-1-5-0.netlify.app/images/access_structured/data_filter_scenario2.jpg)
 
+Test data example
+
+
 #### Associated hazards
 
 None identified
