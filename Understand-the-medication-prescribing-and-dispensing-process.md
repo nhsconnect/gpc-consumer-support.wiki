@@ -92,17 +92,9 @@ Same medications which are not linked
 
 ## How do I know if the medication was dispensed/taken?
 
-####  Clinical relevance
-
 #### Overview of how GP Connect supports this
 
-At present, there is no link back to the GP System to enable this data to be captured. Therefore, it is not possible to determine this information.
-
-#### GP Connect data items
-
-#### GP Connect test data examples
-
-#### Associated hazards
+At present, there is no way to determine whether a medication has been dispensed or taken.  Once the medication has been prescribed by the GP, it is up to the patient to decide whether to get the medication and take take it.  As there is no link between the dispensing system and the  GP System, it is not possible to determine this information.
 
 ## How are repeat-dispense meds represented?
 
