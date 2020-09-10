@@ -1,11 +1,7 @@
 ## How does the date filter work?
 
-####  Clinical relevance
-
 Medications can be requested for a given period e.g. a date in the past until todays date, or alternatively, all medications can be requested regardless of date.
-If a date range is required, the medicationSearchFromDate field is used to identify the start date of the requested medications search period. An end date cannot be requested, so that all searches go to the end of the patient’s record.
-
-#### Overview of how GP Connect supports this
+If a date range is required, the medicationSearchFromDate field is used to identify the start date of the requested medications search period. An end date cannot be requested, so that all searches go to the end of the patient’s record.  This ensures that all current and future medications are returned and are not missed for all searches carried out.
 
 The rules for restricting medications returned on or after the date specified, are:  
 * If the medicationSearchFromDate is not specified, all medication will be returned.  
@@ -15,7 +11,7 @@ The rules for restricting medications returned on or after the date specified, a
 
 _Part parameter: may only be provided if includeMedication is set._
 
-#### GP Connect data items
+#### GP Connect data elements
 
 When the medicationSearchFromDate parameter is set:
 * all medications which are active on or after the medicationSearchFromDate MUST be returned
