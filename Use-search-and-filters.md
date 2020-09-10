@@ -17,20 +17,22 @@ _Part parameter: may only be provided if includeMedication is set._
 
 #### GP Connect data items
 
-{  
-      "name": "includeMedication",  
-      "part": [  
-        {   
-          "name": "medicationSearchFromDate",  
-          "valueDate": "2018-03-01"  
-        }  
-      ]  
-    }  
+When the medicationSearchFromDate parameter is set:
+* all medications which are active on or after the medicationSearchFromDate MUST be returned
+    * A medication is considered active between its effective.start and effective.end (inclusive)
+        * when a medication does not have an effective.end:
+            * an acute medication is considered active on its effective.start only
+            * a repeat medication is considered on-going and is active from its effective.start
+            * when a medication is not defined as an acute or repeat it MUST be treated as repeat
+
+
 
 
 #### GP Connect test data examples
 
-The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request, as shown above.
+Visual Example
+
+The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request.
 Medications that have been greyed out are not returned in the response because the associated end date is prior to the medicationSearchFromDate, which in this example is 01/03/2018.
 
 ![](https://gpc-structured-1-5-0.netlify.app/images/access_structured/data_filter_scenario2.jpg)
