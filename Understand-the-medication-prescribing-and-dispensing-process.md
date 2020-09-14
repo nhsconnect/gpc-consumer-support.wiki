@@ -37,7 +37,7 @@ GP Connect may also include a reference to a prior prescription where there has 
 #### GP Connect elements
 
 Data items where dosage changes within a repeat course (no re-authorisation)
-* Date of dosage change: MedicationStatement.extension(dosageLastChanged)
+* Date of dosage change: `MedicationStatement.extension(dosageLastChanged)`
 * Warning of dosage change: MedicationStatement.dosage.text
 
 **NB** The equivalent dosage information in medicationRequest does not include the change warning
