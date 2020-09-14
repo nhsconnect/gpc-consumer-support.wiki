@@ -1,21 +1,33 @@
 ## How should I handle stopped/discontinued medication?
 
-####  Clinical relevance
-
 Medications which have been stopped or discontinued may provide significant information which may influence prescribing decisions.
-A stopped or discontinued medication may provide details of adverse reactions to a medication although an actual allergy or adverse reaction is recorded separately.
+A stopped or discontinued medication may provide details of adverse reactions to a medication although full details of allergies or adverse reaction are only available in the allergies and adverse reactions resource (further information below).
 It may also indicate that a medication was ineffective.
-
-#### Overview of how GP Connect supports this
+It is important that the consuming system can highlight stopped or discontinued medications where this is significant to its users.
 
 GP Connect requires providers to return a 'stopped' status for all medications where a medication/medical device is stopped or discontinued and include a textual stop reason.
 This status is to be used in all circumstances when the medication is stopped prior to the intended course completion not just for adverse circumstances as described above. 
 In addition to those significant circumstances, a medication will be returned as 'stopped' where the dosage instructions of a medication/medical device plan is amended leading to a new authorisation or where the medication/medical device (including a Proprietary/Generic switch) of a medication/medical device plan is amended. 
 Other circumstances may also result in a stopped status.
 
-#### GP Connect data items
+#### GP Connect FHIR&reg; elements
+
+The `stopped` status is found in the following status elements
+- [medicationStatement.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#status)
+- [medicationRequest.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#status)
+
+The reason the medication was stopped or discontinued is found in the following element
+- [MedicationRequest.extension(statusReason)](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#extensionstatusreason)
+
+The reason may be text or coded.
 
 #### GP Connect test data examples
+
+There are several test records with a stopped status which represent different circumstances and element population.
+Some examples are
+- Prednisolone 5mg gastro-resistant tablets
+- Rosuvastatin 20mg tablets
+- Fluoxetine 20mg capsules
 
 #### Associated hazards
 
