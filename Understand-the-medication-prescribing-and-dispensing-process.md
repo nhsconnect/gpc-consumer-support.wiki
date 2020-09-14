@@ -1,9 +1,31 @@
-## How do I find out if a patient has taken a med before? 
+## How do I find out if a patient has taken a medication before? 
 
+Any check for medication history should include discussion with the patient and reference to as many information sources as possible.
+Whilst accessing the registered GP's full patient medication history via GP Connect is likely to provide the most complete source of medication details available, it may still be incomplete.
 
+When viewing or applying data searches to a patient medication history to search for a particular medication, the consuming system should be aware of the naming conventions used for medications via GP Connect.
+GP Connect may use any of the dm+d formats with SNOMED CT or other coding.
+Currently, medications are most commonly in a VMP or AMP form, but other forms are possible.
+Medications will occasionally be shared uncoded as text only. 
+ 
 #### GP Connect FHIR&reg; elements
 
+The medication or medical device is identified in the following element
+- [medication.code](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medication.html#code)
+
+The medication resource is only used to identify the medication item.
+All other details of the medication is provided in the medicationStatement and medicationRequest resources which reference to the medication resource.
+
 #### GP Connect test data examples
+
+The following items are examples of amoxicillin with different coding and text
+- Amoxicillin 250mg capsules
+- Amoxicillin 500mg capsules
+- AMOXICILLIN capsules 250mg [CROSS-PHAR] (degraded to text) 
+
+There are two items for aspirin with different coding and text
+- Aspirin 300mg gastro-resistant tablets
+- Nu-Seals 300 gastro-resistant tablets (Alliance Pharmaceuticals Ltd)
 
 #### Associated hazards
 
