@@ -1,10 +1,16 @@
-## How do I find out if a patient has taken a med before? Were there any issues?
+## How do I find out if a patient has taken a med before? 
 
-####  Clinical relevance
 
-#### Overview of how GP Connect supports this
+#### GP Connect FHIR&reg; elements
 
-#### GP Connect data items
+#### GP Connect test data examples
+
+#### Associated hazards
+
+## How can I tell how often the medication has been issued?
+
+
+#### GP Connect FHIR&reg; elements
 
 #### GP Connect test data examples
 
