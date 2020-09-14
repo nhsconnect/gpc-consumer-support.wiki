@@ -39,7 +39,7 @@ Test data example (provided test data)
 
 ![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.png)
 
-Expected results from searching against provided test data
+Below shows the expected results from the above test data - however, please note that the demonstrator may not support all searches.
 
 ![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6%20Search%20Results.png)
 
