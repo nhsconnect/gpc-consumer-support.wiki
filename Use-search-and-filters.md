@@ -37,11 +37,11 @@ _https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_re
 
 Test data example (provided test data)
 
-![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6%202020-09-14%2010-16-19.png)
+![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.png)
 
 Expected results from searching against provided test data
 
-![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/Book8%202020-09-14%2010-48-39.png)
+![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6%20Search%20Results.png)
 
 
 
