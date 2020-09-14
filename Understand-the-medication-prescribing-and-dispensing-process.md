@@ -67,7 +67,7 @@ Generally separate prescription for equivalent but different medications will no
 The medication item will be coded and the consumer could use that information to identify similar or equivalent medications.
 In some cases, where the prescription has been directly changed from one medication to another such as a generic / trade switch, there may be a direct reference to the previous prescription thereby enabling the records to be linked.
 
-#### GP Connect data items
+#### GP Connect elements
 
 Identification of a linked prior prescription (for any reason not just generic / trade switch)
 * Prior prescription: MedicationRequest.priorPrescription
