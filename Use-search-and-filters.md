@@ -26,7 +26,7 @@ When the medicationSearchFromDate parameter is set:
 
 #### GP Connect test data examples
 
-Visual example (generic data)
+Generic data visual example
 
 The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request.
 Medications that have been greyed out are not returned in the response because the associated end date is prior to the medicationSearchFromDate, which in this example is 01/03/2018.
@@ -36,6 +36,7 @@ _Additional visual examples can be found here:_
 _https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date_
 
 Test data example (provided test data)
+
 
 
 
