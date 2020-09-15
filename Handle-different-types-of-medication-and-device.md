@@ -18,7 +18,7 @@ If the consuming system does not understand the terminology, then it can use the
 
 It **MUST** then take the display element from the example below and store that with the degrade code to the user:
 
-<img>
+![Display element](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/display_element.png)
 
 If this information is then propagated on via export the consuming system should export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data would have seen at the time.
 
