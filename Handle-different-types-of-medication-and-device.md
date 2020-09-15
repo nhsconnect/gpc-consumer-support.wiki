@@ -1,14 +1,55 @@
 ## How should I process medications that are not SNOMED coded?
 
-####  Clinical relevance
+Some data that is returned by GP Connect may not be SNOMED coded. Find out about variations in coding and how to process them in the [Populating the codable concept](https://gpc-structured-1-5-0.netlify.app/pages/accessrecord_structured/GuidanceOnCodeableConcept.pdf) document. 
 
-#### Overview of how GP Connect supports this
+Data that is received may be coded in another terminology. For example, Read2 or multilex may not contain a code and only have the code.text field populated or may be populated with a record degrade code.
 
-#### GP Connect data items
+When processing the codable concept the following order of processing is likely to be appropriate for systems that are SNOMED compliant.
 
-#### GP Connect test data examples
+**Processing a code other than SNOMED**
 
-#### Associated hazards
+Where an item has been coded in a GP system using a code other than SNOMED and there is no translation, then you will receive a coding element with a different system entry.
+
+If the ‘system’ represents a terminology that the consuming system understands, then it can process the code.
+
+If the consuming system does not understand the terminology, then it can use the relevant SNOMED degrade code. In this case, it would be:
+
+    196421000000109 >>>	   Transfer-degraded medication entry 
+
+It **MUST** then take the display element from the example below and store that with the degrade code to the user:
+
+<img>
+
+If this information is then propagated on via export the consuming system should export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data would have seen at the time.
+
+**Processing a translation set
+
+In some cases, there may be more than one code in a codable concept. In the example below, there is an EMIS drug code that has a SNOMED translation that will be part of dm+d:
+
+Img
+ 
+When processing the above, a consuming system should process the SNOMED code. Where the coding.display element of the EMIS code is not lexically identical to the SNOMED code.display element then the EMIS code.display element **MUST** be displayed to the user, and if the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
+
+**Processing a degrade**
+
+Where a code has been exported using a degrade code the consuming system **MUST** display the 
+string from the code.text field to the user so they are able to see what the clinician had originally recorded. If the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
+
+<img>
+ 
+#### GP Connect elements
+
+AllergyIntolerance.code
+
+Medication.code
+
+#### Test data items
+
+P1_14, P1_20, 
+
+#### Related hazards
+
+Hazard 2
 
 ## How are medical devices treated in GP Connect?
 
