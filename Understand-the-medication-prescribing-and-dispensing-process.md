@@ -14,7 +14,7 @@ The medication or medical device is identified in the following element
 - [medication.code](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medication.html#code)
 
 The medication resource is only used to identify the medication item.
-All other details of the medication is provided in the medicationStatement and medicationRequest resources which reference to the medication resource.
+All other details of the medication are provided in the medicationStatement and medicationRequest resources which reference to the medication resource.
 
 #### GP Connect test data examples
 
@@ -74,13 +74,17 @@ The following items are examples of issued repeat and repeat dispense medication
 
 ## How do I know if the medication wasn't prescribed by the GP practice?
 
-####  Clinical relevance
+Sometimes GPs need to record information about medication that was prescribed elsewhere, for example by a hospital or bought over the counter in a pharmacy. These types of records are highlighted in GP Connect using the prescribingAgency extension to the MedicationStatement resource. Depending on your use case it may be necessary to indicate the origin of these medications to the end-user of your system. 
 
-#### Overview of how GP Connect supports this
+Unissued medications/medical devices and medications/medical devices that have been prescribed elsewhere are different concepts but modelled in a similar manner. They will both have been added to the system by a clinician at the practice and will be represented by a MedicationStatement and a MedicationRequest with an intent of plan, but with no further resources. This reflects that no orders have been placed for these medications/medical devices by the GP practice. Medications/medical devices that were prescribed elsewhere will be flagged as such by populating the PrescribingAgency extension in the Medication Statement.
 
-#### GP Connect data items
+#### GP Connect elements
+
+MedicationStatement and MedicationRequest
 
 #### GP Connect test data examples
+
+Co-codamol 15mg/500mg tablets
 
 #### Associated hazards
 
@@ -88,11 +92,13 @@ The following items are examples of issued repeat and repeat dispense medication
 
 Changes in medication dosage may be necessary as a result of monitoring a patient’s condition. 
 The information of a change in the dosage may be key to understanding changes in test results or other aspects of a patient’s condition or the clinician may want to check that the medication has been changed in response to such circumstances. 
+
 The latest prescription of the medication may not be the only one, so it may be necessary to trace back through a number of instances to see the full history.
 
 GP Connect specifies that each prescription record should relate to a single dosage instruction. 
-Where a provider cannot support this and a prescription has changes in dosage throughout the full course, then the provider must include a warning message and date the dosage last changed (although there could be more than one change). 
+Where a provider cannot support this and a prescription has changed in dosage throughout the full course, then the provider must include a warning message and date the dosage last changed (although there could be more than one change). 
 GP Connect includes all issues of a repeat medication by default so that the consumer can inspect all those issues for changes over time. 
+
 GP Connect will link all prescription records from the provider with the same medication item (where that medication is identical across repeat courses see also …) so they can easily be sorted and displayed if required. 
 GP Connect may also include a reference to a prior prescription where there has been a re-authorisation enabling a chain of prescriptions to be traced back.
 
@@ -126,7 +132,7 @@ The following medication records have a change across repeat courses and include
 The medication item may also be changed between generic and trade form. 
 Being able to recognise these changes may be key to understanding how long a medication has been taken by the patient and how that medication has changed over time.
 
-Generally separate prescription for equivalent but different medications will not be linked in any way in the message.
+Generally, separate prescription for equivalent but different medications will not be linked in any way in the message.
 The medication item will be coded and the consumer could use that information to identify similar or equivalent medications.
 In some cases, where the prescription has been directly changed from one medication to another such as a generic / trade switch, there may be a direct reference to the previous prescription thereby enabling the records to be linked.
 
@@ -174,12 +180,20 @@ Data type: extension (CodeableConcept)	Optionality: Mandatory	Cardinality
 
 ## How should I interpret information about repeat courses?
 
-####  Clinical relevance
+The diagram above splits the different methods of prescribing repeat medication into repeat, repeat dispensed and discontinued repeat drugs. 
 
-#### Overview of how GP Connect supports this
+The example shows a summary of each course of the repeat drug without containing all the details about every issue. Splitting the types up will make it easier for clinicians to understand more easily what has been prescribed and dispensed. It also clearly displays when the medication was last issued so it is obvious when the patient was last given a prescription by their GP practice.
 
-#### GP Connect data items
+Depending on the use case, it may also be helpful for a clinician to see the details of the issues of each repeat drug. One way to display this may be to click through on a single medication to a list of all the issues which may be displayed using similar fields to the ‘Acute’ table above.
+
+#### GP Connect elements
+
+MedicationRequest.extension[prescriptionType]
 
 #### GP Connect test data examples
 
+There are numerous repeat medication items in the medications test data record and all should be used to ensure repeat and repeat dispenses are communicated appropriately.
+
 #### Associated hazards
+
+Hazards 55, 84, 85 and 87
