@@ -62,6 +62,14 @@ Each individual prescription issue is in a medicationRequest with intent = order
 
 #### GP Connect test data examples
 
+The following items are examples of unissued medications
+- Lansoprazole 15mg orodispersible tablets
+- Amoxicillin 500mg capsules
+
+The following items are examples of issued repeat and repeat dispense medications, with multiple issue records
+- Furosemide 40mg tablets
+- Contour TS testing strips (Ascensia Diabetes Care UK Ltd)
+
 #### Associated hazards
 
 ## How do I know if the medication wasn't prescribed by the GP practice?
