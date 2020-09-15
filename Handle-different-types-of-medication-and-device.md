@@ -45,7 +45,7 @@ Medication.code
 
 #### Test data items
 
-P1_14, P1_20, 
+P1_14, P1_20 
 
 #### Related hazards
 
