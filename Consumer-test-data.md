@@ -5,7 +5,7 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 The [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
-* [Displaying medications to users](https://github.com/nhsconnect/gpc-consumer-support/wiki/Display-medications-to-users)
+* [Displaying medications to users](https://github.com/nhsconnect/gpc-consumer-support/wiki/Build-user-interface)
 
 * [Using search and filters](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
 
