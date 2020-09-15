@@ -21,9 +21,6 @@ When the medicationSearchFromDate parameter is set:
             * a repeat medication is considered on-going and is active from its effective.start
             * when a medication is not defined as an acute or repeat it MUST be treated as repeat
 
-
-
-
 #### GP Connect test data examples
 
 Generic data visual example
@@ -43,23 +40,26 @@ Below shows the expected results from the above test data - however, please note
 
 ![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6%20Search%20Results.png)
 
-
-
-
 #### Associated hazards
 
 None identified
 
 ## How do I know what the patient's current meds are?
 
-####  Clinical relevance
+In primary care, there is no consistent definition of what medications are current. Each of the GP system suppliers defines it slightly differently and in some clinical systems it is also configurable, so can vary from practice to practice that have the same system.
 
-#### Overview of how GP Connect supports this
+The GP Connect clinical team has suggested that considering the medications that have had issues which have an effective period that spans the last 6 months could be considered as the current medications. 
 
-#### GP Connect data items
+This would take into account any medications that may have in theory reached the end of the course, but which the patient may still be taking. It is reasonable to assume that if a medication has not been issued in over 6 months then it is no longer current.
+
+#### GP Connect elements
+
+MedicationRequest.extension[prescriptionType]
 
 #### GP Connect test data examples
 
+P1_2, P1_3, P1_10, P1_19. 
+
 #### Associated hazards
 
-
+Hazards 55 and 84 
