@@ -24,21 +24,30 @@ The reason may be text or coded.
 #### GP Connect test data examples
 
 There are several test records with a stopped status which represent different circumstances and element population.
-Some examples are
+
+Some examples are:
+
 - Prednisolone 5mg gastro-resistant tablets
 - Rosuvastatin 20mg tablets
 - Fluoxetine 20mg capsules
 
-#### Associated hazards
-
 ## How do I know if the patient is allergic to the medication?
 
-####  Clinical relevance
+To know what allergies a patient has the user/system must request the allergies from GP Connect. 
 
-#### Overview of how GP Connect supports this
+If a medication has been stopped by the GP then the reason and the date it was stopped will be available in the data model. The status of the medication will be set to stopped and the statusReason extension will be populated with the date and reason. 
 
-#### GP Connect data items
+Although the reason may sometimes be due to an allergy, in order to see all a patient's allergies these should be requested separately from the medications.
+
+#### GP Connect elements
+
+* AllergyIntolerance
+* MedicationRequest.extension[statusReason]
 
 #### GP Connect test data examples
 
+All the items in the GP Connect allergies record.
+
 #### Associated hazards
+
+Hazards 2, 7
