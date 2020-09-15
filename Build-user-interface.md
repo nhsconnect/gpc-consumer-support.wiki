@@ -39,12 +39,26 @@ Hazards 11, 51, 52
 
 ## If I need to display the prescription type what types are there?
 
-####  Clinical relevance
+There are 4 different types of prescription:
+ 
+* Acute
+* Delayed prescribing (a different type of acute)
+* Repeat 
+* Repeat dispensing
 
-#### Overview of how GP Connect supports this
+The diagram above is an example of how these might be displayed. In the view presented above, the 2 acute types are grouped together.
+ 
+Any stopped repeat or repeat dispense drugs are separated out so the date and reason they were stopped is easily visible.
 
-#### GP Connect data items
+There are many options for displaying the data and it will come down to what is best for your users.
 
-#### GP Connect test data examples
+#### GP Connect data elements
 
-#### Associated hazards
+MedicationRequest.extension[prescriptionType]
+
+#### Test data items
+
+All the items in the 2 medications test records are relevant to how to categorise medications.
+
+#### Related hazards
+Hazards 11, 51, 52
