@@ -70,8 +70,6 @@ The following items are examples of issued repeat and repeat dispense medication
 - Furosemide 40mg tablets
 - Contour TS testing strips (Ascensia Diabetes Care UK Ltd)
 
-#### Associated hazards
-
 ## How do I know if the medication wasn't prescribed by the GP practice?
 
 Sometimes GPs need to record information about medication that was prescribed elsewhere, for example by a hospital or bought over the counter in a pharmacy. These types of records are highlighted in GP Connect using the prescribingAgency extension to the MedicationStatement resource. Depending on your use case it may be necessary to indicate the origin of these medications to the end-user of your system. 
@@ -85,8 +83,6 @@ MedicationStatement and MedicationRequest
 #### GP Connect test data examples
 
 Co-codamol 15mg/500mg tablets
-
-#### Associated hazards
 
 ## How do I know if the patient's dosage has changed over time?
 
@@ -125,8 +121,6 @@ The following medication record has a change of dosage information within a repe
 The following medication records have a change across repeat courses and include a prior prescription reference
 * Omeprazole 20mg gastro-resistant capsules 
 
-#### Associated hazards
-
 ## How do I know if the patient's medication item has changed over time?
 
 The medication item may also be changed between generic and trade form. 
@@ -149,15 +143,11 @@ Linked records for a generic / trade switch
 Same medications which are not linked
 * Amoxicillin 250mg capsules / Amoxicillin 500mg capsules
 
-#### Associated hazards
-
 ## How do I know if the medication was dispensed/taken?
 
 At present, there is no way to determine whether a medication has been dispensed or taken.  Once the medication has been prescribed by the GP, it is up to the patient to decide whether to get the medication and take it.  As there is no link between the dispensing system and the GP System, it is not possible to determine whether medication has been dispensed or taken.
 
 ## How are repeat-dispense meds represented?
-
-####  Clinical relevance
 
 When a medication or medical device is repeat-dispensed the patient will be able to pick up the item from the pharmacy without the need for each prescription to be issued by the GP practice. Apart from the practice not needing to issue each prescription, repeat-dispensing works in a similar manner to repeat prescriptions where the doctor is able to determine the number of issues or the time period before needing to visit the doctor again for the prescription to be re-authorised.
 
@@ -168,6 +158,7 @@ Both repeat prescriptions and repeat dispenses are represented in a similar mann
 The difference is that there is now a one-to-many relationship where there can be one MedicationRequest with an intent of plan and it can relate to many MedicationRequest resources that have an intent of order. In this relationship, every time a repeat has been issued it will be represented by a separate MedicationRequest with an intent of order.
 
 For repeat dispensed medication or medical device, some of the resources relating to individual issues may be post-dated if the effective period of the medication or medical device has not elapsed. However, for all MedicationRequest resources with an intent of order the authoredOn date SHOULD be the same as the related MedicationRequest with intent of plan.
+
 #### GP Connect data items
 
 extension[prescriptionType]
@@ -179,6 +170,8 @@ Data type: extension (CodeableConcept)	Optionality: Mandatory	Cardinality
 #### Associated hazards
 
 ## How should I interpret information about repeat courses?
+
+![Mock up of medical record](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/Meds_mockup.png)
 
 The diagram above splits the different methods of prescribing repeat medication into repeat, repeat dispensed and discontinued repeat drugs. 
 
