@@ -22,11 +22,11 @@ It **MUST** then take the display element from the example below and store that 
 
 If this information is then propagated on via export the consuming system should export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data would have seen at the time.
 
-**Processing a translation set
+**Processing a translation set**
 
 In some cases, there may be more than one code in a codable concept. In the example below, there is an EMIS drug code that has a SNOMED translation that will be part of dm+d:
 
-Img
+![EMIS drug code](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/EMIS_drug_code.png)
  
 When processing the above, a consuming system should process the SNOMED code. Where the coding.display element of the EMIS code is not lexically identical to the SNOMED code.display element then the EMIS code.display element **MUST** be displayed to the user, and if the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
 
@@ -35,7 +35,7 @@ When processing the above, a consuming system should process the SNOMED code. Wh
 Where a code has been exported using a degrade code the consuming system **MUST** display the 
 string from the code.text field to the user so they are able to see what the clinician had originally recorded. If the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
 
-<img>
+![Preserved_text](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/preserved_text.png)
  
 #### GP Connect elements
 
@@ -53,12 +53,13 @@ Hazard 2
 
 ## How are medical devices treated in GP Connect?
 
-####  Clinical relevance
+Medical devices are treated in the same way as any other medication in GP Connect. The vast majority will be dm+d coded and they can be any type of prescription acute, repeat, etc. They can be discontinued or unissued and behave identically to any other medication would do in GP Connect.
 
-#### Overview of how GP Connect supports this
+#### GP Connect elements
 
-#### GP Connect data items
+Medication.code
 
 #### GP Connect test data examples
 
-#### Associated hazards
+P1_29
+
