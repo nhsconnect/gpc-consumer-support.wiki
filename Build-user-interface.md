@@ -16,9 +16,9 @@ When working with your users to build your application some things to consider a
 
 * how can you make the information concise and easy to navigate?
 * what are the key things your users need to know?
-**  how recently a medication was issued
-** whether a medication was stopped due to an allergy
-** what is an appropriate time frame for the information to cover?
+  * how recently a medication was issued
+  * whether a medication was stopped due to an allergy
+  * what is an appropriate time frame for the information to cover?
 * what level of detail do your users need?
 * will the application have different use cases that need different views of the data?
 
