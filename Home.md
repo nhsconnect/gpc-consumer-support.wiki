@@ -14,7 +14,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [INT Setup Guidance ](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
-* [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
+* [[Assurance test data]]
 
 * [Clinical Safety and Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log)
 
