@@ -11,7 +11,7 @@ The rules for restricting medications returned on or after the date specified, a
 
 _Part parameter: may only be provided if includeMedication is set._
 
-#### GP Connect data elements
+#### GP Connect FHIR&reg; elements
 
 When the medicationSearchFromDate parameter is set:
 * all medications which are active on or after the medicationSearchFromDate MUST be returned
@@ -52,7 +52,7 @@ The GP Connect clinical team has suggested that considering the medications that
 
 This would take into account any medications that may have in theory reached the end of the course, but which the patient may still be taking. It is reasonable to assume that if a medication has not been issued in over 6 months then it is no longer current.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 MedicationRequest.extension[prescriptionType]
 
