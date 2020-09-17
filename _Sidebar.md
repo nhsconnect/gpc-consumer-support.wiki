@@ -20,5 +20,5 @@
 
 [Service Support](https://github.com/nhsconnect/gpc-consumer-support/wiki/Service-Support)
 
-**[Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)**
+[Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
 
