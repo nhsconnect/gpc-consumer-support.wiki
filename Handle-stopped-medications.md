@@ -31,6 +31,8 @@ Some examples are:
 - Rosuvastatin 20mg tablets
 - Fluoxetine 20mg capsules
 
+#### Associated hazards
+
 ## How do I know if the patient is allergic to the medication?
 
 To know what allergies a patient has the user/system must request the allergies from GP Connect. 
@@ -39,7 +41,7 @@ If a medication has been stopped by the GP then the reason and the date it was s
 
 Although the reason may sometimes be due to an allergy, in order to see all a patient's allergies these should be requested separately from the medications.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 * AllergyIntolerance
 * MedicationRequest.extension[statusReason]
