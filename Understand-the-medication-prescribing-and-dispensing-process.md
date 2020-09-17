@@ -70,19 +70,23 @@ The following items are examples of issued repeat and repeat dispense medication
 - Furosemide 40mg tablets
 - Contour TS testing strips (Ascensia Diabetes Care UK Ltd)
 
+#### Associated hazards
+
 ## How do I know if the medication wasn't prescribed by the GP practice?
 
 Sometimes GPs need to record information about medication that was prescribed elsewhere, for example by a hospital or bought over the counter in a pharmacy. These types of records are highlighted in GP Connect using the prescribingAgency extension to the MedicationStatement resource. Depending on your use case it may be necessary to indicate the origin of these medications to the end-user of your system. 
 
 Unissued medications/medical devices and medications/medical devices that have been prescribed elsewhere are different concepts but modelled in a similar manner. They will both have been added to the system by a clinician at the practice and will be represented by a MedicationStatement and a MedicationRequest with an intent of plan, but with no further resources. This reflects that no orders have been placed for these medications/medical devices by the GP practice. Medications/medical devices that were prescribed elsewhere will be flagged as such by populating the PrescribingAgency extension in the Medication Statement.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 MedicationStatement and MedicationRequest
 
 #### GP Connect test data examples
 
 Co-codamol 15mg/500mg tablets
+
+#### Associated hazards
 
 ## How do I know if the patient's dosage has changed over time?
 
@@ -98,7 +102,7 @@ GP Connect includes all issues of a repeat medication by default so that the con
 GP Connect will link all prescription records from the provider with the same medication item (where that medication is identical across repeat courses see also …) so they can easily be sorted and displayed if required. 
 GP Connect may also include a reference to a prior prescription where there has been a re-authorisation enabling a chain of prescriptions to be traced back.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 Data items where dosage changes within a repeat course (no re-authorisation)
 * Date of dosage change: `MedicationStatement.extension(dosageLastChanged)`
@@ -121,6 +125,8 @@ The following medication record has a change of dosage information within a repe
 The following medication records have a change across repeat courses and include a prior prescription reference
 * Omeprazole 20mg gastro-resistant capsules 
 
+#### Associated hazards
+
 ## How do I know if the patient's medication item has changed over time?
 
 The medication item may also be changed between generic and trade form. 
@@ -130,7 +136,7 @@ Generally, separate prescription for equivalent but different medications will n
 The medication item will be coded and the consumer could use that information to identify similar or equivalent medications.
 In some cases, where the prescription has been directly changed from one medication to another such as a generic / trade switch, there may be a direct reference to the previous prescription thereby enabling the records to be linked.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 Identification of a linked prior prescription (for any reason not just generic / trade switch)
 * Prior prescription: MedicationRequest.priorPrescription
@@ -142,6 +148,8 @@ Linked records for a generic / trade switch
 
 Same medications which are not linked
 * Amoxicillin 250mg capsules / Amoxicillin 500mg capsules
+
+#### Associated hazards
 
 ## How do I know if the medication was dispensed/taken?
 
@@ -159,7 +167,7 @@ The difference is that there is now a one-to-many relationship where there can b
 
 For repeat dispensed medication or medical device, some of the resources relating to individual issues may be post-dated if the effective period of the medication or medical device has not elapsed. However, for all MedicationRequest resources with an intent of order the authoredOn date SHOULD be the same as the related MedicationRequest with intent of plan.
 
-#### GP Connect data items
+#### GP Connect FHIR&reg; elements
 
 extension[prescriptionType]
 
@@ -179,7 +187,7 @@ The example shows a summary of each course of the repeat drug without containing
 
 Depending on the use case, it may also be helpful for a clinician to see the details of the issues of each repeat drug. One way to display this may be to click through on a single medication to a list of all the issues which may be displayed using similar fields to the ‘Acute’ table above.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 MedicationRequest.extension[prescriptionType]
 
