@@ -37,13 +37,13 @@ string from the code.text field to the user so they are able to see what the cli
 
 ![Preserved_text](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/preserved_text.png)
  
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 AllergyIntolerance.code
 
 Medication.code
 
-#### Test data items
+#### GP Connect test data items
 
 P1_14, P1_20 
 
@@ -55,7 +55,7 @@ Hazard 2
 
 Medical devices are treated in the same way as any other medication in GP Connect. The vast majority will be dm+d coded and they can be any type of prescription acute, repeat, etc. They can be discontinued or unissued and behave identically to any other medication would do in GP Connect.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 Medication.code
 
@@ -63,3 +63,4 @@ Medication.code
 
 P1_29
 
+#### Related hazards
