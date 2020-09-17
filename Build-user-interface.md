@@ -24,10 +24,9 @@ When working with your users to build your application some things to consider a
 
 The better you understand how the application will be used, the more appropriate your design can be. The diagram above is one example of how medications data may be displayed and would be appropriate for a use case such as out of hours (OOH) care or for a clinician in secondary care to see what medications a patient is taking.
 
-#### GP Connect elements
+#### GP Connect FHIR&reg; elements
 
 All elements in [Medication](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication.html), [Medication Statement](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication.html) and [Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html).
-
 
 #### GP Connect test data examples
 
@@ -52,13 +51,14 @@ Any stopped repeat or repeat dispense drugs are separated out so the date and re
 
 There are many options for displaying the data and it will come down to what is best for your users.
 
-#### GP Connect data elements
+#### GP Connect FHIR&reg; elements
 
 MedicationRequest.extension[prescriptionType]
 
-#### Test data items
+#### GP Connect test data items
 
 All the items in the 2 medications test records are relevant to how to categorise medications.
 
 #### Related hazards
+
 Hazards 11, 51, 52
