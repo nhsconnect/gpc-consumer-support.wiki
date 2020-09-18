@@ -57,7 +57,7 @@ Medical devices are treated in the same way as any other medication in GP Connec
 
 #### GP Connect FHIR&reg; elements
 
-Medication.code
+[Medication.code](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medication.html#code)
 
 #### GP Connect test data examples
 
