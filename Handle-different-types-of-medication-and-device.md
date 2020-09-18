@@ -39,9 +39,9 @@ string from the code.text field to the user so they are able to see what the cli
  
 #### GP Connect FHIR&reg; elements
 
-AllergyIntolerance.code
+[AllergyIntolerance.code](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_allergyintolerance.html#code)
 
-Medication.code
+[Medication.code](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medication.html#code)
 
 #### GP Connect test data items
 
