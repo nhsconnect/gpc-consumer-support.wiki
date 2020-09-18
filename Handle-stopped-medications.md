@@ -13,8 +13,8 @@ Other circumstances may also result in a stopped status.
 #### GP Connect FHIR&reg; elements
 
 The `stopped` status is found in the following status elements
-- [medicationStatement.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#status)
-- [medicationRequest.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#status)
+- [MedicationStatement.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#status)
+- [MedicationRequest.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#status)
 
 The reason the medication was stopped or discontinued is found in the following element
 - [MedicationRequest.extension(statusReason)](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#extensionstatusreason)
@@ -43,8 +43,8 @@ Although the reason may sometimes be due to an allergy, in order to see all a pa
 
 #### GP Connect FHIR&reg; elements
 
-* AllergyIntolerance
-* MedicationRequest.extension[statusReason]
+* [AllergyIntolerance](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_allergyintolerance.html)
+* [MedicationRequest.extension[statusReason]](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medicationrequest.html#extensionstatusreason)
 
 #### GP Connect test data examples
 
