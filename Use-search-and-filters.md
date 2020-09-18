@@ -54,7 +54,7 @@ This would take into account any medications that may have in theory reached the
 
 #### GP Connect FHIR&reg; elements
 
-MedicationRequest.extension[prescriptionType]
+[Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html)
 
 #### GP Connect test data examples
 
