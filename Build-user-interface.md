@@ -26,7 +26,7 @@ The better you understand how the application will be used, the more appropriate
 
 #### GP Connect FHIR&reg; elements
 
-All elements in [Medication](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication.html), [Medication Statement](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication.html) and [Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html).
+All elements in [Medication](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication.html), [Medication Statement](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationstatement.html) and [Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html).
 
 #### GP Connect test data examples
 
@@ -53,7 +53,7 @@ There are many options for displaying the data and it will come down to what is 
 
 #### GP Connect FHIR&reg; elements
 
-MedicationRequest.extension[prescriptionType]
+[Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html)
 
 #### GP Connect test data items
 
