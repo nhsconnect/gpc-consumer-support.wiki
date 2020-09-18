@@ -53,7 +53,7 @@ There are many options for displaying the data and it will come down to what is 
 
 #### GP Connect FHIR&reg; elements
 
-[Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html)
+[MedicationRequest.extension[prescribingAgency]](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medicationstatement.html#extensionprescribingagency)
 
 #### GP Connect test data items
 
