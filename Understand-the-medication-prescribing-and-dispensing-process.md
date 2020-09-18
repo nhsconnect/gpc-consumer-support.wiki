@@ -80,7 +80,7 @@ Unissued medications/medical devices and medications/medical devices that have b
 
 #### GP Connect FHIR&reg; elements
 
-MedicationStatement and MedicationRequest
+All elements in [Medication Statement](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationstatement.html) and [Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html).
 
 #### GP Connect test data examples
 
