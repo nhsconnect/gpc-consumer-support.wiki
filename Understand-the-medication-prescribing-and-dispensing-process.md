@@ -104,17 +104,17 @@ GP Connect may also include a reference to a prior prescription where there has 
 #### GP Connect FHIR&reg; elements
 
 Data items where dosage changes within a repeat course (no re-authorisation)
-* Date of dosage change: `MedicationStatement.extension(dosageLastChanged)`
-* Warning of dosage change: `MedicationStatement.dosage.text`
+* Date of dosage change: [MedicationStatement.extension(dosageLastChanged)](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#extensiondosagelastchanged)
+* Warning of dosage change: [MedicationStatement.dosage.text](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#dosagetext)
 
 **NB** The equivalent dosage information in medicationRequest does not include the change warning
 
 Differences may occur across resources instances for the following elements
-* MedicationRequest.dosageInstruction
-* MedicationRequest.dispenseRequest
+* [MedicationRequest.dosageInstruction](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#dosageinstructiontext)
+* [MedicationRequest.dispenseRequest](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#dispenserequestquantity)
 
 Identification of a re-authorised prescription (for any reason not just dosage changes)
-* Prior prescription: MedicationRequest.priorPrescription
+* Prior prescription: [MedicationRequest.priorPrescription](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#priorprescription)
 
 #### GP Connect test data examples
 
@@ -128,17 +128,21 @@ The following medication records have a change across repeat courses and include
 
 ## How do I know if the patient's medication item has changed over time?
 
-The medication item may also be changed between generic and trade form. 
+The medication item may be changed for example changes in medication strength or changes between generic and trade. 
 Being able to recognise these changes may be key to understanding how long a medication has been taken by the patient and how that medication has changed over time.
 
-Generally, separate prescription for equivalent but different medications will not be linked in any way in the message.
+Generally, separate prescription for equivalent but different medication items will not be linked in any way in the message.
 The medication item will be coded and the consumer could use that information to identify similar or equivalent medications.
 In some cases, where the prescription has been directly changed from one medication to another such as a generic / trade switch, there may be a direct reference to the previous prescription thereby enabling the records to be linked.
 
 #### GP Connect FHIR&reg; elements
 
+The medication resource is referenced from the following elements from which the medication item code can be utilised
+* [medicationStatement.medicationReference](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#medicationreference)
+* [medicationRequest.medication](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#medication)
+
 Identification of a linked prior prescription (for any reason not just generic / trade switch)
-* Prior prescription: MedicationRequest.priorPrescription
+* Prior prescription: [MedicationRequest.priorPrescription](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#priorprescription)
 
 #### GP Connect test data examples
 
