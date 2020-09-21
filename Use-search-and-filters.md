@@ -9,8 +9,6 @@ The rules for restricting medications returned on or after the date specified, a
 * medicationSearchFromDate MUST be populated with a date less than or equal to the current date.  
 * medicationSearchFromDate MUST be populated with whole dates only (for example, 2017-02-01) - that is, no partial dates, or with a time period or offset. 
 
-_Part parameter: may only be provided if includeMedication is set._
-
 #### GP Connect FHIR&reg; elements
 
 When the medicationSearchFromDate parameter is set:
