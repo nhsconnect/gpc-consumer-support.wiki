@@ -60,7 +60,7 @@ Hazard 2
 
 ## How are medical devices treated in GP Connect?
 
-Medical devices are treated in the same way as any other medication in GP Connect. The vast majority will be dm+d coded and they can be any type of prescription acute, repeat, etc. They can be discontinued or unissued and behave identically to any other medication would do in GP Connect.
+Medical devices are treated in the same way as any other medication in GP Connect. The vast majority will be dm+d coded and they can be any type of prescription acute, repeat, etc. They can be discontinued or unissued and behave identically to any other medication in GP Connect.
 
 #### GP Connect FHIR&reg; elements
 
