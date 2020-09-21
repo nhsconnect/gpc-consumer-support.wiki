@@ -26,7 +26,9 @@ In some cases, there may be more than one code in a codeable concept. In the exa
 
 ![EMIS drug code](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/EMIS_drug_code.png)
  
-When processing the above, a consuming system should process the SNOMED code. Where the coding.display element of the EMIS code is not lexically identical to the SNOMED coding.display element then the EMIS coding.display element **MUST** be displayed to the user, and if the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
+When processing the above, a consuming system should process the SNOMED code. 
+
+If the coding.display elements are not lexically identical then the coding.display where the coding.userSelected element which is set to 'TRUE' **MUST** be displayed to the user. If the data may be exported at a later time this text **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
 
 **Processing a degrade**
 
