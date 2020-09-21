@@ -12,13 +12,13 @@ If the ‘system’ represents a terminology that the consuming system understan
 
 If the consuming system does not understand the terminology, then it can use the relevant SNOMED degrade code. In this case, it would be:
 
-    196421000000109 >>>	   Transfer-degraded medication entry 
+    196421000000109    Transfer-degraded medication entry 
 
 It **MUST** then take the display element from the example below and store that with the degrade code to the user:
 
 ![Display element](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/display_element.png)
 
-If this information is then propagated on via export the consuming system should export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data would have seen at the time.
+If this information is then propagated on via export the consuming system should export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data at the GP practice would have seen at the time.
 
 **Processing a translation set**
 
