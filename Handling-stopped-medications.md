@@ -2,7 +2,7 @@
 
 Medications which have been stopped or discontinued may provide significant information which may influence prescribing decisions.
 A stopped or discontinued medication may provide details of adverse reactions to a medication although full details of allergies or adverse reaction are only available in the allergies and adverse reactions resource (further information below).
-It may also indicate that a medication was ineffective.
+It may also indicate another reason that a medication was stopped, for example, that a medication was ineffective.
 It is important that the consuming system can highlight stopped or discontinued medications where this is significant to its users.
 
 GP Connect requires providers to return a 'stopped' status for all medications where a medication/medical device is stopped or discontinued and include a textual stop reason.
