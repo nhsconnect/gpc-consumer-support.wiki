@@ -18,15 +18,15 @@ It **MUST** then take the display element from the example below and store that 
 
 ![Display element](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/display_element.png)
 
-If this information is then propagated on via export the consuming system should export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data at the GP practice would have seen at the time.
+If this information is then propagated on via export the consuming system **MUST** export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data at the GP practice would have seen at the time.
 
 **Processing a translation set**
 
-In some cases, there may be more than one code in a codable concept. In the example below, there is an EMIS drug code that has a SNOMED translation that will be part of dm+d:
+In some cases, there may be more than one code in a codeable concept. In the example below, there is an EMIS drug code that has a SNOMED translation that will be part of dm+d:
 
 ![EMIS drug code](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/EMIS_drug_code.png)
  
-When processing the above, a consuming system should process the SNOMED code. Where the coding.display element of the EMIS code is not lexically identical to the SNOMED code.display element then the EMIS code.display element **MUST** be displayed to the user, and if the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
+When processing the above, a consuming system should process the SNOMED code. Where the coding.display element of the EMIS code is not lexically identical to the SNOMED coding.display element then the EMIS coding.display element **MUST** be displayed to the user, and if the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
 
 **Processing a degrade**
 
