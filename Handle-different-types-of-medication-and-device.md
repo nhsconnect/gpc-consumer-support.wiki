@@ -1,8 +1,8 @@
 ## How should I process medications that are not SNOMED coded?
 
-Some data that is returned by GP Connect may not be SNOMED coded. Find out about variations in coding and how to process them in the [Populating the codable concept](https://gpc-structured-1-5-0.netlify.app/pages/accessrecord_structured/GuidanceOnCodeableConcept.pdf) document. 
+Some data that is returned by GP Connect may not be SNOMED coded. Details about the variations in coding and how to process them are available in the [Populating the codable concept](https://gpc-structured-1-5-0.netlify.app/pages/accessrecord_structured/GuidanceOnCodeableConcept.pdf) document. 
 
-Data that is received may be coded in another terminology. For example, Read2 or multilex may not contain a code and only have the code.text field populated or may be populated with a record degrade code.
+Data that is received may be coded in another terminology or coded as a degraded item that contains a textual representation of the medication. Other examples of alternative terminoligies to SNOMED are Read2 or multilex. A medication may not contain a code and only have the code.text field populated or may be populated with a record degrade code.
 
 When processing the codable concept the following order of processing is likely to be appropriate for systems that are SNOMED compliant.
 
