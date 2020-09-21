@@ -7,8 +7,6 @@ It is important that the consuming system can highlight stopped or discontinued 
 
 GP Connect requires providers to return a 'stopped' status for all medications where a medication/medical device is stopped or discontinued and include a textual stop reason.
 This status is to be used in all circumstances when the medication is stopped prior to the intended course completion not just for adverse circumstances as described above. 
-In addition to those significant circumstances, a medication will be returned as 'stopped' where the dosage instructions of a medication/medical device plan is amended leading to a new authorisation or where the medication/medical device (including a Proprietary/Generic switch) of a medication/medical device plan is amended. 
-Other circumstances may also result in a stopped status.
 
 #### GP Connect FHIR&reg; elements
 
