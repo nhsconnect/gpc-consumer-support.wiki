@@ -4,7 +4,7 @@ The image above shows one way that medications retrieved from GP Connect may be 
 
 It's split into 4 different sections so the user/clinician who is interpreting the data can easily find the data they need. It also allows for the detail about each medication to be different depending on the heading it is under, which makes it possible to provide more relevant information to the clinician - for example, the discontinued repeats contains fields for when the medication was stopped and why it was stopped.
 
-For repeats, it is possible to see when the drug was last issued and how many times it has been issued, but does not clutter the screen with details of every repeat issue.
+For repeats, it is possible to see when the drug was last issued and how many times it has been issued but does not clutter the screen with details of every repeat issue.
 
 ## Which fields do I need to display to my users?
 
