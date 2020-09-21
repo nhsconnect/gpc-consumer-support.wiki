@@ -22,7 +22,7 @@ If this information is then propagated on via export the consuming system **MUST
 
 The above EMIS code would look like the example below if de-graded and then re-exported.
 
-![Degrade example](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/DegradeExample.png)
+![Degrade example](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/DegradeExample.PNG)
 
 **Processing a translation set**
 
