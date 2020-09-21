@@ -40,7 +40,7 @@ This preserves the text originally entered by the clinician at the GP practice.
 **Processing a degrade**
 
 Where a code has been exported using a degrade code the consuming system **MUST** display the 
-string from the code.text field to the user so they are able to see what the clinician had originally recorded. If the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
+string from the code.text field to the user so they are able to see what the clinician had originally recorded. If the data may be exported at a later time this **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician at the GP practice.
 
 ![Preserved_text](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/preserved_text.png)
  
