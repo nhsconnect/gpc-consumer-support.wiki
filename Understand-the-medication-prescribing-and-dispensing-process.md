@@ -34,11 +34,10 @@ There are two items for aspirin with different coding and text
 It may be important to understand when the patient last received a prescription for a medication or to view the history of prescription issues for a medication.
 There may also be occasions where there is a medication prescription on a patient's record which has not been issued to the patient.
 
-GP Connect offers a variety of means to see whether the medication has been issued, when it was last issued and where there are more than one issue, when each one occurred.
-The availability and interpretation of this information depends somewhat on the prescription type (acute, repeat or repeat dispense).
-The last issue date can be used in all circumstances to identify when the GP last issued the prescription or course of prescriptions in the case of a repeat dispense medication prescription type.
+GP Connect offers a variety of means to see whether the medication has been issued, when it was last issued and gives details of each individual issue. 
+Where the last issue date is present it indicates that the medication has been issued at least once. 
 The last issue date will be absent when the medication has not been issued by the GP.
-Consumers should note that medications recorded as 'prescribed by another organisation' will not include a last issued date but may have issued and taken by the patient and thus the absence of a last issued date is not fully diagnostic of a medication never having been issued to the patient.
+Consumers should note that medications recorded as 'prescribed by another organisation' will not include a last issued date but may have been issued and taken by the patient.
 Care should also be taken with repeat dispense medication where the GP will issue the full course of medication and the last issue date therefore relates to the first issue / issue of the full course.
 
 A repeat medication course includes a count of how many prescriptions have been issued for the course to date (for the current authorisation).
