@@ -4,8 +4,6 @@ Some data that is returned by GP Connect may not be SNOMED coded. Details about 
 
 Data that is received may be coded in another terminology or coded as a degraded item that contains a textual representation of the medication. Other examples of alternative terminoligies to SNOMED are Read2 or multilex. A medication may not contain a code and only have the code.text field populated or may be populated with a record degrade code.
 
-When processing the codable concept the following order of processing is likely to be appropriate for systems that are SNOMED compliant.
-
 **Processing a code other than SNOMED**
 
 Where an item has been coded in a GP system using a code other than SNOMED and there is no translation, then you will receive a coding element with a different system entry.
