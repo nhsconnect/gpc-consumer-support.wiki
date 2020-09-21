@@ -18,7 +18,11 @@ It **MUST** then take the display element from the example below and store that 
 
 ![Display element](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/display_element.png)
 
-If this information is then propagated on via export the consuming system **MUST** export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data at the GP practice would have seen at the time.
+If this information is then propagated on via export the consuming system **MUST** export it as a SNOMED degrade code with the code.text element containing the ‘display’, which is what the clinician that entered the data at the GP practice would have seen at the time. 
+
+The above EMIS code would look like the example below if de-graded and then re-exported.
+
+![EMIS drug code](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/degradeExample.png)
 
 **Processing a translation set**
 
