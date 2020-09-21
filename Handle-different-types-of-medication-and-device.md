@@ -28,7 +28,14 @@ In some cases, there may be more than one code in a codeable concept. In the exa
  
 When processing the above, a consuming system should process the SNOMED code. 
 
-If the coding.display elements are not lexically identical then the coding.display where the coding.userSelected element which is set to 'TRUE' **MUST** be displayed to the user. If the data may be exported at a later time this text **MUST** be stored and exported in the code.text field. This preserves the text originally entered by the clinician.
+If the coding.display elements are not lexicaly identical then in order to preserve the originally input text this must be processed as follows,
+
+ - Identify the originally entered coding element using the coding.userSelected element which is set to 'TRUE'
+ - Select the coding.display element from this instance of coding
+ - This string of text **MUST** be displayed to the user of the consumer application.  
+ - If the data may be exported at a later time this text **MUST** be stored and exported in the code.text field. 
+
+This preserves the text originally entered by the clinician at the GP practice.
 
 **Processing a degrade**
 
