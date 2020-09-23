@@ -11,7 +11,7 @@ The [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/
 
 * [Handling different types of medication, terminologies and devices](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device)
 
-* [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-stopped-medications)
+* [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications)
 
 
 
