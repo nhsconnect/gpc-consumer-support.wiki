@@ -3,16 +3,34 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 The [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required. The [hazard log](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/GP_Connect_Hazard_Log_Consumers_v0.8_DRAFT.xlsx) identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system. Both the test data spreadsheet and hazard log are referred to in the help pages below.
 
-* [Building a user interface](https://github.com/nhsconnect/gpc-consumer-support/wiki/Build-user-interface)
+## [Building a user interface](https://github.com/nhsconnect/gpc-consumer-support/wiki/Build-user-interface)
 
-* [Using search and filters](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
+* [Which fields do I need to display to my users?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Build-user-interface#which-fields-do-i-need-to-display-to-my-users)
+* [If I need to display the prescription type what types are there?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Build-user-interface#if-i-need-to-display-the-prescription-type-what-types-are-there)
 
-* [Understanding the medication prescribing and dispensing process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
+## [Using search and filters](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
 
-* [Handling different types of medication, terminologies and devices](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device)
+* [How does the date filter work?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters#how-does-the-date-filter-work)
+* [How do I know what the patient's current meds are?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters#how-do-i-know-what-the-patients-current-meds-are)
 
-* [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications)
+## [Understanding the medication prescribing and dispensing process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
 
+* [How do I find out if a patient has been prescribed a certain medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-find-out-if-a-patient-has-been-prescribed-a-certain-medication)
+* [How can I tell whether the medication has been issued/was last issued?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-can-i-tell-whether-the-medication-has-been-issuedwas-last-issued)
+* [How do I know if the medication wasn't prescribed by the GP practice?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-medication-wasnt-prescribed-by-the-gp-practice)
+* [How do I know if the patient's dosage has changed over time?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-patients-dosage-has-changed-over-time)
+* [How do I know if the patient's medication item has changed over time?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-patients-medication-item-has-changed-over-time)
+* [How do I know if the medication was dispensed/taken?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-medication-was-dispensedtaken)
+* [How are repeat-dispense meds represented?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-are-repeat-dispense-meds-represented)
+* [How should I interpret information about repeat courses?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-should-i-interpret-information-about-repeat-courses)
 
+## [Handling different types of medication, terminologies and devices](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device)
 
+* [How should I process medications that are not SNOMED coded?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device#how-should-i-process-medications-that-are-not-snomed-coded)
+* [How are medical devices treated in GP Connect?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device#how-are-medical-devices-treated-in-gp-connect)
+
+## [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
+
+* [How should I handle stopped/discontinued medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-should-i-handle-stoppeddiscontinued-medication)
+* [How do I know if the patient is allergic to the medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
 
