@@ -61,6 +61,7 @@ Hazards 2, 7
 
 **Test data help pages**
 
+* [Home - Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
 * [Building a user interface](https://github.com/nhsconnect/gpc-consumer-support/wiki/Build-user-interface)
 * [Using search and filters](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
 * [Understanding the medication prescribing and dispensing process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
