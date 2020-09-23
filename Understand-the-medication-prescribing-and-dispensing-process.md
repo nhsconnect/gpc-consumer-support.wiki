@@ -29,7 +29,7 @@ There are two items for aspirin with different coding and text
 
 #### Associated hazards
 
-## How can I tell whether the medication has been issued / was last issued?
+## How can I tell whether the medication has been issued/was last issued?
 
 It may be important to understand when the patient last received a prescription for a medication or to view the history of prescription issues for a medication.
 There may also be occasions where there is a medication prescription on a patient's record which has not been issued to the patient.
