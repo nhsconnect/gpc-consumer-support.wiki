@@ -1,19 +1,19 @@
 ## How does the date filter work?
 
-Medications can be requested for a given period e.g. a date in the past until todays date, or alternatively, all medications can be requested regardless of date.
-If a date range is required, the medicationSearchFromDate field is used to identify the start date of the requested medications search period. An end date cannot be requested, so that all searches go to the end of the patient’s record.  This ensures that all current and future medications are returned and are not missed for all searches carried out.
+Medications can be requested for a given period - for example, a date in the past until today's date or, alternatively, all medications can be requested regardless of date.
+If a date range is required, the [medicationSearchFromDate](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date) field is used to identify the start date of the requested medications search period. An end date cannot be requested, so that all searches go to the end of the patient’s record. This ensures that all current and future medications are returned and are not missed for all searches carried out.
 
-The rules for restricting medications returned on or after the date specified, are:  
-* If the medicationSearchFromDate is not specified, all medication will be returned.  
-* If the medicationSearchFromDate is populated, all medications which are active on or after the medicationSearchFromDate MUST be returned.  
-* medicationSearchFromDate MUST be populated with a date less than or equal to the current date.  
-* medicationSearchFromDate MUST be populated with whole dates only (for example, 2017-02-01) - that is, no partial dates, or with a time period or offset. 
+The rules for restricting medications returned on or after the date specified are:  
+* if the medicationSearchFromDate is not specified, all medications will be returned  
+* if the medicationSearchFromDate is populated, all medications which are active on or after the medicationSearchFromDate MUST be returned  
+* medicationSearchFromDate MUST be populated with a date less than or equal to the current date  
+* medicationSearchFromDate MUST be populated with whole dates only (for example, 2017-02-01) - that is, no partial dates, or with a time period or offset 
 
 #### GP Connect FHIR&reg; elements
 
 When the medicationSearchFromDate parameter is set:
 * all medications which are active on or after the medicationSearchFromDate MUST be returned
-    * A medication is considered active between its effective.start and effective.end (inclusive)
+    * a medication is considered active between its effective.start and effective.end (inclusive)
         * when a medication does not have an effective.end:
             * an acute medication is considered active on its effective.start only
             * a repeat medication is considered on-going and is active from its effective.start
@@ -34,7 +34,7 @@ Test data example (provided test data)
 
 ![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.png)
 
-Below shows the expected results from the above test data - however, please note that the demonstrator may not support all searches.
+Below shows the expected results from the above test data. However, note that the demonstrator may not support all searches.
 
 ![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/AR%20Structured%20p1%20consumer%20test%20data%20v0.6%20Search%20Results.png)
 
@@ -46,7 +46,7 @@ None identified
 
 In primary care, there is no consistent definition of what medications are current. Each of the GP system suppliers defines it slightly differently and in some clinical systems it is also configurable, so can vary from practice to practice that have the same system.
 
-The GP Connect clinical team has suggested that considering the medications that have had issues which have an effective period that spans the last 6 months could be considered as the current medications. 
+The GP Connect clinical team has suggested that medications that have had issues with an effective period spanning the last 6 months could be considered as the current medications. 
 
 This would take into account any medications that may have in theory reached the end of the course, but which the patient may still be taking. It is reasonable to assume that if a medication has not been issued in over 6 months then it is no longer current.
 
