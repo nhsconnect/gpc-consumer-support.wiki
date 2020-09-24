@@ -43,7 +43,7 @@ We've answered some common questions in the pages below.
 ### [Handling different types of medication, terminology, and device](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device)
 
 * [How should I process medications that are not SNOMED coded?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device#how-should-i-process-medications-that-are-not-snomed-coded)
-* [How are medical devices treated in GP Connect?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication-and-device#how-are-medical-devices-treated-in-gp-connect)
+* [How are medical devices treated in GP Connect?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device#how-are-medical-devices-treated-in-gp-connect)
 
 ### [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
 
