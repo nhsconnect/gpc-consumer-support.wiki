@@ -16,6 +16,8 @@ This a repository of information to support consuming suppliers through their as
 
 * [[Assurance Test Data]]
 
+* [Consumer Test Scripts]
+
 * [Clinical Safety and Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log)
 
 * [DPIA - Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/wiki/DPIA---Data-Protection-Impact-Assessment)
