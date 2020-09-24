@@ -16,7 +16,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [[Assurance Test Data]]
 
-* [Consumer Test Scripts]
+* [Assurance Test Scripts](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Test-Scripts)
 
 * [Clinical Safety and Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log)
 
