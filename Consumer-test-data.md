@@ -3,11 +3,11 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 The test data will evolve with changes in the specification or additional scenarios identified to support testing. It is not intended to cover every data permutation, but it does cover a wide variety of common and edge cases from all GP suppliers. Some scenarios may be specific to some providers, but not all.
 
-## Test files:
+## Supporting materials:
 
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) - this spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
-* [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/GP_Connect_Hazard_Log_Consumers_v0.8_DRAFT.xlsx) - identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system. 
+* [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log#hazard-log) - identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system. 
 
 ## Frequently asked questions
 We've worked with consumers previously to help them understand the data they receive from the GP Connect API. This has enabled them to process the data and display it to their users in a clinically safe way (complying with clinical safety standards: [SCCI0160 and SCCI0129](https://developer.nhs.uk/apis/gpconnect-1-2-7/designprinciples_clinical_safety_principles.html)). 
