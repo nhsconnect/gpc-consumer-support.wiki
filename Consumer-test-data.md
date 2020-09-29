@@ -3,7 +3,7 @@ The [GP Connect demonstrator](https://orange.testlab.nhs.uk/) test data is desig
 
 The test data will evolve with changes in the specification or additional scenarios identified to support testing. It is not intended to cover every data permutation, but it does cover a wide variety of common and edge cases from all GP suppliers. Some scenarios may be specific to some providers, but not all.
 
-## Supporting materials:
+## Supporting materials
 
 * [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) - this spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
