@@ -45,8 +45,8 @@ We've answered some common questions in the pages below.
 * [How should I process medications that are not SNOMED coded?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device#how-should-i-process-medications-that-are-not-snomed-coded)
 * [How are medical devices treated in GP Connect?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device#how-are-medical-devices-treated-in-gp-connect)
 
-### [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
+### [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications)
 
-* [How should I handle stopped/discontinued medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-should-i-handle-stoppeddiscontinued-medication)
+* [How should I handle stopped (actively discontinued) medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-should-i-handle-stopped-actively-discontinued-medication)
 * [How do I know if the patient is allergic to the medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
 
