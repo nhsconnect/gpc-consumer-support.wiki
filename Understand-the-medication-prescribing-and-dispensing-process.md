@@ -4,7 +4,7 @@ Any check for medication history should include discussion with the patient and 
 Whilst accessing the registered GP's full patient medication history via GP Connect is likely to provide the most complete source of medication details available, it may still be incomplete.
 
 When viewing or applying data searches to a patient medication history to search for a particular medication, the consuming system should be aware of the naming conventions used for medications via GP Connect.
-GP Connect may use any of the dm+d formats with SNOMED CT or other coding.
+GP Connect may use any of the dm+d ([this is the NHS standard drug dictionary see the guidance here for more detail](https://www.nhsbsa.nhs.uk/sites/default/files/2018-09/dm%2Bd%20description%20guidance%20v1.0.docx)) formats with SNOMED CT or other coding.
 Currently, medications are most commonly in a VMP or AMP form, but other forms are possible.
 Medications will occasionally be shared uncoded as text only. 
  
