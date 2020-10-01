@@ -33,11 +33,11 @@ We've answered some common questions in the pages below.
 
 * [How do I find out if a patient has been prescribed a certain medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-find-out-if-a-patient-has-been-prescribed-a-certain-medication)
 * [How can I tell whether the medication has been issued/was last issued?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-can-i-tell-whether-the-medication-has-been-issuedwas-last-issued)
-* [How do I know if the medication wasn't prescribed by the GP practice?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-medication-wasnt-prescribed-by-the-gp-practice)
+* [How do I know if the medication was being managed by an organisation other than the GP practice?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-medication-was-being-managed-by-an-organisation-other-than-the-gp-practice)
 * [How do I know if the patient's dosage has changed over time?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-patients-dosage-has-changed-over-time)
 * [How do I know if the patient's medication item has changed over time?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-patients-medication-item-has-changed-over-time)
 * [How do I know if the medication was dispensed/taken?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-medication-was-dispensedtaken)
-* [How are repeat-dispense meds represented?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-are-repeat-dispense-meds-represented)
+* [How are repeat-dispense medications represented?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-are-repeat-dispense-medications-represented)
 * [How should I interpret information about repeat courses?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-should-i-interpret-information-about-repeat-courses)
 
 ### [Handling different types of medication, terminology, and device](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device)
