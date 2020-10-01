@@ -101,7 +101,7 @@ Where a provider cannot support this and a prescription has changed in dosage th
 GP Connect includes all issues of a repeat medication by default so that the consumer can inspect all those issues for changes over time. 
 
 GP Connect will link all prescription records from the provider with the same medication item (where that medication is identical across repeat courses see also …) so they can easily be sorted and displayed if required. 
-GP Connect may also include a reference to a prior prescription where there has been a re-authorisation enabling a chain of prescriptions to be traced back.
+GP Connect may also include a reference to a prior prescription where there has been a re-authorisation enabling a chain of prescriptions to be traced back. However where the form or the strength of the medication has changed then GP Connect will present them as separate plans.
 
 #### GP Connect FHIR&reg; elements
 
