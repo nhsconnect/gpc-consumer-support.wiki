@@ -8,6 +8,8 @@ For repeats, it is possible to see when the drug was last issued and how many ti
 
 ## Which fields do I need to display to my users?
 
+In the majority of circumstances the fields displayed on the diagram above would be obligatory when displaying medication data with the possible exception of prescriber.  
+
 The fields you need to display to your users will depend on the use case that your product has been built for. Ultimately it should be the clinicians/users of the application who dictate what it is they need. However, to do this they must first understand what is available. 
 
 The [GP Connect specification](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication_resource_relationships.html) describes the process of prescribing in primary care and is a good place to start, as well as offering further guidance and details of the data available in each of the resources.
