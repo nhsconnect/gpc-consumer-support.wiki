@@ -1,4 +1,4 @@
-## How should I handle stopped/discontinued medication?
+## How should I handle stopped (actively discontinued) medication?
 
 Medications which have been stopped or discontinued may provide significant information which may influence prescribing decisions.
 A stopped or discontinued medication may provide details of adverse reactions to a medication although full details of allergies or adverse reaction are only available in the allergies and adverse reactions resource (further information below).
