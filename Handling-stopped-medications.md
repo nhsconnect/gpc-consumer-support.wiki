@@ -35,6 +35,8 @@ Some examples are:
 
 To know what allergies a patient has the user/system must request the allergies from GP Connect. 
 
+It may not be possible to add all allergies received by GP Connect to the sending system in the format they arrive. Thought needs to be given to how these degraded items are presented to clinicians. It may be possible to use these degraded items to trigger decision support in the consuming system, for instance preventing prescribing until they have been dealt with.
+
 If a medication has been stopped by the GP then the reason and the date it was stopped will be available in the data model. The status of the medication will be set to stopped and the statusReason extension will be populated with the date and reason. 
 
 Although the reason may sometimes be due to an allergy, in order to see all a patient's allergies these should be requested separately from the medications.
