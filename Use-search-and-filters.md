@@ -1,7 +1,7 @@
 ## How does the date filter work?
 
 Medications can be requested for a given period - for example, a date in the past until today's date or, alternatively, all medications can be requested regardless of date.
-If a date range is required, the [medicationSearchFromDate](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date) field is used to identify the start date of the requested medications search period. An end date cannot be requested, so that all searches go to the end of the patient’s record. This ensures that all current and future medications are returned and are not missed for all searches carried out.
+If a date range is required, the [medicationSearchFromDate](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date) field is used to identify the start date of the requested medication's search period. An end date cannot be requested so that all searches go to the end of the patient’s record. This ensures that all current and future medications are returned and are not missed for all searches carried out.
 
 The rules for restricting medications returned on or after the date specified are:  
 * if the medicationSearchFromDate is not specified, all medications will be returned  
@@ -46,7 +46,7 @@ None identified
 
 In primary care, there is no consistent definition of what medications are current. Each of the GP system suppliers defines it slightly differently and in some clinical systems it is also configurable, so can vary from practice to practice that have the same system.
 
-The GP Connect clinical team has suggested that medications that have had issues with an effective period spanning the last 12 months could be considered as the current medications. However there are certain medications that may not have been issued in the last 12 months, there are also medications that are prescribed for the patient to have available, for example Adrenalin self injectors that can have a shelf life of longer than 12 months. There is no easy way therefore to have every possible medication displayed without including excessive medications a patient is no longer taking.
+The GP Connect clinical team has suggested that medications that have had issues with an effective period spanning the last 12 months could be considered as the current medications. However, there are certain medications that may not have been issued in the last 12 months. There are also medications that are prescribed for the patient to have available - for example, adrenaline self-injectors that can have a shelf life of longer than 12 months. There is no easy way, therefore, to have every possible medication displayed without including excessive medications a patient is no longer taking.
 
 This would take into account any medications that may have in theory reached the end of the course, but which the patient may still be taking. It is reasonable to assume that if a medication has not been issued in over 6 months then it is no longer current.
 
