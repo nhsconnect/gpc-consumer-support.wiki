@@ -4,7 +4,7 @@ Any check for medication history should include discussion with the patient and 
 Whilst accessing the registered GP's full patient medication history via GP Connect is likely to provide the most complete source of medication details available, it may still be incomplete.
 
 When viewing or applying data searches to a patient medication history to search for a particular medication, the consuming system should be aware of the naming conventions used for medications via GP Connect.
-GP Connect may use any of the dm+d ([this is the NHS standard drug dictionary see the guidance here for more detail](https://www.nhsbsa.nhs.uk/sites/default/files/2018-09/dm%2Bd%20description%20guidance%20v1.0.docx)) formats with SNOMED CT or other coding.
+GP Connect may use any of the dm+d (the NHS standard drug dictionary - see the [dm+d description guidance](https://www.nhsbsa.nhs.uk/sites/default/files/2018-09/dm%2Bd%20description%20guidance%20v1.0.docx) for more detail) formats with SNOMED CT or other coding.
 Currently, medications are most commonly in a VMP or AMP form, but other forms are possible.
 Medications will occasionally be shared uncoded as text only. 
  
@@ -77,7 +77,7 @@ Sometimes GPs need to record information about medication that was prescribed el
 
 Unissued medications/medical devices and medications/medical devices that have been prescribed elsewhere are different concepts but modelled in a similar manner. They will both have been added to the system by a clinician at the practice and will be represented by a MedicationStatement and a MedicationRequest with an intent of plan, but with no further resources. This reflects that no orders have been placed for these medications/medical devices by the GP practice. Medications/medical devices that were prescribed elsewhere will be flagged as such by populating the PrescribingAgency extension in the Medication Statement.
 
-For the purpose of decision support interaction checking these medication need to be considered.
+For the purpose of decision support interaction-checking, these medications need to be considered.
 
 #### GP Connect FHIR&reg; elements
 
@@ -101,7 +101,7 @@ Where a provider cannot support this and a prescription has changed in dosage th
 GP Connect includes all issues of a repeat medication by default so that the consumer can inspect all those issues for changes over time. 
 
 GP Connect will link all prescription records from the provider with the same medication item (where that medication is identical across repeat courses see also …) so they can easily be sorted and displayed if required. 
-GP Connect may also include a reference to a prior prescription where there has been a re-authorisation enabling a chain of prescriptions to be traced back. However where the form or the strength of the medication has changed then GP Connect will present them as separate plans.
+GP Connect may also include a reference to a prior prescription where there has been a re-authorisation enabling a chain of prescriptions to be traced back. However, where the form or the strength of the medication has changed then GP Connect will present them as separate plans.
 
 #### GP Connect FHIR&reg; elements
 
@@ -162,7 +162,7 @@ At present, there is no way to determine whether a medication has been dispensed
 
 ## How are repeat-dispense medications represented?
 
-A repeat dispensed medication is for when a patient is expected to be on a medication for a prolonged period and it unlikely to be changed. In these circumstances the clinician will have pre-authorised a set of prescriptions which can be obtained from a pharmacy without further interaction with the GP practice.
+A repeat dispensed medication is for when a patient is expected to be on a medication for a prolonged period and is unlikely to be changed. In these circumstances, the clinician will have pre-authorised a set of prescriptions which can be obtained from a pharmacy without further interaction with the GP practice.
 
 When a medication or medical device is repeat-dispensed the patient will be able to pick up the item from the pharmacy without the need for each prescription to be issued by the GP practice. Apart from the practice not needing to issue each prescription, repeat-dispensing works in a similar manner to repeat prescriptions where the doctor is able to determine the number of issues or the time period before needing to visit the doctor again for the prescription to be re-authorised.
 
