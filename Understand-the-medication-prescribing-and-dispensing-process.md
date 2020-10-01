@@ -158,7 +158,9 @@ Same medications which are not linked
 
 At present, there is no way to determine whether a medication has been dispensed or taken.  Once the medication has been prescribed by the GP, it is up to the patient to decide whether to get the medication and take it.  As there is no link between the dispensing system and the GP System, it is not possible to determine whether medication has been dispensed or taken.
 
-## How are repeat-dispense meds represented?
+## How are repeat-dispense medications represented?
+
+A repeat dispensed medication is for when a patient is expected to be on a medication for a prolonged period and it unlikely to be changed. In these circumstances the clinician will have pre-authorised a set of prescriptions which can be obtained from a pharmacy without further interaction with the GP practice.
 
 When a medication or medical device is repeat-dispensed the patient will be able to pick up the item from the pharmacy without the need for each prescription to be issued by the GP practice. Apart from the practice not needing to issue each prescription, repeat-dispensing works in a similar manner to repeat prescriptions where the doctor is able to determine the number of issues or the time period before needing to visit the doctor again for the prescription to be re-authorised.
 
