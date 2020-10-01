@@ -77,6 +77,8 @@ Sometimes GPs need to record information about medication that was prescribed el
 
 Unissued medications/medical devices and medications/medical devices that have been prescribed elsewhere are different concepts but modelled in a similar manner. They will both have been added to the system by a clinician at the practice and will be represented by a MedicationStatement and a MedicationRequest with an intent of plan, but with no further resources. This reflects that no orders have been placed for these medications/medical devices by the GP practice. Medications/medical devices that were prescribed elsewhere will be flagged as such by populating the PrescribingAgency extension in the Medication Statement.
 
+For the purpose of decision support interaction checking these medication need to be considered.
+
 #### GP Connect FHIR&reg; elements
 
 [MedicationStatement.extension[prescribingAgency]](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationstatement.html#extensionprescribingagency)
