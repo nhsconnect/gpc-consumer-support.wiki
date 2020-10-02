@@ -18,15 +18,14 @@ All other details of the medication are provided in the medicationStatement and 
 
 #### GP Connect test data examples
 
-The following items are examples of amoxicillin with different coding and text
-- Amoxicillin 250mg capsules
-- Amoxicillin 500mg capsules
-- AMOXICILLIN capsules 250mg [CROSS-PHAR] (degraded to text) 
-
 There are two items for aspirin with different coding and text
-- Aspirin 300mg gastro-resistant tablets
-- Nu-Seals 300 gastro-resistant tablets (Alliance Pharmaceuticals Ltd)
+* VMP: Aspirin 300mg gastro-resistant tablets
+* AMP: Nu-Seals 300 gastro-resistant tablets (Alliance Pharmaceuticals Ltd)
 
+Other examples of AMP medication include
+* Cocois ointment (RPH Pharmaceuticals AB)
+* Priadel 200mg modified-release tablets (Essential Pharma M)
+ 
 #### Associated hazards
 
 ## How can I tell whether the medication has been issued/was last issued?
@@ -100,7 +99,7 @@ GP Connect specifies that each prescription record should relate to a single dos
 Where a provider cannot support this and a prescription has changed in dosage throughout the full course, then the provider must include a warning message and date the dosage last changed (although there could be more than one change). 
 GP Connect includes all issues of a repeat medication by default so that the consumer can inspect all those issues for changes over time. 
 
-GP Connect will link all prescription records from the provider with the same medication item (where that medication is identical across repeat courses see also …) so they can easily be sorted and displayed if required. 
+GP Connect will link all prescription records from the provider with the same medication item (where that medication is identical across repeat courses) so they can easily be sorted and displayed if required. 
 GP Connect may also include a reference to a prior prescription where there has been a re-authorisation enabling a chain of prescriptions to be traced back. However, where the form or the strength of the medication has changed then GP Connect will present them as separate plans.
 
 #### GP Connect FHIR&reg; elements
@@ -151,9 +150,6 @@ Identification of a linked prior prescription (for any reason not just generic /
 Linked records for a generic / trade switch
 * Aspirin 300mg gastro-resistant tablets / Nu-Seals 300 gastro-resistant tablets (Alliance Pharmaceuticals Ltd)
 
-Same medications which are not linked
-* Amoxicillin 250mg capsules / Amoxicillin 500mg capsules
-
 #### Associated hazards
 
 ## How do I know if the medication was dispensed/taken?
@@ -162,7 +158,8 @@ At present, there is no way to determine whether a medication has been dispensed
 
 ## How are repeat-dispense medications represented?
 
-A repeat dispensed medication is for when a patient is expected to be on a medication for a prolonged period and is unlikely to be changed. In these circumstances, the clinician will have pre-authorised a set of prescriptions which can be obtained from a pharmacy without further interaction with the GP practice.
+A repeat dispensed medication is for when a patient is expected to be on a medication for a prolonged period and is unlikely to be changed. 
+In these circumstances, the clinician will have pre-authorised a set of prescriptions which can be obtained from a pharmacy without further interaction with the GP practice.
 
 When a medication or medical device is repeat-dispensed the patient will be able to pick up the item from the pharmacy without the need for each prescription to be issued by the GP practice. Apart from the practice not needing to issue each prescription, repeat-dispensing works in a similar manner to repeat prescriptions where the doctor is able to determine the number of issues or the time period before needing to visit the doctor again for the prescription to be re-authorised.
 
@@ -181,6 +178,9 @@ extension[prescriptionType]
 Data type: extension (CodeableConcept)	Optionality: Mandatory	Cardinality
 
 #### GP Connect test data examples
+
+* Cocois ointment (RPH Pharmaceuticals AB)
+* Contour TS testing strips (Ascensia Diabetes Care UK Ltd)
 
 #### Associated hazards
 
