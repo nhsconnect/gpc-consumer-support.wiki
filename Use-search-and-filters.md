@@ -56,7 +56,10 @@ This would take into account any medications that may have in theory reached the
 
 #### GP Connect test data examples
 
-P1_2, P1_3, P1_10, P1_19. 
+* Clarithromycin 250mg tablets
+* Salbutamol 100micrograms/dose inhaler CFC free 
+* Timolol 0.25% eye drops
+* Omeprazole 20mg gastro-resistant capsules 
 
 #### Associated hazards
 
