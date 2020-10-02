@@ -25,7 +25,10 @@ There are two items for aspirin with different coding and text
 Other examples of AMP medication include
 * Cocois ointment (RPH Pharmaceuticals AB)
 * Priadel 200mg modified-release tablets (Essential Pharma M)
- 
+
+Text / transfer degraded medication
+* Magic Tincture
+
 #### Associated hazards
 
 ## How can I tell whether the medication has been issued/was last issued?
