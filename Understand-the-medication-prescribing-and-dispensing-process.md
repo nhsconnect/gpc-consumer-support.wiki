@@ -95,6 +95,8 @@ Co-codamol 15mg/500mg tablets
 
 #### Associated hazards
 
+37, 38, 45, 86
+
 ## How do I know if the patient's dosage has changed over time?
 
 Changes in medication dosage may be necessary as a result of monitoring a patient’s condition. 
@@ -190,6 +192,8 @@ Data type: extension (CodeableConcept)	Optionality: Mandatory	Cardinality
 * Contour TS testing strips (Ascensia Diabetes Care UK Ltd)
 
 #### Associated hazards
+
+87
 
 ## How should I interpret information about repeat courses?
 
