@@ -56,7 +56,8 @@ string from the code.text field to the user so they are able to see what the cli
 
 #### GP Connect test data items
 
-P1_14, P1_20 
+* Loratadine 5mg/5ml oral solution / LORATADINE syrp 5mg/5ml (translation)
+* Magic Tincture (degrade)
 
 #### Related hazards
 
@@ -72,7 +73,7 @@ Medical devices are treated in the same way as any other medication in GP Connec
 
 #### GP Connect test data examples
 
-P1_29
+* Adjustable ostomy belt NSI 23 25mm (A H Shaw and Partners Ltd)
 
 #### Related hazards
 
