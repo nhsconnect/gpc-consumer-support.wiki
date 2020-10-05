@@ -75,6 +75,8 @@ The following items are examples of issued repeat and repeat dispense medication
 
 #### Associated hazards
 
+7, 11, 37, 42, 85
+
 ## How do I know if the medication was being managed by an organisation other than the GP practice?
 
 Sometimes GPs need to record information about medication that was prescribed elsewhere, for example by a hospital or bought over the counter in a pharmacy. These types of records are highlighted in GP Connect using the prescribingAgency extension to the MedicationStatement resource. Depending on your use case it may be necessary to indicate the origin of these medications to the end-user of your system. 
