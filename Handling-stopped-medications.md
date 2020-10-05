@@ -31,6 +31,8 @@ Some examples are:
 
 #### Associated hazards
 
+55
+
 ## How do I know if the patient is allergic to the medication?
 
 To know what allergies a patient has the user/system must request the allergies from GP Connect. 
