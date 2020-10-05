@@ -31,6 +31,8 @@ Text / transfer degraded medication
 
 #### Associated hazards
 
+7, 11, 37, 42, 85
+
 ## How can I tell whether the medication has been issued/was last issued?
 
 It may be important to understand when the patient last received a prescription for a medication or to view the history of prescription issues for a medication.
