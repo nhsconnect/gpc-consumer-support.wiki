@@ -4,7 +4,6 @@
 
 #### Please scroll to the right to view the full test information including test data
 
-#### Consumer Tests
 |          TESTSCRIPT ID          |       Scenario Name |       Description |      Requirement ID |     Demonstrator Patient ID|Provider Test?|
 | ----------------       | -------------       | ------------ | -------------- |-------------|--------------|
 |GPC-SPN-TST-01|Retrieve the Accredited System ID (ASID) for a patient's GP Provider Organisation retrieved from PDS or SMSP lookup|<br>**Given** I am using the Spine Directory Services LDAP server And I am performing the ldapsearch to retrieve the ASID and the MHS Party Key  </br><br>**When** I request the ldapsearch operation </br><br>**Then** I set Accredited System type as nhsAS, Organisation code as the GP Practice Organisation code and the InteractionID as a specific GP Connect Interaction ID <br>**And** the ldap response should contain the ASID and the MHS Party Key of the GP Practice Organisation Code|GPC-SSP03-02|9658218873||
