@@ -157,7 +157,12 @@ Identification of a linked prior prescription (for any reason not just generic /
 #### GP Connect test data examples
 
 Linked records for a generic / trade switch
-* Aspirin 300mg gastro-resistant tablets / Nu-Seals 300 gastro-resistant tablets (Alliance Pharmaceuticals Ltd)
+* Aspirin 300mg gastro-resistant tablets
+* Nu-Seals 300 gastro-resistant tablets (Alliance Pharmaceuticals Ltd)
+
+Separate (not linked) prescriptions for different strengths of the same medication
+* Atorvastatin 20mg tablets
+* Atorvastatin 30mg tablets
 
 #### Associated hazards
 
