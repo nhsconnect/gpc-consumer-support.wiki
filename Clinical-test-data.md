@@ -4,7 +4,11 @@ The test data will evolve with changes in the specification or additional scenar
 
 # Supporting materials
 
-* [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) - this spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
+* [Test Patient 1](https://github.com/nhsconnect/gpc-consumer-support/blob/master/test_data_files/Consolidation_meds_test_record_v126.json) - this JSON mock up of a medications response provides a relative simple set of examples created to support consumer clinical testing
+
+* [Test Patient 2](https://github.com/nhsconnect/gpc-consumer-support/blob/master/test_data_files/Consolidation_meds_test_record_secondary_v126.json) - an additional JSON mock up with further examples some of which are more complex scenarios
+
+* [Consumer test data descriptions](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) - this spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
 
 * [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log#hazard-log) - identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system. 
 
