@@ -4,4 +4,4 @@
 
 * [Allergies Test Patient](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/Consolidated_Allergies_Test_Record_v_1_2_6.json) - this is a JSON mock-up of an allergies response providing a variety of allergy and sensitivity records from GP systems created to support consumer clinical testing
 
-* [Consumer test data descriptions](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) - this spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
+* [Clinical test data descriptions](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx) - this spreadsheet contains medication data extracted from the JSON response in a more readily viewable format. Reference values are included in the hidden columns to make it easier to find the medication in the JSON file if required.
