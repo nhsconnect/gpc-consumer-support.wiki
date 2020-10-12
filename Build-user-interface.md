@@ -70,4 +70,4 @@ Hazards 11, 51, 52
 * [Home - clinical test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Test-Data)
 * [Supporting materials](https://github.com/nhsconnect/gpc-consumer-support/wiki/Supporting-Materials-for-Clinical-Test-Data)
 * [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/GP_Connect_Hazard_Log_Consumers_v0.8_DRAFT.xlsx)
-* [Frequently Asked Questions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Test-Data#frequently-asked-questions)
+* [Frequently asked questions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Test-Data#frequently-asked-questions)
