@@ -79,15 +79,7 @@ Medical devices are treated in the same way as any other medication in GP Connec
 
 ## Quick links
 
-**Test data files**
-
-* [Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/AR%20Structured%20p1%20consumer%20test%20data%20v0.6.xlsx)
+* [Home - clinical test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Test-Data)
+* [Supporting materials](https://github.com/nhsconnect/gpc-consumer-support/wiki/Supporting-Materials-for-Clinical-Test-Data)
 * [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/GP_Connect_Hazard_Log_Consumers_v0.8_DRAFT.xlsx)
-
-**Test data help pages**
-
-* [Home - Consumer test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-test-data)
-* [Building a user interface](https://github.com/nhsconnect/gpc-consumer-support/wiki/Build-user-interface)
-* [Using search and filters](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters)
-* [Understanding the medication prescribing and dispensing process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
-* [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications)
+* [Frequently asked questions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Test-Data#frequently-asked-questions)
