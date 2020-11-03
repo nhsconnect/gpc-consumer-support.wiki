@@ -11,4 +11,4 @@ These documents provide guidance questions for Clinical Safety Officers to use w
 
 ### Hazard Log
 This hazard log identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system. Consumers should consider whether any of the hazards could apply to their system and the way users are going to use the system. If necessary, the consumer should take mitigating action to ensure the consumer is safe.
-* [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/GP_Connect_Hazard_Log_Consumers_v0.8_DRAFT.xlsx) (Draft v0.8 - Excel spreadsheet, published 14/08/20)
+* [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/GP_Connect_Hazard_Log_Consumers_v1.xlsx) (Excel spreadsheet, published 3/11/20)
