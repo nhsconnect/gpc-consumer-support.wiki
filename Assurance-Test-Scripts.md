@@ -8,3 +8,4 @@ Please see the links below for the test scripts for each capability.
 * [Send Document and ITK Test Harness](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-for-Send-Document-and-ITK-Test-Harness)
 * [Spine Integration](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Spine-Integration)
 * [Foundations](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Foundations)
+* [Access Record Structured (extended)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Record-Structured-(extended))
