@@ -1,6 +1,6 @@
-# Consumer Tests - Extended Structured upto 1.5.0
+#### Consumer Tests - Extended Structured upto 1.5.0
 
-# Please scroll to the right to view the full test information including test data
+#### Please scroll to the right to view the full test information including test data
 
 |TestScript ID|Scenario Name|Description|Requirement ID|Demonstrator Patient ID |
 |------|-------------|------------|--------------|-------------|
