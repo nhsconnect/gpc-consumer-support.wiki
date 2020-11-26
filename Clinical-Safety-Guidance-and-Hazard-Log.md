@@ -7,7 +7,9 @@ These documents provide guidance questions for Clinical Safety Officers to use w
 
 
 ### Clinical Safety Principles
-[Clinical Safety Principles](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Principles) 
+Find out who is responsible for the clinical safety of GP Connect specifications and consumer systems.
+
+* [Clinical Safety Principles](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Principles) 
 
 ### Hazard Log
 This hazard log identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system. Consumers should consider whether any of the hazards could apply to their system and the way users are going to use the system. If necessary, the consumer should take mitigating action to ensure the consumer is safe.
