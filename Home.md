@@ -12,6 +12,8 @@ This a repository of information to support consuming suppliers through their as
 
 * [Demonstrator](https://github.com/nhsconnect/gpc-consumer-support/wiki/Demonstrator)
 
+* [Endpoints](https://github.com/nhsconnect/gpc-consumer-support/wiki/Endpoints)
+
 * [INT Setup Guidance ](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
 * [[Assurance Test Data]]
