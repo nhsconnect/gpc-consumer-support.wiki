@@ -12,8 +12,6 @@ This a repository of information to support consuming suppliers through their as
 
 * [Demonstrator](https://github.com/nhsconnect/gpc-consumer-support/wiki/Demonstrator)
 
-* [Endpoints](https://github.com/nhsconnect/gpc-consumer-support/wiki/Endpoints)
-
 * [INT Setup Guidance ](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
 * [[Assurance Test Data]]
@@ -27,6 +25,8 @@ This a repository of information to support consuming suppliers through their as
 * [System Authentication Guidance]
 
 * [DPIA - Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/wiki/DPIA---Data-Protection-Impact-Assessment)
+
+* [Endpoints](https://github.com/nhsconnect/gpc-consumer-support/wiki/Endpoints)
 
 * [Connection Agreement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Connection-Agreement)
 
