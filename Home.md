@@ -22,7 +22,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [Clinical Safety and Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log)
 
-* [System Authentication Guidance]
+* [System Authentication Guidance](https://github.com/nhsconnect/gpc-consumer-support/wiki/System-Authentication-Guidance)
 
 * [DPIA - Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/wiki/DPIA---Data-Protection-Impact-Assessment)
 
