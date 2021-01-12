@@ -12,7 +12,7 @@ Is a basic environment which gives access to the consumer to the backend API’s
 
 **Open Test Environment:- Gate Two** 
 
-Access to this environment is only granted once we are happy with the evidence from ‘Internet Facing Environment’ Gate One. This environment gives access to the backend API’s but also the SSP and PDS/SDS. This environment allows the consumer application to access the API’s and ensure their UI can handle the response, as well as access to LDAP /SSP to ensure they can achieve integration.  More SCAL evidence is collected in the Open Test Environment. 
+Access to this environment is only granted once your evidence from ‘Internet Facing Environment’ Gate One has been approved. This environment gives access to the backend API’s but also the SSP and PDS/SDS. This environment allows the consumer application to access the API’s and ensure their UI can handle the response, as well as access to LDAP /SSP to ensure they can achieve integration.  More SCAL evidence is collected in the Open Test Environment. 
 
 **INT Environment:- Gate Three and Gate Four**
 
