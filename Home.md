@@ -16,6 +16,8 @@ This a repository of information to support consuming suppliers through their as
 
 * [Consumer Topologies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Topologies)
 
+* [System Authentication Guidance](https://github.com/nhsconnect/gpc-consumer-support/wiki/System-Authentication-Guidance)
+
 * [[Assurance Test Data]]
 
 * [Clinical Test Data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-test-data)
@@ -23,8 +25,6 @@ This a repository of information to support consuming suppliers through their as
 * [Assurance Test Scripts](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Test-Scripts)
 
 * [Clinical Safety and Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log)
-
-* [System Authentication Guidance](https://github.com/nhsconnect/gpc-consumer-support/wiki/System-Authentication-Guidance)
 
 * [DPIA - Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/wiki/DPIA---Data-Protection-Impact-Assessment)
 
