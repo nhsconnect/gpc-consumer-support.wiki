@@ -4,5 +4,8 @@ However, GP Connect does require suppliers to implement local Role Based Access 
 
 The documents below give further information on this requirement. 
 
+[GP Systems Interface Mechanism Requirements V1 ](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0110.01%20GP%20Systems%20Interface%20Mechanism%20Requirements%20V1%20-%200.10.docx)
+
+
 
 
