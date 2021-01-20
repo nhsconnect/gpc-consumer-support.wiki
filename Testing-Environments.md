@@ -4,18 +4,18 @@ GP Connect API is an FHIR® based API for communicating with GP IT systems.  To 
 
 The Path to Live environments are listed below, evidence for each Stage Gate needs to be satisfied and approved before progressing onto the next environment. 
 
-**Internet Facing - Gate One**
+**Internet Facing Demonstrator- Gate One**
 
 https://orange.testlab.nhs.uk/
 
 Is a basic environment which gives access to the consumer to the backend API’s. This environment allows the consumer application to access the API’s and ensure their UI can handle the response.  Around 70% of your SCAL evidence can be collected in the Internet Facing Demonstrator.
 
-**Open Test - Gate Two** 
+**Opentest - Gate Two** 
 
 https://orange.testlab.nhs.uk/opentest.html
 
 
-This environment has spine core functionality and gives the consumer application access to LDAP, SSP, SDS and PDS functionality. This stage is only required if a consumer is not PDS compliant through their own integration to SMSP-PDS or via a third party. OpenTest is a closed environment accessible only via the VPN token supplied, with predefined endpoints and products. There is no requirement for registration, MPV, DNS registrations or IA Client installation to be completed
+This environment has spine core functionality and gives the consumer application access to LDAP, SSP, SDS and PDS functionality. This stage is only required if a consumer is not PDS compliant through their own integration to SMSP-PDS or via a third party. Opentest is a closed environment accessible only via the VPN token supplied, with predefined endpoints and products. There is no requirement for registration, MPV, DNS registrations or IA Client installation to be completed
 
 Access is requested by contacting Platform Support Desk, further information is found on the following webpage - 
 
