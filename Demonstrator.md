@@ -23,4 +23,7 @@ https://digital.nhs.uk/services/path-to-live-environments/opentest-environment
 
 **Integration (INT) - Gate Three and Gate Four**
 
-Access to this environment is only granted once the evidence from Internet Facing Environment Gate One and Open Test Environment Gate Two has been approved. You will need Endpoint Registration Process to grant access to INT. This is a fully working environment to allow End to End testing and validation of the requirements. The Integration Environment allows you to you to carry out complete endpoint registration for your product, does allow you to Interact with the Provider environments and it is also a reflect of what is in Live especially from a security perspective.
+The INT environment allows consumers to compete end to end testing of their product and validation of the GP Connect requirements. It also allows consumers to interact directly with the GP Connect Providers.  
+
+The set up allows consumers to carry out full end point registration for their product as it will be in Live; this will be dependant on the topography of your system and whether you already have access to INT for any other NHS Digital products. Guidance on set up will be given when this stage is reached. 
+
