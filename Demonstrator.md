@@ -11,6 +11,7 @@ Is a basic environment which gives access to the consumer to the backend API’s
 **Open Test - Gate Two** 
 
 https://orange.testlab.nhs.uk/opentest.html
+https://digital.nhs.uk/services/path-to-live-environments/opentest-environment
 
 This environment is not always mandatory if the consumer already is PDS compliant and has existing LDAP/SDS capability then open test is not required. Access to this environment is only granted once your evidence from ‘Internet Facing Environment’ Gate One has been approved. This environment gives access to the backend API’s but also the SSP and PDS/SDS. This environment allows the consumer application to access the API’s and ensure their UI can handle the response, as well as access to LDAP /SSP to ensure they can achieve integration.  More SCAL evidence is collected in the open test environment. 
 
