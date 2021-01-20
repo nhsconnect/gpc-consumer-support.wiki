@@ -12,7 +12,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [SCAL - Supplier Conformance Assessment List](https://github.com/nhsconnect/gpc-consumer-support/wiki/SCAL---Supplier-Conformance-Assessment-List)
 
-* [Testing Environments](https://github.com/nhsconnect/gpc-consumer-support/wiki/Demonstrator)
+* [Testing Environments](https://github.com/nhsconnect/gpc-consumer-support/wiki/Testing-Environments)
 
 * [System Authentication Guidance](https://github.com/nhsconnect/gpc-consumer-support/wiki/System-Authentication-Guidance)
 
