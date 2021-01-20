@@ -1,8 +1,10 @@
 # Demonstrator
 
-GP Connect API is an FHIR® based API for communicating with GP IT systems.  To help you develop your consumer system GP Connect has a demonstrator for each capability. The Path to Live environments are listed below, evidence for each Stage Gate needs to be satisfied and approved before progressing onto the next environment. 
+GP Connect API is an FHIR® based API for communicating with GP IT systems.  To help you develop your consumer system GP Connect has a demonstrator for each capability. 
 
-**Internet Facing - Gate 1**
+The Path to Live environments are listed below, evidence for each Stage Gate needs to be satisfied and approved before progressing onto the next environment. 
+
+**Internet Facing - Gate One**
 
 https://orange.testlab.nhs.uk/
 
@@ -11,9 +13,13 @@ Is a basic environment which gives access to the consumer to the backend API’s
 **Open Test - Gate Two** 
 
 https://orange.testlab.nhs.uk/opentest.html
-https://digital.nhs.uk/services/path-to-live-environments/opentest-environment
 
-This environment is not always mandatory if the consumer already is PDS compliant and has existing LDAP/SDS capability then open test is not required. Access to this environment is only granted once your evidence from ‘Internet Facing Environment’ Gate One has been approved. This environment gives access to the backend API’s but also the SSP and PDS/SDS. This environment allows the consumer application to access the API’s and ensure their UI can handle the response, as well as access to LDAP /SSP to ensure they can achieve integration.  More SCAL evidence is collected in the open test environment. 
+
+This environment has spine core functionality and gives the consumer application access to LDAP, SSP, SDS and PDS functionality. This stage is only required if a consumer is not PDS compliant through their own integration to SMSP-PDS or via a third party. OpenTest is a closed environment accessible only via the VPN token supplied, with predefined endpoints and products. There is no requirement for registration, MPV, DNS registrations or IA Client installation to be completed
+
+Access is requested by contacting Platform Support Desk, further information is found on the following webpage - 
+
+https://digital.nhs.uk/services/path-to-live-environments/opentest-environment
 
 **Integration (INT) - Gate Three and Gate Four**
 
