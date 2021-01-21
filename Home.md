@@ -26,7 +26,7 @@ This a repository of information to support consuming suppliers through their as
 
 * [DPIA - Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/wiki/DPIA---Data-Protection-Impact-Assessment)
 
-* [Endpoints](https://github.com/nhsconnect/gpc-consumer-support/wiki/Endpoints)
+* [Endpoint Enablement for Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Endpoints)
 
 * [Connection Agreement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Connection-Agreement)
 
