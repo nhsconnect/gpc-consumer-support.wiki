@@ -6,6 +6,6 @@ Consumers will be required to sign a Connection Agreement following completion o
 
 Draft copies of the agreement are attached for reference but note that these may be subject to change. A tailored copy will be provided by your assurance lead. 
 
-[Connection Agreement (draft)](gpc-consumer-support/TEMPLATE Connection Agreement v4.1 20200728.pdf at master · nhsconnect/gpc-consumer-support (github.com))
+* [Connection Agreement (draft)](gpc-consumer-support/TEMPLATE Connection Agreement v4.1 20200728.pdf at master · nhsconnect/gpc-consumer-support (github.com))
 
 
