@@ -10,7 +10,7 @@ Draft copies of the agreement are attached for reference but note that these may
 
 * Appendix 1B - GP Connect Special Terms 
 * [Appendix 2A Processing Form](https://github.com/nhsconnect/gpc-consumer-support/blob/master/Connection%20Agreement%20v4%20Appendix%202A%20Processing%20Form%2020200416.pdf)
-* Appendix 2B - CP Processor
+* [Appendix 2B - CP Processor](https://github.com/nhsconnect/gpc-consumer-support/blob/master/Connection%20Agreement%20v4%20Appendix%202B%20CP%20Processor%20for%20NHS%20Digital%2020200416.pdf)
 * Appendix 2C - DP relationship between CPs and EUO
 
 
