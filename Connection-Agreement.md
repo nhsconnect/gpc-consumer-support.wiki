@@ -8,4 +8,9 @@ Draft copies of the agreement are attached for reference but note that these may
 
 * [Connection Agreement (draft)](gpc-consumer-support/TEMPLATE Connection Agreement v4.1 20200728.pdf at master · nhsconnect/gpc-consumer-support (github.com))
 
+* Appendix 1B - GP Connect Special Terms 
+* Appendix 2A - Processing Form
+* Appendix 2B - CP Processor
+* Appendix 2C - DP relationship between CPs and EUO
+
 
