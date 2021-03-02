@@ -1,7 +1,7 @@
 # Endpoint Process
 
 To register your consumer end point for Live you will need to provide the following information to your GP Connect assurance lead.
-* ODS Code (the site level ODS code will be required, not the parent code)
+* ODS Code of the consuming organisation
 * Consumer Contact Name
 * Consumer Contact Email
 * Company name and ODS code 
