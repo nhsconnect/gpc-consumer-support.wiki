@@ -6,7 +6,7 @@
 
 [SCAL - Supplier Conformance Assessment List](https://github.com/nhsconnect/gpc-consumer-support/wiki/SCAL---Supplier-Conformance-Assessment-List)
 
-[Demonstrator](https://github.com/nhsconnect/gpc-consumer-support/wiki/Demonstrator)
+[Demonstrator](https://orange.testlab.nhs.uk/)
 
 [INT Setup Guidance](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
 
