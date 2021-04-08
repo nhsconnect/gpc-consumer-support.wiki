@@ -4,4 +4,4 @@ There is a maximum of four gates of testing that you will be required to complet
 Note that this process is not applicable to the Send Document capability assurance. 
 
 ### Process Overview 
-![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Assurance%20process%20overview.jpg)
+![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Assurance%20process%20overview%2008042020.pdf)
