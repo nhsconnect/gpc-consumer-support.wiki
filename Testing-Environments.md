@@ -8,7 +8,7 @@ The Path to Live environments are listed below, evidence for each Stage Gate nee
 
 https://orange.testlab.nhs.uk/
 
-Is a basic environment which gives access to the consumer to the backend API’s. This environment allows the consumer application to access the API’s and ensure their UI can handle the response.  Around 70% of your SCAL evidence can be collected in the Internet Facing Demonstrator.
+Is a basic environment where consumers can test the GP Connect APIs only. The environment allows the consumer application to access the APIs, test the requests and responses and ensure that these can be rendered successfully on the UI. Around 70% of the SCAL requirements can be met in the Internet Facing Demonstrator.
 
 **Opentest - Gate Two** 
 
