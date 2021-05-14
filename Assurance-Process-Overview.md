@@ -8,4 +8,4 @@ For Access Record Structured Consumers there will be some additional steps in th
 Note that this process is not applicable to the Send Document capability assurance. 
 
 ### Process Overview 
-![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Assurance%20process%20overview%2008042021.jpg)
+![](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Assurance%20process%20overview%2014052021.jpg)
