@@ -2,13 +2,13 @@
 
 GP Connect API is an FHIR® based API for communicating with GP IT systems.  To help you develop your consumer system GP Connect has a demonstrator for each capability. 
 
-The Path to Live environments are listed below, evidence for each Stage Gate needs to be satisfied and approved before progressing onto the next environment. 
+The Path to Live environments are listed below, evidence for each Stage Gate needs to be submitted and approved before progressing onto the next environment. 
 
 **Internet Facing Demonstrator- Gate One**
 
 https://orange.testlab.nhs.uk/
 
-Is a basic environment where consumers can test the GP Connect APIs only. The environment allows the consumer application to access the APIs, test the requests and responses and ensure that these can be rendered successfully on the UI. Around 70% of the SCAL requirements can be met in the Internet Facing Demonstrator.
+Is a basic environment where consumers can test the GP Connect APIs only, this does not include any Spine capabilities (SDS/PDS/LDAP). There is no authentication required and accessible to all on the internet. The environment allows the consumer application to access the APIs, test the requests and responses and ensure that these can be rendered successfully on the UI. Around 70% of the SCAL requirements can be met in the Internet Facing Demonstrator.
 
 **Opentest - Gate Two** 
 
