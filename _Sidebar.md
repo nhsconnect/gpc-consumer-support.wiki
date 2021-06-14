@@ -22,4 +22,3 @@
 
 [Service Support](https://github.com/nhsconnect/gpc-consumer-support/wiki/Service-Support)
 
-[ONLINE CS](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Send-Document---'Online-Consultations')
