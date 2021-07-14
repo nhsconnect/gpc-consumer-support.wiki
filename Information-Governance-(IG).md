@@ -21,6 +21,7 @@ Below is a worked example, to aid understanding.
 Leeds Care Record is accessed at the following organisations:
 
 | RR8  | LEEDS TEACHING HOSPITALS NHS TRUST |
+| ------ | ------------------------------------ |
 | RGD  | LEEDS AND YORK PARTNERSHIP NHS FOUNDATION TRUST  |
 | RY6  | LEEDS COMMUNITY HEALTHCARE NHS TRUST  |
 | 8AV47  | ST GEMMA'S HOSPICE  |
