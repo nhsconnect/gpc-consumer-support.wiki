@@ -4,7 +4,7 @@ Welcome to the GP Connect Consumer Support Hub.
 
 This a repository of information to support consuming suppliers through their assurance against the GP Connect FHIR® APIs. This information is designed for consumers who have had their use case approved and are pursuing assurance against the GP Connect capabilities. The information here is provided in addition to the GP Connect [specifications](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers) and [website](https://digital.nhs.uk/services/gp-connect).
 
-* [Information Governance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
+* [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
 
 * [Assurance Process Overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview)
 
