@@ -8,7 +8,7 @@ c) a combination of a and b where the consumer system is being developed on beha
 
 This information is vital for audit purposes and is in line with GDPR Legislation, Article 5 ([Art. 5 GDPR – Principles relating to processing of personal data | General Data Protection Regulation (GDPR) (gdpr-info.eu)](https://gdpr-info.eu/art-5-gdpr/)).
 
-NHS Digital is a Joint Data Controller for the GP Connect products. This granularity of access is required to determine 'Purpose of Access' where multiple services are being offered by larger organisations. If only the highest level of ODS code is used, this may lead to ambiguity in relation to why the patient data has been accessed. The requirement allows us in our Joint Data Controller relationship with the GP practice to comply with the following stipulations under Article 5 of the GDPR Legislation:
+NHS Digital is a Joint Data Controller for the GP Connect products. This granularity of access is required to determine 'Purpose of Access' where multiple services are being offered by larger organisations. If only the highest level of ODS Code is used, this may lead to ambiguity in relation to why the patient data has been accessed. The requirement allows us in our Joint Data Controller relationship with the GP practice to comply with the following stipulations under Article 5 of the GDPR Legislation:
 
 _Personal Data shall be:_
 
@@ -20,5 +20,10 @@ Below is a worked example, to aid understanding.
 
 Leeds Care Record is accessed at the following organisations:
 
+| RR8  | LEEDS TEACHING HOSPITALS NHS TRUST |
+| RGD  | LEEDS AND YORK PARTNERSHIP NHS FOUNDATION TRUST  |
+| RY6  | LEEDS COMMUNITY HEALTHCARE NHS TRUST  |
+| 8AV47  | ST GEMMA'S HOSPICE  |
+| 8AV11 | SUE RYDER (WHEATFIELDS HOSPICE)  |
 
-
+Users may work across these services, but when working on behalf of one service the Leeds Care Record populates the ODS Code of the organisation the user is working on behalf of and/or located at in the JWT header to fully comply with the audit requirements of GP Connect, and in turn comply with the GDPR legislation.
