@@ -4,6 +4,8 @@ Draft
 
 
 
+
+***
 This site is structured under the main page headers listed below. Click on each header to see more information:
 
 [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
