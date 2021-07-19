@@ -7,7 +7,11 @@ Draft
 This site is structured under the main page headers listed below. Click on each header to see more information:
 
 [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
+
 [GP Connect Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest)
+
 [Assurance Process overview – Consumer Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-overview---Consumer-Assurance-Process)
+
 [Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
+
 [Contact Us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
