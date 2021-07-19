@@ -18,7 +18,7 @@ GP Connect has worked with GP clinical system suppliers to develop APIs.  These 
 We've provided some information below about the GP Connect products that are available for Consumer Organisations to develop.
 
 ## GP Connect: Access Record
-Click on the Link for more information - Working with GP Connect: Access Record
+Click on the Link for more information - [Working with GP Connect: Access Record](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Access+Record?src=contextnavpagetreemode)
 
 GP Connect: Access Record allows authorised clinicians to access GP patient records held on their practice system. Access Record has two methods of retrieving data from the patient record;  
 
