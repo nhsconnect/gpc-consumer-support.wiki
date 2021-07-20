@@ -16,7 +16,7 @@ fd
 
 
 ***
-This site is structured under the main page headers listed below. Click on each header to see more information:
+This site is structured under the main page headers listed below:
 
 [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
 
