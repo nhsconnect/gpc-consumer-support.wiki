@@ -27,3 +27,5 @@ This site is structured under the main page headers listed below. Click on each 
 [Assurance Process Overview – Consumer Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
 
 [Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
+
+[FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-Asked-Questions)
