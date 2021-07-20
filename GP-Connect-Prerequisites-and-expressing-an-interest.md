@@ -17,7 +17,7 @@ Please see below information on how to submit a use case.
 * You must have access to the Health and Social Care Network (HSCN)
 * The [Health and Social Care Network (HSCN)](https://digital.nhs.uk/services/health-and-social-care-network) provides a reliable, efficient, and flexible way for health and care organisations to access and exchange electronic information.
 
-You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics) compliant or capable of performing a PDS search via NHS Digital or a third party Provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS Number - also known as demographic information. 
+You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics)-compliant or capable of performing a PDS search via NHS Digital or a third party Provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS Number - also known as demographic information. 
 
 ### Information Governance (IG)
 Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
@@ -25,7 +25,7 @@ NHS and social care organisations can safely locate health and care data, includ
 
 Your organisation must be compliant with the [GP Connect Direct Care API Information Governance Model](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)). 
 
-At present the Direct Care APIs are only for direct care purposes for NHS patients within England, and they are not patient-facing([Appendix 2: Definitions - NHS Digital](https://digital.nhs.uk/services/national-data-opt-out/operational-policy-guidance-document/appendix-2-definitions))
+At present the Direct Care APIs are only for direct care purposes for NHS patients within England, and they are not patient-facing ([Appendix 2: Definitions - NHS Digital](https://digital.nhs.uk/services/national-data-opt-out/operational-policy-guidance-document/appendix-2-definitions)).
 
 ### Clinical Safety
 Your organisation must have a clinical safety officer. Information standards underpin national healthcare initiatives from the Department of Health, NHS England, the Care Quality Commission, and other national health organisations. They provide the mechanism for introducing requirements to which the NHS, those with whom it commissions services and its IT system suppliers, must conform.
