@@ -10,9 +10,9 @@ If you are a consumer organisation and feel you’re able to meet the prerequisi
 
 Please see below information on how to submit a use case.
 
-##GP Connect Prerequisites
+## GP Connect Prerequisites
 
-###Technical
+### Technical
 
 * You must have access to the Health and Social Care Network (HSCN)
 * The [Health and Social Care Network (HSCN)]((https://digital.nhs.uk/services/health-and-social-care-network) provides a reliable, efficient, and flexible way for health and care organisations to access and exchange electronic information.
@@ -27,7 +27,7 @@ Your organisation must be compliant with the [GP Connect Direct Care API Informa
 
 At present the Direct Care APIs are only for direct care purposes for NHS patients within England, and they are not patient-facing([Appendix 2: Definitions - NHS Digital](https://digital.nhs.uk/services/national-data-opt-out/operational-policy-guidance-document/appendix-2-definitions))
 
-###Clinical Safety
+### Clinical Safety
 Your organisation must have a clinical safety officer. Information standards underpin national healthcare initiatives from the Department of Health, NHS England, the Care Quality Commission, and other national health organisations. They provide the mechanism for introducing requirements to which the NHS, those with whom it commissions services and its IT system suppliers, must conform.
 
 The following two standards relating to clinical safety are accepted for publication under section 250 of the Health and Social Care Act 2012 by the Data Coordination Board (DCB). In line with current DCB practice, each standard comprises:
