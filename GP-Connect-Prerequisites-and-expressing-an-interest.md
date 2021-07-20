@@ -41,7 +41,7 @@ Compliance with DCB0129 and DCB0160 is mandatory under the Health and Social Car
 
 If you meet the prerequisites and have a product that can integrate with GP Connect, you should express an interest with the GP Connect Team by submitting a use case. If you need advice and guidance please email [gpconnect@nhs.net](mailto:gpconnect@nhs.net).
 
-The main purpose of the use case is to help the GP Connect team understand how you plan to use GP Connect APIs and the business issue you are looking to address. You should email your use case to the GP Connect team [gpconnect@nhs.net](mailto:gpconnect@nhs.net).
+The main purpose of the use case is to help the GP Connect team understand how you plan to use GP Connect APIs and the business issue you are looking to address. You should email your use case to the GP Connect team ([gpconnect@nhs.net](mailto:gpconnect@nhs.net)).
 
 Your use case should include the following information:
 
