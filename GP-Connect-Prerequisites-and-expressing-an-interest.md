@@ -15,7 +15,7 @@ Please see below information on how to submit a use case.
 ### Technical
 
 * You must have access to the Health and Social Care Network (HSCN)
-* The [Health and Social Care Network (HSCN)]((https://digital.nhs.uk/services/health-and-social-care-network) provides a reliable, efficient, and flexible way for health and care organisations to access and exchange electronic information.
+* The [Health and Social Care Network (HSCN)](https://digital.nhs.uk/services/health-and-social-care-network) provides a reliable, efficient, and flexible way for health and care organisations to access and exchange electronic information.
 
 You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics) compliant or capable of performing a PDS search via NHS Digital or a third party Provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS Number - also known as demographic information. 
 
