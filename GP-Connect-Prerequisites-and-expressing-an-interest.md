@@ -19,7 +19,7 @@ Please see below information on how to submit a use case.
 
 You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics) compliant or capable of performing a PDS search via NHS Digital or a third party Provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS Number - also known as demographic information. 
 
-###Information Governance (IG)
+### Information Governance (IG)
 Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
 NHS and social care organisations can safely locate health and care data, including confidential patient information, in the public cloud. This includes solutions that make use of data off-shoring. This guide explains the safeguards that must be put in place to do so, including considerations about where the data can be located. See [Guidance on NHS and Social Care use of Public Cloud Services](guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf) (PDF) 
 
@@ -37,7 +37,7 @@ The following two standards relating to clinical safety are accepted for publica
 
 Compliance with DCB0129 and DCB0160 is mandatory under the Health and Social Care Act 2012 ([Clinical risk management standards - NHS Digital](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards)).
 
-##Express an interest by submitting a use case 
+## Express an interest by submitting a use case 
 
 If you meet the prerequisites and have a product that can integrate with GP Connect, you should express an interest with the GP Connect Team by submitting a use case. If you need advice and guidance please email [gpconnect@nhs.net](mailto:gpconnect@nhs.net).
 
