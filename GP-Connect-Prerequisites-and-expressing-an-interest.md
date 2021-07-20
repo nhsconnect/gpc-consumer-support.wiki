@@ -21,7 +21,7 @@ You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demogra
 
 ### Information Governance (IG)
 Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
-NHS and social care organisations can safely locate health and care data, including confidential patient information, in the public cloud. This includes solutions that make use of data off-shoring. This guide explains the safeguards that must be put in place to do so, including considerations about where the data can be located. See [Guidance on NHS and Social Care use of Public Cloud Services](guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf (PDF)). 
+NHS and social care organisations can safely locate health and care data, including confidential patient information, in the public cloud. This includes solutions that make use of data off-shoring. This guide explains the safeguards that must be put in place to do so, including considerations about where the data can be located. See [Guidance on NHS and Social Care use of Public Cloud Services (PDF)](guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf). 
 
 Your organisation must be compliant with the [GP Connect Direct Care API Information Governance (IG) Model](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)). 
 
