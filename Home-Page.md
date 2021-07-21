@@ -1,4 +1,4 @@
-Draft
+**Draft**
 
 GP Connect products allow authorised clinical staff to share and view information from a patient's GP record and to share appointment schedules across primary care organisations so appointments can be made for patients at a suitable time and location.  Our products are delivered using Application Programming Interfaces (APIs). 
 
@@ -45,7 +45,7 @@ Find out more about [GP Connect - NHS Digital](https://digital.nhs.uk/services/g
 ***
 This site is structured under the main page headers listed below. Click on each header to see more information:
 
-[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
+[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
 
 [GP Connect Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest)
 
