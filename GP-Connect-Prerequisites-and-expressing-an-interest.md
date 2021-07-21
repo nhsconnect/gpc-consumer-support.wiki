@@ -1,4 +1,4 @@
-Draft
+**Draft**
 
 There are a number of steps for consumer organisations to follow in order to go live with GP Connect products. This page provides information to consider before expressing an interest by submitting a use case.
 
@@ -68,7 +68,7 @@ This site is structured under the main page headers listed below. Click on each 
 
 [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
 
-[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
+[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
 
 [Assurance Process Overview – Consumer Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
 
