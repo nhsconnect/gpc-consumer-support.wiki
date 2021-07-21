@@ -1,4 +1,4 @@
-Draft
+**Draft**
 
 End user clinical safety review of the consumer supplier system
 As part of accepting the consumer supplier system, the end user organisation must comply with Clinical risk management standard DCB0160 and assess the system's clinical safety.  As part of the obligation to comply with DCB0160 the end user organisation should appoint a Clinical Safety Officer who must:
@@ -34,7 +34,7 @@ This site is structured under the main page headers listed below. Click on each 
 
 [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
 
-[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
+[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
 
 [GP Connect Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest)
 
