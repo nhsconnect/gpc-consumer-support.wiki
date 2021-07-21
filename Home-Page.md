@@ -43,7 +43,7 @@ You are advised not to develop against specifications that are marked as _Beta_ 
 Find out more about [GP Connect - NHS Digital](https://digital.nhs.uk/services/gp-connect).
 
 ***
-This site is structured under the main page headers listed below:
+This site is structured under the main page headers listed below. Click on each header to see more information:
 
 [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
 
