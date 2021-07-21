@@ -140,7 +140,7 @@ A copy of the SCAL and further guidance on how to complete it will be provided b
 
 
 ***
-This site is structured under the main page headers listed below:
+This site is structured under the main page headers listed below. Click on each header to see more information:
 
 [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
 
