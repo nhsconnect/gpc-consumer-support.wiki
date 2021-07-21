@@ -32,3 +32,18 @@ Leeds Care Record is accessed at the following organisations:
 
 Users may work across these services, but when working on behalf of one service the Leeds Care Record populates the ODS Code of the organisation the user is working on behalf of and/or located at in the JWT header to fully comply with the audit requirements of GP Connect, and in turn comply with the GDPR legislation.
 
+***
+This site is structured under the main page headers listed below. Click on each header to see more information:
+
+[Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
+
+[GP Connect Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest)
+
+[Assurance Process Overview – Consumer Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
+
+[Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
+
+[Contact Us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
+
+[FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-Asked-Questions)
+
