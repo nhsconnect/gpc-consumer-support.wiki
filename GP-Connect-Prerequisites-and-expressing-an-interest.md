@@ -64,7 +64,7 @@ On approval of a use case, the GP Connect team will support you through the [ass
 When you start development, a Teams page will be set up to enable you to communicate directly with the GP Connect team. 
 
 ***
-This site is structured under the main page headers listed below:
+This site is structured under the main page headers listed below. Click on each header to see more information:
 
 [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
 
