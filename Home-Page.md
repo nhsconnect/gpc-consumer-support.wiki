@@ -20,7 +20,7 @@ We've provided some information below about the GP Connect products that are ava
 ### GP Connect: Access Record
 GP Connect: Access Record allows authorised clinicians to access GP patient records held on their practice system. Access Record has two methods of retrieving data from the patient record:  
 
-* Access Record: HTML enables a read-only view of a patient’s record regardless of the practice clinical system. The record can be viewed within another care setting including another GP practice, an urgent care call centre, or an acute care organisation via an accredited system or application 
+* Access Record: HTML enables a read-only view of a patient’s record regardless of the practice clinical system. The record can be viewed within another care setting including another GP practice, an urgent care call centre, or an acute care organisation via an accredited system or application. 
 * Access Record: Structured provides access to a patient’s record in a machine-readable, structured, and coded format.  Structured data allows the consuming system to import and process patient data provided that's only used for direct care, and where the system meets the specified GP Connect consumer requirements, including information governance and clinical safety standards.
 
 More information: [Working with GP Connect: Access Record](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Access+Record?src=contextnavpagetreemode)
