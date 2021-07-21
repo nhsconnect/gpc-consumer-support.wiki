@@ -40,7 +40,7 @@ For more information see the [Directory of GP Connect Direct Care API specificat
 
 You are advised not to develop against specifications that are marked as _Beta_ until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk. 
 
-Find out more about [GP Connect - NHS Digital](https://digital.nhs.uk/services/gp-connect)
+Find out more about [GP Connect - NHS Digital](https://digital.nhs.uk/services/gp-connect).
 
 ***
 This site is structured under the main page headers listed below:
