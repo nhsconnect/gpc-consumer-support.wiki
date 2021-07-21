@@ -142,14 +142,14 @@ A copy of the SCAL and further guidance on how to complete it will be provided b
 ***
 This site is structured under the main page headers listed below. Click on each header to see more information:
 
-[Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
+* [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
 
-[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
+* [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
 
-[GP Connect Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest)
+* [GP Connect Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest)
 
-[Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
+* [Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
-[Contact Us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
+* [Contact Us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
 
-[FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-Asked-Questions)
+* [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-Asked-Questions)
