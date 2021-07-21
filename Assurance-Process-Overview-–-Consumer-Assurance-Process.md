@@ -1,24 +1,15 @@
 **Draft**
 
-This area is designed to help, support and guide the GP Connect Consumer suppliers to achieve GP Connect technical conformance.
+This area is designed to help, support, and guide the GP Connect consumer suppliers to achieve GP Connect technical conformance.
 
 There is a maximum of four gates of testing that you will be required to complete to gain technical conformance. Evidence for each gate needs to be submitted and approved before consumers are able to progress to the next gate.
 
-For Access Record Structured Consumers there will be some additional steps in the process to help us ensure that your system is clinically safe:
+For Access Record Structured consumers there will be some additional steps in the process to help us ensure that your system is clinically safe:
 
-There will be the requirement to provide demonstrations of your system at various points in the process.
-There will be the requirement to submit a Clinical Safety Case, Hazard Log and Clinical Risk Management Plan in draft before Gate 3,which will be reviewed by the GP Connect clinicians. 
-Note that this assurance process is not applicable to the Send Document Product. Please see separate page for that information. 
+* There will be the requirement to provide demonstrations of your system at various points in the process
+* There will be the requirement to submit a clinical safety case, hazard log and clinical risk management plan in draft before Gate 3, which will be reviewed by the GP Connect clinicians
 
-
-
-The diagram below provides an overview of the Consumer Assurance Process  
-
-
-
-
-
-
+The diagram below provides an overview of the Consumer Assurance Process.  
 
 Prior to starting Gate 1 of the Consumer Assurance Process it is essential that you take note of the following artefacts-
 
