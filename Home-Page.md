@@ -23,17 +23,17 @@ GP Connect: Access Record allows authorised clinicians to access GP patient reco
 * Access Record: HTML enables a read-only view of a patient’s record regardless of the practice clinical system. The record can be viewed within another care setting including another GP practice, an urgent care call centre, or an acute care organisation via an accredited system or application. 
 * Access Record: Structured provides access to a patient’s record in a machine-readable, structured, and coded format.  Structured data allows the consuming system to import and process patient data provided that's only used for direct care, and where the system meets the specified GP Connect consumer requirements, including information governance and clinical safety standards.
 
-More information: [Working with GP Connect: Access Record](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Access+Record?src=contextnavpagetreemode)
+More information: [Working with GP Connect: Access Record](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Access+Record?src=contextnavpagetreemode) **(Link to be updated)**
 
 ### GP Connect: Update Record        
 GP Connect: Update Record provides a simple and standardised way of updating a patient record. It sends a consultation summary that may have taken place away from the patient's registered practice. Each message sent using Update Record makes use of the GP Connect Messaging components ITK3 and MESH to deliver the message. 
 
-More information: [Working with GP Connect: Update Record](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Access+Record?src=contextnavpagetreemode)
+More information: [Working with GP Connect: Update Record](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Access+Record?src=contextnavpagetreemode) **(Link to be updated)**
 
 ### GP Connect: Appointment Management   
 GP Connect: Appointment Management is used to book appointments on behalf of a patient into their registered practice or another care setting. This is useful for services such as NHS111 and is being used to manage appointments for the COVID-19 vaccination programme.
 
-More information: [Working with GP Connect: Appointment Management](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Appointment+Management?src=contextnavpagetreemode)
+More information: [Working with GP Connect: Appointment Management](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Appointment+Management?src=contextnavpagetreemode) **(Link to be updated)**
 
 ## GP Connect Direct Care API specifications
 For more information see the [Directory of GP Connect Direct Care API specifications and associated artifacts](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
