@@ -30,7 +30,7 @@ A supplier wishing to explore further GP Connect use cases must engage from begi
 
 
 ***
-This site is structured under the main page headers listed below:
+This site is structured under the main page headers listed below. Click on each header to see more information:
 
 [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
 
