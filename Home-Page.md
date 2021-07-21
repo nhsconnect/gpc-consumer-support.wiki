@@ -36,7 +36,7 @@ GP Connect: Appointment Management is used to book appointments on behalf of a p
 Read more about [working with GP Connect: Appointment Management](https://nhsd-confluence.digital.nhs.uk/display/DCA/Working+with+GP+Connect%3A+Appointment+Management?src=contextnavpagetreemode) **(Link to be updated)**
 
 ## GP Connect Direct Care API specifications
-For more information see the [Directory of GP Connect Direct Care API specifications and associated artifacts](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
+For more information, see the [Directory of GP Connect Direct Care API specifications and associated artifacts](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
 
 You are advised not to develop against specifications that are marked as _Beta_ until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk. 
 
