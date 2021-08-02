@@ -15,29 +15,29 @@ We've answered some common questions in the pages below.
 
 ## [Using search and filters](#Using-search-and-filters)
 
-* [How does the date filter work?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters#how-does-the-date-filter-work)
-* [How do I know what the patient's current meds are?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Use-search-and-filters#how-do-i-know-what-the-patients-current-meds-are)
+* [How does the date filter work?](#how-does-the-date-filter-work)
+* [How do I know what the patient's current meds are?](#how-do-i-know-what-the-patients-current-meds-are)
 
-## [Understanding the medication prescribing and dispensing process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process)
+## [Understanding the medication prescribing and dispensing process](#Understand-the-medication-prescribing-and-dispensing-process)
 
-* [How do I find out if a patient has been prescribed a certain medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-find-out-if-a-patient-has-been-prescribed-a-certain-medication)
-* [How can I tell whether the medication has been issued/was last issued?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-can-i-tell-whether-the-medication-has-been-issuedwas-last-issued)
-* [How do I know if the medication was being managed by an organisation other than the GP practice?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-medication-was-being-managed-by-an-organisation-other-than-the-gp-practice)
-* [How do I know if the patient's dosage has changed over time?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-patients-dosage-has-changed-over-time)
-* [How do I know if the patient's medication item has changed over time?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-patients-medication-item-has-changed-over-time)
-* [How do I know if the medication was dispensed/taken?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-do-i-know-if-the-medication-was-dispensedtaken)
-* [How are repeat-dispense medications represented?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-are-repeat-dispense-medications-represented)
-* [How should I interpret information about repeat courses?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Understand-the-medication-prescribing-and-dispensing-process#how-should-i-interpret-information-about-repeat-courses)
+* [How do I find out if a patient has been prescribed a certain medication?](#how-do-i-find-out-if-a-patient-has-been-prescribed-a-certain-medication)
+* [How can I tell whether the medication has been issued/was last issued?](#how-can-i-tell-whether-the-medication-has-been-issuedwas-last-issued)
+* [How do I know if the medication was being managed by an organisation other than the GP practice?](#how-do-i-know-if-the-medication-was-being-managed-by-an-organisation-other-than-the-gp-practice)
+* [How do I know if the patient's dosage has changed over time?](#how-do-i-know-if-the-patients-dosage-has-changed-over-time)
+* [How do I know if the patient's medication item has changed over time?](#how-do-i-know-if-the-patients-medication-item-has-changed-over-time)
+* [How do I know if the medication was dispensed/taken?](#how-do-i-know-if-the-medication-was-dispensedtaken)
+* [How are repeat-dispense medications represented?](#how-are-repeat-dispense-medications-represented)
+* [How should I interpret information about repeat courses?](#how-should-i-interpret-information-about-repeat-courses)
 
-## [Handling different types of medication, terminology, and device](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device)
+## [Handling different types of medication, terminology, and device](#Handling-different-types-of-medication,-terminology,-and-device)
 
-* [How should I process medications that are not SNOMED coded?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device#how-should-i-process-medications-that-are-not-snomed-coded)
-* [How are medical devices treated in GP Connect?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handle-different-types-of-medication,-terminology,-and-device#how-are-medical-devices-treated-in-gp-connect)
+* [How should I process medications that are not SNOMED coded?](#how-should-i-process-medications-that-are-not-snomed-coded)
+* [How are medical devices treated in GP Connect?](#how-are-medical-devices-treated-in-gp-connect)
 
-## [Handling stopped medications and allergies](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications)
+## [Handling stopped medications and allergies](#Handling-stopped-medications-and-allergies)
 
-* [How should I handle stopped (actively discontinued) medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-should-i-handle-stopped-actively-discontinued-medication)
-* [How do I know if the patient is allergic to the medication?](https://github.com/nhsconnect/gpc-consumer-support/wiki/Handling-stopped-medications#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
+* [How should I handle stopped (actively discontinued) medication?](#how-should-i-handle-stopped-actively-discontinued-medication)
+* [How do I know if the patient is allergic to the medication?](#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
 
 # Building a user interface
 
@@ -110,6 +110,8 @@ All the items in the 2 medications test records are relevant to how to categoris
 
 Hazards 11, 51, 52
 
+[Back to top](#Frequently-asked-questions)
+
 # Using search and filters
 
 ## How does the date filter work?
@@ -156,6 +158,9 @@ Below shows the expected results from the above test data. However, note that th
 
 None identified
 
+[Back to top](#Frequently-asked-questions)
+
+
 ## How do I know what the patient's current meds are?
 
 In primary care, there is no consistent definition of what medications are current. Each of the GP system suppliers defines it slightly differently and in some clinical systems it is also configurable, so can vary from practice to practice that have the same system.
@@ -178,6 +183,8 @@ This would take into account any medications that may have in theory reached the
 #### Associated hazards
 
 Hazards 55 and 84 
+
+[Back to top](#Frequently-asked-questions)
 
 # Understand the medication prescribing and dispensing process
 
@@ -215,6 +222,8 @@ Text / transfer degraded medication
 #### Associated hazards
 
 7, 11, 37, 42, 85
+
+[Back to top](#Frequently-asked-questions)
 
 ## How can I tell whether the medication has been issued/was last issued?
 
@@ -260,6 +269,8 @@ The following items are examples of issued repeat and repeat dispense medication
 
 7, 11, 37, 42, 85
 
+[Back to top](#Frequently-asked-questions)
+
 ## How do I know if the medication was being managed by an organisation other than the GP practice?
 
 Sometimes GPs need to record information about medication that was prescribed elsewhere, for example by a hospital or bought over the counter in a pharmacy. These types of records are highlighted in GP Connect using the prescribingAgency extension to the MedicationStatement resource. Depending on your use case it may be necessary to indicate the origin of these medications to the end-user of your system. 
@@ -279,6 +290,8 @@ Co-codamol 15mg/500mg tablets
 #### Associated hazards
 
 37, 38, 45, 86
+
+[Back to top](#Frequently-asked-questions)
 
 ## How do I know if the patient's dosage has changed over time?
 
@@ -319,6 +332,8 @@ The following medication records have a change across repeat courses and include
 
 #### Associated hazards
 
+[Back to top](#Frequently-asked-questions)
+
 ## How do I know if the patient's medication item has changed over time?
 
 The medication item may be changed for example changes in medication strength or changes between generic and trade. 
@@ -349,9 +364,13 @@ Separate (not linked) prescriptions for different strengths of the same medicati
 
 #### Associated hazards
 
+[Back to top](#Frequently-asked-questions)
+
 ## How do I know if the medication was dispensed/taken?
 
 At present, there is no way to determine whether a medication has been dispensed or taken.  Once the medication has been prescribed by the GP, it is up to the patient to decide whether to get the medication and take it.  As there is no link between the dispensing system and the GP System, it is not possible to determine whether medication has been dispensed or taken.
+
+[Back to top](#Frequently-asked-questions)
 
 ## How are repeat-dispense medications represented?
 
@@ -383,6 +402,8 @@ Data type: extension (CodeableConcept)	Optionality: Mandatory	Cardinality
 
 87
 
+[Back to top](#Frequently-asked-questions)
+
 ## How should I interpret information about repeat courses?
 
 ![Mock up of medical record](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/Meds_mockup.png)
@@ -404,6 +425,8 @@ There are numerous repeat medication items in the medications test data record a
 #### Associated hazards
 
 Hazards 55, 84, 85 and 87
+
+[Back to top](#Frequently-asked-questions)
 
 # Handle different types of medication, terminology, and device
 
@@ -472,6 +495,8 @@ string from the code.text field to the user so they are able to see what the cli
 
 Hazard 2
 
+[Back to top](#Frequently-asked-questions)
+
 ## How are medical devices treated in GP Connect?
 
 Medical devices are treated in the same way as any other medication in GP Connect. The vast majority will be dm+d coded and they can be any type of prescription acute, repeat, etc. They can be discontinued or unissued and behave identically to any other medication in GP Connect.
@@ -485,6 +510,8 @@ Medical devices are treated in the same way as any other medication in GP Connec
 * Adjustable ostomy belt NSI 23 25mm (A H Shaw and Partners Ltd)
 
 #### Related hazards
+
+[Back to top](#Frequently-asked-questions)
 
 # Handling stopped medications
 
@@ -523,6 +550,8 @@ Some examples are:
 
 55
 
+[Back to top](#Frequently-asked-questions)
+
 ## How do I know if the patient is allergic to the medication?
 
 To know what allergies a patient has the user/system must request the allergies from GP Connect. 
@@ -545,6 +574,8 @@ All the items in the GP Connect allergies record.
 #### Associated hazards
 
 Hazards 2, 7
+
+[Back to top](#Frequently-asked-questions)
 
 ## Quick links
 
