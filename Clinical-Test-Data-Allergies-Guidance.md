@@ -1,4 +1,4 @@
-# Frequency Asked Questions
+# Frequently Asked Questions
 
 The clinical importance of allergy and intolerance information coupled with the variability of implementations across GP systems means that there is a need for clear guidance on the utilisation of the GP Connect AllergyIntolerance resource.
 
@@ -38,7 +38,7 @@ Allergy records could also be degraded in the source system, in which case the t
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#frequently-asked-questions)
 
 ### How should I interpret the dates for the allergies?
 
@@ -48,7 +48,7 @@ Allergy records could also be degraded in the source system, in which case the t
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#frequently-asked-questions)
 
 ### How can I understand the severity or manifestation of an allergy or adverse reaction?
 
