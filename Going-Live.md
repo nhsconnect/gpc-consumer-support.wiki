@@ -39,4 +39,4 @@ This site is structured under the main page headers listed below. Click on each 
 
 * [Contact Us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
 
-* [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-Asked-Questions)
+* [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/FAQ)
