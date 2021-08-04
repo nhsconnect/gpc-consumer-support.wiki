@@ -22,7 +22,8 @@ The coding of the allergy is not limited to causative agents from the NHS dictio
 Other SNOMED CT concepts which represent an allergy will be present in the code element.
 The allergy may also have been originally captured using a terminology other than SNOMED, in which case the original code and terminology along with the SNOMED CT translation should be provided.
 Where the original term text differs to the current preferred term, the text element will carry the original term and the consumer is expected to present this term to its users inline with our general terminology guidance.
-Allergy records could also have been degraded in the source system, in which case the term text will be provided against a degrade code of 196461000000101.
+
+Allergy records could also be degraded in the source system, in which case the term text will be provided against a degrade code of 196461000000101.
 
 #### GP Connect FHIR&reg; elements
 
