@@ -28,4 +28,4 @@ This site is structured under the main page headers listed below. Click on each 
 
 * [Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
-* [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-Asked-Questions)
+* [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/FAQ)
