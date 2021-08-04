@@ -1,11 +1,4 @@
-We've worked with consumers previously to help them understand the data they receive from the GP Connect API. This has enabled them to process the data and display it to their users in a clinically safe way (complying with clinical safety standards: [SCCI0160 and SCCI0129](https://developer.nhs.uk/apis/gpconnect-1-2-7/designprinciples_clinical_safety_principles.html)). 
-
-We've answered some common questions in the pages below.
-
-**Notes:** 
-
-* These pages contain examples of how the data _may_ be presented. Hopefully, you'll find them useful, but bear in mind they are only suggestions - the way your users need to see the data may be different from that shown here.
-* Both the consumer test data spreadsheet and hazard log are referred to in these pages.
+The answers to these questions contain examples of how the data _may_ be presented. Hopefully, you'll find them useful, but bear in mind they are only suggestions - the way your users need to see the data may be different from that shown here.
 
 ## Building a user interface
 ![Mock up of medical record](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/Meds_mockup.png)
