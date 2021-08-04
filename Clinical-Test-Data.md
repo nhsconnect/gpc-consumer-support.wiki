@@ -7,9 +7,6 @@ As we progress through the structured record development, further content will b
 ## Hazard log
 Our [hazard log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log#hazard-log) covers all clinical areas and identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system and should support identifying clinical test scenarios.
 
-## Frequently asked questions
-We've worked with consumers previously to help them understand the data they receive from the GP Connect API. This has enabled them to process the data and display it to their users in a clinically safe way (complying with clinical safety standards: [SCCI0160 and SCCI0129](https://developer.nhs.uk/apis/gpconnect-1-2-7/designprinciples_clinical_safety_principles.html)). See our [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-asked-questions).
-
 ## Medications
 
 * [Medication Test Patient 1](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/Consolidation_meds_test_record_v126.json) - this is a JSON mock-up of a medications response providing a relatively simple set of examples of medication records from GP systems created to support consumer clinical testing
