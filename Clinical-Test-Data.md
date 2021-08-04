@@ -6,7 +6,5 @@ The test data will evolve with changes in the specification or additional scenar
 
 * [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log#hazard-log) - identifies potential clinical hazards that could occur when using the GP Connect functionality through a consumer system 
 
-* [Frequently asked questions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-asked-questions)
-
 * We've worked with consumers previously to help them understand the data they receive from the GP Connect API. This has enabled them to process the data and display it to their users in a clinically safe way (complying with clinical safety standards: [SCCI0160 and SCCI0129](https://developer.nhs.uk/apis/gpconnect-1-2-7/designprinciples_clinical_safety_principles.html)). We've answered some [frequently asked questions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Frequently-asked-questions).
 
