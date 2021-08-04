@@ -27,7 +27,7 @@ Allergy records could also be degraded in the source system, in which case the t
 
 #### GP Connect FHIR&reg; elements
 
-[code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#code)
+[AllergyIntolerance.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#code)
 
 #### GP Connect test data examples
 
