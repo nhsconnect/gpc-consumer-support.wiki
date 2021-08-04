@@ -139,8 +139,6 @@ The information below may provide details of specific use cases and related alle
 
 ### Can the allergy and adverse reaction records be used with decision support tools?
 
-### Should I request / display resolved allergies?
-
 #### GP Connect FHIR&reg; elements
 
 #### GP Connect test data examples
