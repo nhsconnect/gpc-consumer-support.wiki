@@ -32,12 +32,12 @@ Our specification homepage can be found here: [GP Connect specifications for dev
 
 For product-specific pages:
 
-[Access Record HTML | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-0-7-3/accessrecord.html)
+* [Access Record HTML](https://developer.nhs.uk/apis/gpconnect-0-7-3/accessrecord.html)
 
-[Access Record Structured | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
+* [Access Record Structured](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
 
-[Send Document | gpconnect-messaging (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-messaging-1-3/senddocument.html)
+* [Send Document](https://developer.nhs.uk/apis/gpconnect-messaging-1-3/senddocument.html)
 
-[Appointment Management | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-1-2-7/appointments.html)
+* [Appointment Management](https://developer.nhs.uk/apis/gpconnect-1-2-7/appointments.html)
 
 **Note:** You are advised not to develop against specifications that are marked as _Beta_ until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk. 
