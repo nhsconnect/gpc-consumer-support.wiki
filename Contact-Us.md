@@ -4,7 +4,7 @@ Draft
 
 <img src="https://raw.githubusercontent.com/nhsconnect/gpc-consumer-support/6e0c2943506cb68d01513e6059a9487f0042622f/images/twitter.svg" width="60" height="60"> Follow us on Twitter: <a href="https://twitter.com/MMGPConnect">@MMGPConnect</a>
 
-<table>
+<table border="0">
   <tr>
     <th>Month</th>
     <th>Savings</th>
