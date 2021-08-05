@@ -32,7 +32,7 @@ Our specification homepage can be found here: [GP Connect specifications for dev
 
 For product-specific pages:
 
-[Access Record HTML | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-0-7-3/)
+[Access Record HTML | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-0-7-3/accessrecord.html)
 
 [Access Record Structured | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
 
