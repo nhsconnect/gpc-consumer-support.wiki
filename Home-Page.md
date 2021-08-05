@@ -1,6 +1,6 @@
 **Draft**
 
-## Welcome to the GP Connect Consumer Support Hub.
+## Welcome to the GP Connect Consumer Support Hub
 
 This site is designed to help consumer organisations interested in developing GP Connect products understand the requirements and processes involved.
 You may be a consumer organisation working with an end-user organisation that wants to use GP Connect to support direct patient care or you may be looking to develop GP Connect APIs to secure a place in the healthcare market.
@@ -15,8 +15,8 @@ More detailed information can be found on our website: [GP Connect - NHS Digital
 Access Record products allow authorised clinicians to access GP patient records. Access Record has two methods of retrieving data from the patient record:  
 
 ***Access Record: HTML*** enables a read-only view of a patient’s record regardless of the practice clinical system. The record can be viewed within another care setting including (but not exclusive to) another GP practice, an urgent care call centre, or an acute care organisation via an accredited system or application.
-*** Access Record: Structured** provides access to a patient’s record in a machine-readable, structured, and coded format.  Structured data allows the consuming system to import and process patient data provided that its only used for direct care, and where the system meets the specified GP Connect consumer requirements, including information governance and clinical safety standards.
 
+***Access Record: Structured*** provides access to a patient’s record in a machine-readable, structured, and coded format.  Structured data allows the consuming system to import and process patient data provided that its only used for direct care, and where the system meets the specified GP Connect consumer requirements, including information governance and clinical safety standards.
 
 Send Document        
 Send Document provides a simple and standardised way of updating a patient record. It sends a consultation summary in PDF format that may have taken place away from the patient's registered practice.  Each message sent using Send Document makes use of the GP Connect Messaging components ITK3, and MESH to deliver the message. 
