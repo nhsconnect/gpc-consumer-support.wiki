@@ -4,30 +4,13 @@ Draft
 
 <img src="https://raw.githubusercontent.com/nhsconnect/gpc-consumer-support/6e0c2943506cb68d01513e6059a9487f0042622f/images/twitter.svg" width="60" height="60"> Follow us on Twitter: <a href="https://twitter.com/MMGPConnect">@MMGPConnect</a>
 
-
-
-
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-zv4m{border-color:#ffffff;text-align:left;vertical-align:top}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
-<table class="tg">
-<thead>
+<table>
   <tr>
-    <th class="tg-0lax">ggg</th>
-    <th class="tg-0lax">gggg</th>
+    <th>Month</th>
+    <th>Savings</th>
   </tr>
-</thead>
-<tbody>
   <tr>
-    <td class="tg-0lax">gggg</td>
-    <td class="tg-zv4m">gggg</td>
+    <td>January</td>
+    <td>$100</td>
   </tr>
-</tbody>
 </table>
-First row is a table header 
