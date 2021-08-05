@@ -11,46 +11,33 @@ We've provided some information below about the GP Connect products that are cur
 
 More detailed information can be found on our website: [GP Connect - NHS Digital](https://digital.nhs.uk/services/gp-connect).
 
-## Access Record
+### Access Record
 Access Record products allow authorised clinicians to access GP patient records. Access Record has two methods of retrieving data from the patient record:  
 
-***Access Record: HTML*** enables a read-only view of a patient’s record regardless of the practice clinical system. The record can be viewed within another care setting including (but not exclusive to) another GP practice, an urgent care call centre, or an acute care organisation via an accredited system or application.
+* Access Record: HTML enables a read-only view of a patient’s record regardless of the practice clinical system. The record can be viewed within another care setting including (but not exclusive to) another GP practice, an urgent care call centre, or an acute care organisation via an accredited system or application.
 
-***Access Record: Structured*** provides access to a patient’s record in a machine-readable, structured, and coded format.  Structured data allows the consuming system to import and process patient data provided that its only used for direct care, and where the system meets the specified GP Connect consumer requirements, including information governance and clinical safety standards.
+* Access Record: Structured provides access to a patient’s record in a machine-readable, structured, and coded format.  Structured data allows the consuming system to import and process patient data provided that its only used for direct care, and where the system meets the specified GP Connect consumer requirements, including information governance and clinical safety standards.
 
-Send Document        
-Send Document provides a simple and standardised way of updating a patient record. It sends a consultation summary in PDF format that may have taken place away from the patient's registered practice.  Each message sent using Send Document makes use of the GP Connect Messaging components ITK3, and MESH to deliver the message. 
+### Send Document        
+Send Document provides a simple and standardised way of updating a patient record. It sends a consultation summary in PDF format that may have taken place away from the patient's registered practice. Each message sent using Send Document makes use of the GP Connect Messaging components ITK3 and MESH to deliver the message. 
 
-
-
-Appointment Management   
+### Appointment Management   
 GP Connect: Appointment Management is used to book appointments on behalf of a patient into their registered practice or another care setting. This is useful for services such as NHS 111 and Primary Care Networks.
 
 
+If you are interested in developing any of our GP Connect products please see the links below to the technical specifications and read the information held on our [GP Connect prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest) page.
 
-If you are interested in developing any of our GP Connect products please see the links below to the technical specifications and read the information held on our   
+### GP Connect technical specifications
+Our specification homepage can be found here: [GP Connect specifications for developers - NHS Digital](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers)
 
-GP Connect Prerequisites and expressing an interest - DRAFT  page.
+For product-specific pages:
 
+[Access Record HTML | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
 
+[Access Record Structured | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
 
+[Send Document | gpconnect-messaging (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-messaging-1-3/senddocument.html)
 
+[Appointment Management | gpconnect (developer.nhs.uk)](https://developer.nhs.uk/apis/gpconnect-1-2-7/appointments.html)
 
-GP Connect Technical Specifications
-Our Specification Homepage can be found here :GP Connect specifications for developers - NHS Digital
-
-For Product specific pages:
-
-Access Record HTML | gpconnect (developer.nhs.uk)
-
-Access Record Structured | gpconnect (developer.nhs.uk)
-
-Send Document | gpconnect-messaging (developer.nhs.uk)
-
-Appointment Management | gpconnect (developer.nhs.uk)
-
-
-
-Note: You are advised not to develop against Specifications that are marked as Beta until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk. 
-
-
+**Note:** You are advised not to develop against specifications that are marked as _Beta_ until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk. 
