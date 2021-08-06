@@ -62,17 +62,29 @@ Consuming systems should be able to handle partial dates for any of these date e
 
 #### GP Connect test data examples
 
-Partial date format (month/year) - Latex Allergy
+* Partial date format (month/year) - Latex Allergy
+* Onset and asserted dates differ - Atenolol 50mg tablets
 
 #### Associated hazards
 
 [Back to top](#frequently-asked-questions)
 
-### How can I understand the severity or manifestation of an allergy or adverse reaction?
+### How can I understand the severity, certainty or manifestation of an allergy or adverse reaction?
+
+The severity and manifestation of an allergy or adverse reaction may be useful clinical information, but this is not routinely recorded in GP systems and therefore cannot be relied upon in data receive via GP Connect. 
+Systems that support capturing this information in a structured format may populate the reaction and criticality elements.
+Additional clinically relevant qualifiers for an allergy which are not supported by a specific FHIR element in the GP Connect allergyIntolerance profile will be populated to the note element.
 
 #### GP Connect FHIR&reg; elements
 
+* [AllergyIntolerance.criticality](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#criticality)
+* [AllergyIntolerance.reaction](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#reactionmanifestation)
+* [AllergyIntolerance.note](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#note)
+
 #### GP Connect test data examples
+
+* Record has certainty and severity - Paracetamol 500mg capsules
+* No additional detail - Penicillin allergy
 
 #### Associated hazards
 
@@ -90,9 +102,19 @@ Partial date format (month/year) - Latex Allergy
 
 ### I didn't receive any allergy records so can I take it the patient has no allergies?
 
+The absence of allergy records returned by GP Connect should not be taken as an assertion the patient has no known allergies.
+GP Connect supports the SNOMED CT concept for no known allergies.
+Where this has been recorded to the patient record as a positive assertion of no known allergies, then it will be returned as a coded and dated resource entry.
+Where a 'no known allergies' record is returned, the consumer system should consider how this relates to its use case and how to handle this information.
+
 #### GP Connect FHIR&reg; elements
 
+* AllergyIntolerance.code
+* [allergyIntolerance.assertedDate](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#asserteddate)
+
 #### GP Connect test data examples
+
+
 
 #### Associated hazards
 
