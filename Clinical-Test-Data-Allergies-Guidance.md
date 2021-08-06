@@ -42,9 +42,27 @@ Allergy records could also be degraded in the source system, in which case the t
 
 ### How should I interpret the dates for the allergies?
 
+The allergies resource supports three date elements but the GP systems do not support all these dates. 
+The asserted date is a mandatory element and represents the date the patient's allergy was first know by the GP.
+This could differ to the date it is recorded, but if the date the allergy became known about is not explicitly captured then the GP system will return the date recorded.
+
+The onset date is intended to carry the date of the first manifestation of the allergy.
+This could pre-date the asserted date and the consuming system should consider whether this, if available, would provide additional clinical meaning to the consumer.
+
+The last occurrence date is to carry the most recent allergic reaction.
+This is not currently populated but the systems which have completed assurance.
+
+Consuming systems should be able to handle partial dates for any of these date elements.
+
 #### GP Connect FHIR&reg; elements
 
+* [allergyIntolerance.assertedDate](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#asserteddate)
+* [allergyIntolerance.onset](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#onsetdatetime)
+* [AllergyIntolerance.lastOccurrence](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#lastoccurrence)
+
 #### GP Connect test data examples
+
+Partial date format (month/year) - Latex Allergy
 
 #### Associated hazards
 
