@@ -27,7 +27,7 @@ Allergy records could also be degraded in the source system, in which case the t
 
 #### GP Connect FHIR&reg; elements
 
-[AllergyIntolerance.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#code)
+[allergyIntolerance.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#code)
 
 #### GP Connect test data examples
 
@@ -105,16 +105,20 @@ Additional clinically relevant qualifiers for an allergy which are not supported
 The absence of allergy records returned by GP Connect should not be taken as an assertion the patient has no known allergies.
 GP Connect supports the SNOMED CT concept for no known allergies.
 Where this has been recorded to the patient record as a positive assertion of no known allergies, then it will be returned as a coded and dated resource entry.
-Where a 'no known allergies' record is returned, the consumer system should consider how this relates to its use case and how to handle this information.
+Where an empty list or 'no known allergies' record is returned, the consumer system should consider how this relates to its use case and how to handle this information.
 
 #### GP Connect FHIR&reg; elements
 
-* AllergyIntolerance.code
+Applicable elements for a no known allergies assertion.
+* [allergyIntolerance.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#code)
 * [allergyIntolerance.assertedDate](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#asserteddate)
 
 #### GP Connect test data examples
 
+Alternative test patient records must be requested to receive messages for no allergy records or no known allergies.
 
+* No allergy records - Patient ---------
+* No known allergies - Patient ---------
 
 #### Associated hazards
 
@@ -155,9 +159,20 @@ The information below may provide details of specific use cases and related alle
 
 ### Should I separate drug and environmental allergies?
 
+As with all design choices, this should be a decision for your clinician users and based around your clinical use case.
+Some use cases may see potential benefit in focussing more on one category of allergy / adverse reaction to the other or simply to display them in separate groups.
+In considering this, you should be aware of the way the [allergy category definition](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#category) for use in GP Connect.
+There are circumstances where a non-drug allergy is given a medication category and where an adverse reaction to a drug may be given an environmental category.
+Should the consuming system utilise the categorisation, then it must consider how it handles such data permutations.
+
 #### GP Connect FHIR&reg; elements
 
+[allergyIntolerance.category](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#category)
+
 #### GP Connect test data examples
+
+* Environment - Aspirin-induced angio-oedema-urticaria
+* Medication - Cat allergy
 
 #### Associated hazards
 
@@ -167,9 +182,22 @@ The information below may provide details of specific use cases and related alle
 
 ### Should I request / display resolved allergies?
 
+GP Connect makes available resolved allergies.
+The concept of a resolved allergy is not supported by all systems.
+There is no requirement from GP Connect to request or to display resolved allergies provided their exclusion is clinically safe for the given use case.
+
 #### GP Connect FHIR&reg; elements
 
+A resolved allergy is identified by the GP Connect List resources (separate lists for active and resolved allergies) and by the [AllergyIntolerance.clinicalStatus](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#clinicalstatus) of 'resolved' on individual resources.
+
+All elements are applicable for resolved allergies, but the following elements are specific to them
+* [allergyIntolerance.extension(allergyEnd.endDate)](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#extensionallergyendenddate)
+* [allergyIntolerance.extension(allergyEnd.endReason)](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#extensionallergyendendreason)
+
 #### GP Connect test data examples
+
+* DIAZEPAM
+* Sensitivity to Multilex action group: Antimotility drugs
 
 #### Associated hazards
 
@@ -178,6 +206,11 @@ The information below may provide details of specific use cases and related alle
 ## Processing allergies and adverse reactions
 
 ### Can the allergy and adverse reaction records be used with decision support tools?
+
+User research identified the use of structured data to facilitate decision support tools as one of its key potential benefits.
+The use of structured allergy records in conjunction with decision support tools must bear in mind the [allergy coding applied in GP Systems](#how-are-the-allergy-records-coded) and the clinically safety risks associated with this.
+Any consuming systems using the allergy information for decision support must ensure there is appropriate clinical oversight of the design and testing of the system.
+The consumer must ensure that manual processes are in place to check the data used in decision support for an appropriate period of time to prove the system before any end to end automation may be considered for clinical assurance.
 
 #### GP Connect FHIR&reg; elements
 
