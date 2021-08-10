@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-We've worked with consumers previously to help them understand the data they receive from the GP Connect API. This has enabled them to process the data and display it to their users in a clinically safe way (complying with clinical safety standards: [SCCI0160 and SCCI0129](https://developer.nhs.uk/apis/gpconnect-1-5-0/designprinciples_clinical_safety_principles.html)). 
+We've worked with consumers previously to help them understand the data they receive from the GP Connect API. This has enabled them to process the data and display it to their users in a clinically safe way (complying with clinical safety standards: [SCCI0160 and SCCI0129](https://developer.nhs.uk/apis/gpconnect-1-6-0/designprinciples_clinical_safety_principles.html)). 
 
 We've answered some common questions in the pages below.
 
@@ -55,7 +55,7 @@ In the majority of circumstances, the fields displayed on the diagram above woul
 
 The fields you need to display to your users will depend on the use case that your product has been built for. Ultimately it should be the clinicians/users of the application who dictate what it is they need. However, to do this they must first understand what is available. 
 
-The [GP Connect specification](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication_resource_relationships.html) describes the process of prescribing in primary care and is a good place to start, as well as offering further guidance and details of the data available in each of the resources.
+The [GP Connect specification](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medication_resource_relationships.html) describes the process of prescribing in primary care and is a good place to start, as well as offering further guidance and details of the data available in each of the resources.
 
 When working with your users to build your application some things to consider are:
 
@@ -71,7 +71,7 @@ The better you understand how the application will be used, the more appropriate
 
 #### GP Connect FHIR&reg; elements
 
-All elements in [Medication](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medication.html), [Medication Statement](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationstatement.html) and [Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html).
+All elements in [Medication](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medication.html), [Medication Statement](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html) and [Medication Request](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html).
 
 #### GP Connect test data examples
 
@@ -100,7 +100,7 @@ There are many options for displaying the data and it will come down to what is 
 
 #### GP Connect FHIR&reg; elements
 
-[MedicationRequest.extension[prescribingAgency]](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medicationstatement.html#extensionprescribingagency)
+[MedicationRequest.extension[prescribingAgency]](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html#extensionprescribingagency)
 
 #### GP Connect test data items
 
@@ -117,7 +117,7 @@ Hazards 11, 51, 52
 ## How does the date filter work?
 
 Medications can be requested for a given period - for example, a date in the past until today's date or, alternatively, all medications can be requested regardless of date.
-If a date range is required, the [medicationSearchFromDate](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date) field is used to identify the start date of the requested medication's search period. An end date cannot be requested so that all searches go to the end of the patient’s record. This ensures that all current and future medications are returned and are not missed for all searches carried out.
+If a date range is required, the [medicationSearchFromDate](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date) field is used to identify the start date of the requested medication's search period. An end date cannot be requested so that all searches go to the end of the patient’s record. This ensures that all current and future medications are returned and are not missed for all searches carried out.
 
 The rules for restricting medications returned on or after the date specified are:  
 * if the medicationSearchFromDate is not specified, all medications will be returned  
@@ -142,9 +142,9 @@ When the medicationSearchFromDate parameter is set:
 The scenario below represents how a selection of acute and repeat medications is returned based on the search date in the request.
 Medications that have been greyed out are not returned in the response because the associated end date is prior to the medicationSearchFromDate, which in this example is 01/03/2018.
 
-![](https://gpc-structured-1-5-0.netlify.app/images/access_structured/data_filter_scenario2.jpg)
+![](https://developer.nhs.uk/apis/gpconnect-1-6-0/images/access_structured/data_filter_scenario2.jpg)
 
-* See more [visual examples](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date)
+* See more [visual examples](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date)
 
 **Test data example (provided test data):**
 
@@ -171,7 +171,7 @@ This would take into account any medications that may have in theory reached the
 
 #### GP Connect FHIR&reg; elements
 
-[Medication Request](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationrequest.html)
+[Medication Request](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html)
 
 #### GP Connect test data examples
 
@@ -201,7 +201,7 @@ Medications will occasionally be shared uncoded as text only.
 #### GP Connect FHIR&reg; elements
 
 The medication or medical device is identified in the following element
-- [medication.code](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medication.html#code)
+- [medication.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medication.html#code)
 
 The medication resource is only used to identify the medication item.
 All other details of the medication are provided in the medicationStatement and medicationRequest resources which reference to the medication resource.
@@ -247,13 +247,13 @@ Sorting through these can also identify a last issue date for a medication but t
 #### GP Connect FHIR&reg; elements
 
 The last issue date is extension in the medicationStatement
-- [MedicationStatement.extension(lastIssueDate)](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html)
+- [MedicationStatement.extension(lastIssueDate)](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html)
 
 The number of issues for a repeat medication course is an extension of the medicationRequest
-- [MedicationRequest.extension(repeatInformation)](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#extensionrepeatinformationnumberofrepeatprescriptionsissued)
+- [MedicationRequest.extension(repeatInformation)](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#extensionrepeatinformationnumberofrepeatprescriptionsissued)
 
 Each individual prescription issue is in a medicationRequest with intent = order
-- [MedicationRequest.dispenseRequest.validityPeriod](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#dispenserequestvalidityperiod)
+- [MedicationRequest.dispenseRequest.validityPeriod](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#dispenserequestvalidityperiod)
 
 #### GP Connect test data examples
 
@@ -281,7 +281,7 @@ For the purpose of decision support interaction-checking, these medications need
 
 #### GP Connect FHIR&reg; elements
 
-[MedicationStatement.extension[prescribingAgency]](https://gpc-structured-1-5-0.netlify.app/accessrecord_structured_development_medicationstatement.html#extensionprescribingagency)
+[MedicationStatement.extension[prescribingAgency]](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html#extensionprescribingagency)
 
 #### GP Connect test data examples
 
@@ -310,17 +310,17 @@ GP Connect may also include a reference to a prior prescription where there has 
 #### GP Connect FHIR&reg; elements
 
 Data items where dosage changes within a repeat course (no re-authorisation)
-* Date of dosage change: [MedicationStatement.extension(dosageLastChanged)](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#extensiondosagelastchanged)
-* Warning of dosage change: [MedicationStatement.dosage.text](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#dosagetext)
+* Date of dosage change: [MedicationStatement.extension(dosageLastChanged)](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html#extensiondosagelastchanged)
+* Warning of dosage change: [MedicationStatement.dosage.text](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html#dosagetext)
 
 **NB** The equivalent dosage information in medicationRequest does not include the change warning
 
 Differences may occur across resources instances for the following elements
-* [MedicationRequest.dosageInstruction](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#dosageinstructiontext)
-* [MedicationRequest.dispenseRequest](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#dispenserequestquantity)
+* [MedicationRequest.dosageInstruction](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#dosageinstructiontext)
+* [MedicationRequest.dispenseRequest](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#dispenserequestquantity)
 
 Identification of a re-authorised prescription (for any reason not just dosage changes)
-* Prior prescription: [MedicationRequest.priorPrescription](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#priorprescription)
+* Prior prescription: [MedicationRequest.priorPrescription](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#priorprescription)
 
 #### GP Connect test data examples
 
@@ -346,11 +346,11 @@ In some cases, where the prescription has been directly changed from one medicat
 #### GP Connect FHIR&reg; elements
 
 The medication resource is referenced from the following elements from which the medication item code can be utilised
-* [medicationStatement.medicationReference](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#medicationreference)
-* [medicationRequest.medication](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#medication)
+* [medicationStatement.medicationReference](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html#medicationreference)
+* [medicationRequest.medication](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#medication)
 
 Identification of a linked prior prescription (for any reason not just generic / trade switch)
-* Prior prescription: [MedicationRequest.priorPrescription](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#priorprescription)
+* Prior prescription: [MedicationRequest.priorPrescription](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#priorprescription)
 
 #### GP Connect test data examples
 
@@ -432,7 +432,7 @@ Hazards 55, 84, 85 and 87
 
 ## How should I process medications that are not SNOMED coded?
 
-Some data that is returned by GP Connect may not be SNOMED coded. Details about the variations in coding and how to process them are available in the [Populating the codable concept](https://gpc-structured-1-5-0.netlify.app/pages/accessrecord_structured/GuidanceOnCodeableConcept.pdf) document. 
+Some data that is returned by GP Connect may not be SNOMED coded. Details about the variations in coding and how to process them are available in the [Populating the codable concept](https://developer.nhs.uk/apis/gpconnect-1-6-0/pages/accessrecord_structured/GuidanceOnCodeableConcept.pdf) document. 
 
 Data that is received may be coded in another terminology or coded as a degraded item that contains a textual representation of the medication. Other examples of alternative terminologies to SNOMED are Read2 or multilex. A medication may not contain a code and only have the code.text field populated or may be populated with a record degrade code.
 
@@ -482,9 +482,9 @@ string from the code.text field to the user so they are able to see what the cli
  
 #### GP Connect FHIR&reg; elements
 
-[AllergyIntolerance.code](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_allergyintolerance.html#code)
+[AllergyIntolerance.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#code)
 
-[Medication.code](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medication.html#code)
+[Medication.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medication.html#code)
 
 #### GP Connect test data items
 
@@ -503,7 +503,7 @@ Medical devices are treated in the same way as any other medication in GP Connec
 
 #### GP Connect FHIR&reg; elements
 
-[Medication.code](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medication.html#code)
+[Medication.code](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medication.html#code)
 
 #### GP Connect test data examples
 
@@ -528,11 +528,11 @@ This status is to be used in all circumstances when the medication is stopped pr
 #### GP Connect FHIR&reg; elements
 
 The `stopped` status is found in the following status elements
-- [MedicationStatement.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationstatement.html#status)
-- [MedicationRequest.status](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#status)
+- [MedicationStatement.status](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html#status)
+- [MedicationRequest.status](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#status)
 
 The reason the medication was stopped or discontinued is found in the following element
-- [MedicationRequest.extension(statusReason)](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_medicationrequest.html#extensionstatusreason)
+- [MedicationRequest.extension(statusReason)](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#extensionstatusreason)
 
 The reason may be text or coded.
 
@@ -564,8 +564,8 @@ Although the reason may sometimes be due to an allergy, in order to see all a pa
 
 #### GP Connect FHIR&reg; elements
 
-* [AllergyIntolerance](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_allergyintolerance.html)
-* [MedicationRequest.extension[statusReason]](https://developer.nhs.uk/apis/gpconnect-1-2-2/accessrecord_structured_development_medicationrequest.html#extensionstatusreason)
+* [AllergyIntolerance](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html)
+* [MedicationRequest.extension[statusReason]](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#extensionstatusreason)
 
 #### GP Connect test data examples
 
