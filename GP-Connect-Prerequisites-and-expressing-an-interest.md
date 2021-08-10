@@ -1,6 +1,6 @@
 **Draft**
 
-There are a number of steps for consumer organisations to follow in order to go live with GP Connect products. This page provides information to consider before expressing an interest by submitting a use case.
+There are a number of steps for consumer organisations to follow in order to go live with GP Connect products. This page provides information to consider before expressing an interest by submitting your use case.
 
 The GP Connect Direct Care API products have basic interoperability requirements so that they can integrate with other NHS Digital APIs.
 
