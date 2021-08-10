@@ -1,6 +1,6 @@
 **[Home](https://github.com/nhsconnect/gpc-consumer-support/wiki)**
 
-[Information Governance (IG)]()
+[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
 
 [Assurance Process Overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview)
 
