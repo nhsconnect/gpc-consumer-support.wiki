@@ -497,6 +497,28 @@ Hazard 2
 
 [Back to top](#Frequently-asked-questions)
 
+## How is dosage represented in GP Connect?
+
+Dosage information is always included as a text string. 
+GP systems don't hold dosage data in a structured format.
+The dosage text reflects how the information is presented in the GP systems.
+GP Connect allows providers to return the dosage in a structured format in addition to the text as soon as it is fully supported by the source GP systems following the standards defined by the Digital Medicines programme. 
+
+Systems receiving information from GP Connect and wishing to process or store medication information will need to consider how this aligns with its own medication recording and whether user actions will be required to translate the dosage in its required format.
+
+#### GP Connect FHIR&reg; elements
+
+* [MedicationStatement.dosage](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationstatement.html#dosagetext)
+* [MedicationRequest.dosageInstruction](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_medicationrequest.html#dosageinstruction)
+
+#### GP Connect test data examples
+
+This applies to all test data items.
+
+#### Related hazards
+
+[Back to top](#Frequently-asked-questions)
+
 ## How are medical devices treated in GP Connect?
 
 Medical devices are treated in the same way as any other medication in GP Connect. The vast majority will be dm+d coded and they can be any type of prescription acute, repeat, etc. They can be discontinued or unissued and behave identically to any other medication in GP Connect.
