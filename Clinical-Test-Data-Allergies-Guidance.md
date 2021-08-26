@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 The clinical importance of allergy and intolerance information coupled with the variability of implementations across GP systems means that there is a need for clear guidance on the utilisation of the GP Connect AllergyIntolerance resource.
 
 We have prepared a set of test records for allergies and adverse reactions to represent a wide variety of examples of how the FHIR&reg; resource may be populated. 
