@@ -7,6 +7,10 @@
     <area target="" alt="" title="" href="" coords="" shape="0">
 </map>
 
+<object data="Drawing1.svg" type="image/svg+xml" style="width: 2in; height: 2in">
+  <img src="image2021-8-20_16-8-8.png" alt="Alt text" width="144" height="144" />
+</object>
+
 ## Welcome to the GP Connect Consumer Support Hub
 
 This site is designed to help consumer organisations interested in developing GP Connect products understand the requirements and processes involved.
