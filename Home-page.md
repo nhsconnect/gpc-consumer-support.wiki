@@ -6,7 +6,7 @@
     <area target="_self" alt="Google" title="Google" href="www.google.co.uk" coords="288,453,88,276" shape="rect">
     <area target="" alt="" title="" href="" coords="" shape="0">
 </map>
-
+<object>
     <svg  xmlns="http://www.w3.org/2000/svg"
       xmlns:xlink="http://www.w3.org/1999/xlink">
       <rect x="0" y="0" height="130" width="120"
@@ -18,7 +18,7 @@
               style="stroke:#ff0000; fill: #00ff00"/>
       </a>
     </svg>
-
+</object>
 ## Welcome to the GP Connect Consumer Support Hub
 
 This site is designed to help consumer organisations interested in developing GP Connect products understand the requirements and processes involved.
