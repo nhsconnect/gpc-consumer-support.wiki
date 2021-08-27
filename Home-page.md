@@ -4,6 +4,14 @@
 
 <img src="images/test.svg">
 
+<embed type="image/svg+xml" src="images/test.svg" />
+
+<object type="image/svg+xml" data="images/test.svg">
+    <!-- Your fall back here -->
+    <img src="images/test.svg" />
+</object>
+
+
 ## Welcome to the GP Connect Consumer Support Hub
 
 This site is designed to help consumer organisations interested in developing GP Connect products understand the requirements and processes involved.
