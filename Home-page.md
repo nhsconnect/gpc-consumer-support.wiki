@@ -1,5 +1,12 @@
 **Draft**
 
+<img src="image2021-8-20_16-8-8.png" usemap="#image-map">
+
+<map name="image-map">
+    <area target="_self" alt="Google" title="Google" href="www.google.co.uk" coords="288,453,88,276" shape="rect">
+    <area target="" alt="" title="" href="" coords="" shape="0">
+</map>
+
 ## Welcome to the GP Connect Consumer Support Hub
 
 This site is designed to help consumer organisations interested in developing GP Connect products understand the requirements and processes involved.
