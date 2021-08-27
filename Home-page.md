@@ -1,6 +1,6 @@
 **Draft**
 
-![Alt text here](Drawing1.svg)
+![Test svg](images/test.svg)
 
 
 ## Welcome to the GP Connect Consumer Support Hub
