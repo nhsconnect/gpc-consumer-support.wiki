@@ -1,6 +1,6 @@
 **Draft**
 
-<img src="image2021-8-20_16-8-8.png" usemap="#image-map">
+<img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/image2021-8-20_16-8-8.png" usemap="#image-map">
 
 <map name="image-map">
     <area target="_self" alt="Google" title="Google" href="www.google.co.uk" coords="288,453,88,276" shape="rect">
