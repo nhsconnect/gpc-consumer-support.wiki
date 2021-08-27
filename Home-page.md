@@ -1,24 +1,7 @@
 **Draft**
 
-<img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/image2021-8-20_16-8-8.png" usemap="#image-map">
+![Alt text here](Drawing1.svg)
 
-<map name="image-map">
-    <area target="_self" alt="Google" title="Google" href="www.google.co.uk" coords="288,453,88,276" shape="rect">
-    <area target="" alt="" title="" href="" coords="" shape="0">
-</map>
-<object>
-    <svg  xmlns="http://www.w3.org/2000/svg"
-      xmlns:xlink="http://www.w3.org/1999/xlink">
-      <rect x="0" y="0" height="130" width="120"
-          style="stroke:#000000; fill: #ffffff"/>
-      <rect x="10" y="10" height="50" width="100"
-          style="stroke:#ff0000; fill: #0000ff"/>
-      <a xlink:href="http://www.google.fr">
-        <rect x="10" y="70" height="50" width="100"
-              style="stroke:#ff0000; fill: #00ff00"/>
-      </a>
-    </svg>
-</object>
 
 ## Welcome to the GP Connect Consumer Support Hub
 
