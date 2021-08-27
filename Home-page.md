@@ -7,9 +7,17 @@
     <area target="" alt="" title="" href="" coords="" shape="0">
 </map>
 
-<object data="Drawing1.svg" type="image/svg+xml" style="width: 2in; height: 2in">
-  <img src="image2021-8-20_16-8-8.png" alt="Alt text" width="144" height="144" />
-</object>
+    <svg  xmlns="http://www.w3.org/2000/svg"
+      xmlns:xlink="http://www.w3.org/1999/xlink">
+      <rect x="0" y="0" height="130" width="120"
+          style="stroke:#000000; fill: #ffffff"/>
+      <rect x="10" y="10" height="50" width="100"
+          style="stroke:#ff0000; fill: #0000ff"/>
+      <a xlink:href="http://www.google.fr">
+        <rect x="10" y="70" height="50" width="100"
+              style="stroke:#ff0000; fill: #00ff00"/>
+      </a>
+    </svg>
 
 ## Welcome to the GP Connect Consumer Support Hub
 
