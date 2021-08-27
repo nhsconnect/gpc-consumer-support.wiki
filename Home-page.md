@@ -1,5 +1,5 @@
 **Draft**
-<script src="https://unpkg.com/image-map/dist/image-map.js"></script>
+
 <img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/image2021-8-20_16-8-8.png" usemap="#image-map">
 
 <map name="image-map">
