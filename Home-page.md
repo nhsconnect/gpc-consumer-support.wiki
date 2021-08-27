@@ -2,6 +2,7 @@
 
 ![Test svg](images/test.svg)
 
+<img src="images/test.svg">
 
 ## Welcome to the GP Connect Consumer Support Hub
 
