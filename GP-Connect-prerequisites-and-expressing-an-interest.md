@@ -1,16 +1,12 @@
 **Draft**
 
-There are a number of steps for consumer organisations to follow in order to go live with GP Connect products. This page provides information to consider before expressing an interest by submitting your use case.
-
 The GP Connect Direct Care API products have basic interoperability requirements so that they can integrate with other NHS Digital APIs.
 
-Before commencing any development, it is advisable to have read the GP Connect product information and specifications and to have read the key prerequisites listed below. It is also advisable to submit a use case for approval before starting any work as the requirements could change.
+Before commencing any development, it is advisable to have read the [GP Connect specifications](http://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers) and the key prerequisites listed below.  
 
-If you are a consumer organisation and feel you’re able to meet the prerequisites and you have a product that can integrate with GP Connect, you should express interest by submitting a use case.
+Once you have read the information you will need to submit an expression of interest to the team for approval of your use case. You cannot commence assurance without this.
 
-Please see below information on how to submit a use case.
-
-## GP Connect Prerequisites
+## Prerequisites
 
 ### Technical
 
