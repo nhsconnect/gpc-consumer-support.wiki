@@ -14,7 +14,7 @@ Once you have read the information you will need to submit an expression of inte
 
 * You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics)-compliant or capable of performing a PDS search via NHS Digital or a third-party provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS number - also known as demographic information. 
 
-### Information Governance (IG)
+### Information governance (IG)
 * Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
 NHS and social care organisations can safely locate health and care data, including confidential patient information, in the public cloud. This includes solutions that make use of data off-shoring. This [guide](https://github.com/nhsconnect/gpc-consumer-support/blob/master/guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf) (PDF) explains the safeguards that must be put in place to do so, including considerations about where the data can be located. 
 
@@ -24,15 +24,10 @@ NHS and social care organisations can safely locate health and care data, includ
 
 * GP Connect products can only be used to support direct patient care of NHS-funded patients, and the care must be clinically led (that is, patient-facing services are not currently supported).
 
-### Clinical Safety
-Your organisation must have a clinical safety officer. Information standards underpin national healthcare initiatives from the Department of Health, NHS England, the Care Quality Commission, and other national health organisations. They provide the mechanism for introducing requirements to which the NHS, those with whom it commissions services and its IT system suppliers, must conform.
+### Clinical safety
+* Your organisation must have a clinical safety officer (CSO) and be compliant with [DCB0129 and DCB0160 standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards) under the Health and Social Care Act 2021. For more information on clinical risk management standards, please visit the [NHS Digital Clinical Safety Team page](https://digital.nhs.uk/services/clinical-safety). Compliance with DCB0129 and DCB0160 is mandatory under the Health and Social care Act 2012.
 
-The following two standards relating to clinical safety are accepted for publication under section 250 of the Health and Social Care Act 2012 by the Data Coordination Board (DCB). In line with current DCB practice, each standard comprises:
-
-* a specification, which defines the requirements and conformance criteria to be met by the user of the standard - how these requirements are met is the responsibility of the user
-* implementation guidance, which provides an interpretation of the requirements and, where appropriate, defines possible approaches to achieving them
-
-Compliance with DCB0129 and DCB0160 is mandatory under the Health and Social Care Act 2012 ([Clinical risk management standards - NHS Digital](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards)).
+If you are confident that you can meet the prerequisites, please express an interest to the team.
 
 ## Express an interest by submitting a use case 
 
@@ -67,10 +62,3 @@ This site is structured under the main page headers listed below. Click on each 
 
 * [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
 
-* [Assurance Process Overview – Consumer Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
-
-* [Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
-
-* [Contact Us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
-
-* [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/FAQ)
