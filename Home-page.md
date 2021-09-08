@@ -51,6 +51,8 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
 * [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
 
+** [Access Record: HTML and Appointment Management Assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
+
 * [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
 * [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
