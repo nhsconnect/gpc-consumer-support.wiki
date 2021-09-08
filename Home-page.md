@@ -21,22 +21,30 @@ Access Record products allow authorised clinicians to access GP patient records.
 Send Document provides a simple and standardised way of updating a patient record. It sends a consultation summary in PDF format that may have taken place away from the patient's registered practice. Each message sent using Send Document makes use of the GP Connect Messaging components ITK3 and MESH to deliver the message. 
 
 ### Appointment Management   
-GP Connect: Appointment Management is used to book appointments on behalf of a patient into their registered practice or another care setting. This is useful for services such as NHS 111 and Primary Care Networks.
-
+GP Connect Appointment Management is used to book appointments on behalf of a patient into their registered practice or another care setting. This is useful for services such as NHS 111 and Primary Care Networks.
 
 If you are interested in developing any of our GP Connect products please see the links below to the technical specifications and read the information held on our [GP Connect prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest) page.
 
 ### GP Connect technical specifications
-Our specification homepage can be found here: [GP Connect specifications for developers - NHS Digital](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers)
+Our specification homepage can be found here: [GP Connect specifications for developers - NHS Digital](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
 
 For product-specific pages:
 
-* [Access Record HTML](https://developer.nhs.uk/apis/gpconnect-0-7-3/accessrecord.html)
+* [Access Record: HTML](https://developer.nhs.uk/apis/gpconnect-0-7-3/accessrecord.html)
 
-* [Access Record Structured](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
+* [Access Record: Structured](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
 
 * [Send Document](https://developer.nhs.uk/apis/gpconnect-messaging-1-3/senddocument.html)
 
 * [Appointment Management](https://developer.nhs.uk/apis/gpconnect-1-2-7/appointments.html)
 
-**Note:** You are advised not to develop against specifications that are marked as beta until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk. 
+**Note:** You are advised not to develop against specifications that are marked as beta until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk.
+
+### Temporary navigation links
+These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
+
+[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
+
+
+
+
