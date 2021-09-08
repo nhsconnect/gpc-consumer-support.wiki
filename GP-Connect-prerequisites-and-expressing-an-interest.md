@@ -53,10 +53,18 @@ Once your use case has been received, we will respond within 14 calendar days. S
 
 * Development work should be started within 6 months of use case approval. If this date is missed, a review or new submission of the use case will be required. Changes or additional development will also require a review or new use case submission.
 
-***
-This site is structured under the main page headers listed below. Click on each header to see more information:
+### Temporary navigation links
+These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
 
-* [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
+* [Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)
 
-* [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
+* [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
+
+* [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
+
+* [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
+
+* [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
+
+* [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
 
