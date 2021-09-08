@@ -73,11 +73,11 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
 * [Send Document prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-prerequisites)
 
-* [Send Document: Mesh and ITK3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document:--Mesh-and-ITK3)
+* [Send Document – Mesh and ITK3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Mesh-and-ITK3)
 
-* [Send Document: Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document:-Gate-3)
+* [Send Document – Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-3)
 
-* [Send Document: Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document:-Gate-4)
+* [Send Document – Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-4)
 
 
 
