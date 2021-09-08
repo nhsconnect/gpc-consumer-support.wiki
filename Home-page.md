@@ -55,6 +55,8 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
   * [Access Record: Structured assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-Structured-assurance)
 
+  * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
+
 * [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
 * [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
