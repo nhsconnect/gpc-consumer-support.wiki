@@ -130,17 +130,18 @@ A copy of the SCAL and further guidance on how to complete it will be provided b
 
 
 
-***
-This site is structured under the main page headers listed below. Click on each header to see more information:
+### Temporary navigation links
+These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
 
-* [Home Page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-Page)
+* [Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)
 
-* [Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)-Draft)
+* [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
 
-* [GP Connect Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest)
+* [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
 
-* [Going Live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
+* [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
 
-* [Contact Us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
+* [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
-* [FAQ](https://github.com/nhsconnect/gpc-consumer-support/wiki/FAQ)
+* [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
+
