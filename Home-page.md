@@ -71,7 +71,7 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
 * [Clinical assurance for Access Record: Structured](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-assurance-for-Access-Record:-Structured)
 
-* [Send Document prerequisites]https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-prerequisites
+* [Send Document prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-prerequisites)
 
 * [Send Document Mesh and ITK3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document---Mesh-and-ITK3)
 
