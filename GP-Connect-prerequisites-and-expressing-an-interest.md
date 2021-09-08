@@ -16,7 +16,7 @@ Once you have read the information you will need to submit an expression of inte
 
 ### Information governance (IG)
 * Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
-NHS and social care organisations can safely locate health and care data, including confidential patient information, in the public cloud. This includes solutions that make use of data off-shoring. This [guide](https://github.com/nhsconnect/gpc-consumer-support/blob/master/guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf) (PDF) explains the safeguards that must be put in place to do so, including considerations about where the data can be located. 
+NHS and social care organisations can safely locate health and care data, including confidential patient information, in the public cloud. This includes solutions that make use of data offshoring. This [guide](https://github.com/nhsconnect/gpc-consumer-support/blob/master/guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf) (PDF) explains the safeguards that must be put in place to do so, including considerations about where the data can be located. 
 
 * You must be able to comply with the GP Connect information governance (IG) model. To comply, you must be able to supply the organisation at which the end user is located or the service they are working on behalf of when they make an API call. Please visit the [Information governance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG)) page for further information. 
 
