@@ -49,7 +49,7 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
 * [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
 
-* [Assurance process overview – Consumer Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
+* [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
 
 * [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
