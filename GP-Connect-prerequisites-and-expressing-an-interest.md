@@ -27,33 +27,31 @@ NHS and social care organisations can safely locate health and care data, includ
 ### Clinical safety
 * Your organisation must have a clinical safety officer (CSO) and be compliant with [DCB0129 and DCB0160 standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards) under the Health and Social Care Act 2021. For more information on clinical risk management standards, please visit the [NHS Digital Clinical Safety Team page](https://digital.nhs.uk/services/clinical-safety). Compliance with DCB0129 and DCB0160 is mandatory under the Health and Social care Act 2012.
 
-If you are confident that you can meet the prerequisites, please express an interest to the team.
+If you are confident that you can meet the prerequisites, please express an interest with the GP Connect team by submitting a use case.
 
-## Express an interest by submitting a use case 
+## Expressing an interest
 
-If you meet the prerequisites and have a product that can integrate with GP Connect, you should express an interest with the GP Connect Team by submitting a use case. If you need advice and guidance please email [gpconnect@nhs.net](mailto:gpconnect@nhs.net).
+The main purpose of the use case is to help the GP Connect team understand how you plan to use GP Connect APIs and the business issue you are looking to address. 
 
-The main purpose of the use case is to help the GP Connect team understand how you plan to use GP Connect APIs and the business issue you are looking to address. You should email your use case to the GP Connect team ([gpconnect@nhs.net](mailto:gpconnect@nhs.net)).
-
-Your use case should include the following information:
+You should email your use case to the GP Connect team ([gpconnect@nhs.net](mailto:gpconnect@nhs.net)), being sure to include the following information as a minimum:
 
 * Detail the business problem you are intending to solve using GP Connect (for Send Document, include evidence that GPs are already receiving this type of information in another format - for example, fax, letters, and so on)
 
-* Detail how GP Connect will be used in practice to benefit patients and staff
+* Detail which of the products you intend to develop
 
-* Detail which of the GP Connect products you will use to benefit patients and staff 
+* Detail how GP Connect will be used in practice to benefit patients and staff
 
 * Detail any end-user organisations you are currently working with
 
-* Provide details of your Clinical Safety Officer
-
-**When we receive your use case, we'll respond within 14 days.**
+* Provide details of your clinical safety officer and, where available, send your clinical risk management process documentation
 
 Following the approval of a use case, development work should be started within 6 months of use case approval. If this date is missed, a review or new submission of the use case will be required. Changes or additional development will also require a review or new use case submission.
 
-On approval of a use case, the GP Connect team will support you through the [assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) in order for a GP Connect API product to go live. A GP Connect service practitioner will discuss the assurance process and artifacts with you to help you understand the requirements detailed in the assurance process.
-  
-When you start development, a Teams page will be set up to enable you to communicate directly with the GP Connect team. 
+Once your use case has been received, we will respond within 14 calendar days. Subject to approval of the use case, the next steps are:
+
+* The GP Connect team will support you through the assurance process through to go live. A GP Connect service practitioner will discuss the assurance process and artefacts with you to help you understand the requirements.
+
+* Development work should be started within 6 months of use case approval. If this date is missed, a review or new submission of the use case will be required. Changes or additional development will also require a review or new use case submission.
 
 ***
 This site is structured under the main page headers listed below. Click on each header to see more information:
