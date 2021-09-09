@@ -49,9 +49,18 @@ The specification pages below contain important information on consumer topologi
 
 [Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html) 
 
-### Note:
-GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header, and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.
+> **Note:** GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.
 
+Supplier Conformance Assessment List (SCAL) 
+The SCAL is the document that contains all of the functional and non-functional requirements that need to be met in order to achieve technical conformance. The SCAL is used to onboard many NHS Digital products, so you may already have a working SCAL from another integration.
+
+The SCAL is used throughout the whole of the assurance process and certain requirements need to be met at certain Gates. This is identified in the SCAL.
+
+Against each requirement in the SCAL, we will expect an explanation of compliance or submission of supporting evidence. For evidence, consumers will be expected to run the relevant test script which will enable them to demonstrate this. Evidence should be submitted in the form of screenshots and/or requests and responses. The SCAL and evidence will be subject to review and sign-off by Solutions Assurance and any relevant subject matter experts (SMEs) before you can progress to the next Gate. 
+
+The SCAL is subject to a 10 working day review SLA. However, this may increase if we're experiencing a large number of SCALs being submitted. It is important to complete the document correctly and with as much detail as you can, as this will help reduce the number of reviews required for each Gate. 
+
+A copy of the SCAL and further guidance on how to complete it will be provided by a member of the GP Connect Assurance Team. 
 
 ### Temporary navigation links
 These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
