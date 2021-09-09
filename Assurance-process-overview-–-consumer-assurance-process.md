@@ -27,12 +27,30 @@ The documents below give further information on this requirement:
 
 * [IG Requirements V4](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0113%2001%20IG%20Requirements%20V4%20-%200%2092%20(1).docx) 
 
-## Consumer guide to achieving technical conformance
+## Consumer Supplier Test Assurance for achieving Technical Conformance
 This document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (for example, PDS) that you may or may not have in place.
 
 The intended audience for this document is the technical development team who would need details of the test tools, test environments, and the test routes for achieving technical conformance.
 
-It's really important at this stage that you familiarise yourself with the [Consumer Guide to Achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Onboarding%20Consumer%20Supplier%20Assurance%20for%20Technical%20Conformance%20v2.1.pdf) and identify which test route to follow. 
+It's really important at this stage that you familiarise yourself with the [Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Onboarding%20Consumer%20Supplier%20Assurance%20for%20Technical%20Conformance%20v2.1.pdf) and identify which test route to follow. 
+
+## Path to Live environments
+GP Connect API is an FHIR® based API for communicating with GP IT systems. To help you develop your consumer system, GP Connect has a demonstrator for each capability. There is a maximum of four testing environments that consumers will need to test in to achieve technical conformance. Each gate of the process has a different environment to test different requirements. Further information is included under each gate.
+
+For further information, please see [Path to Live environments](https://digital.nhs.uk/services/path-to-live-environments/).
+
+Consumer topologies
+As you develop your consumer supplier system it is important to consider how your consumer system will interact with GP Connect.
+The specification pages below contain important information on consumer topologies and explain which organisations need ASIDS and party keys. Please review this information before you develop your product.
+
+[Access Record: HTML – System topologies](https://developer.nhs.uk/apis/gpconnect-0-7-3/integration_system_topologies.html) 
+
+[Appointment Management – System topologies](https://developer.nhs.uk/apis/gpconnect-1-2-4/integration_system_topologies.html)
+
+[Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html) 
+
+###Note:
+GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header, and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.
 
 
 ### Temporary navigation links
