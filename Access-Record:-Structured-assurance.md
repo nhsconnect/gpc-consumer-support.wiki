@@ -10,5 +10,7 @@ Assurance for Access Record: Structured follows a similar process to Access Reco
 
 * [Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-4)
 
+* [Clinical assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-assurance-for-Access-Record:-Structured)
+
 <img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/GP%20Connect%20consumer%20assurance%20process%20overview%202.png" alt="Consumer process overview for Access Record: Structured" class="center">
 
