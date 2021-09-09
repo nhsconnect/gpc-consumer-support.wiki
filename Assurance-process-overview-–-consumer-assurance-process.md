@@ -43,15 +43,16 @@ For further information, please see [Path to Live environments](https://digital.
 As you develop your consumer supplier system it is important to consider how your consumer system will interact with GP Connect.
 The specification pages below contain important information on consumer topologies and explain which organisations need ASIDS and party keys. Please review this information before you develop your product.
 
-[Access Record: HTML – System topologies](https://developer.nhs.uk/apis/gpconnect-0-7-3/integration_system_topologies.html) 
+* [Access Record: HTML – System topologies](https://developer.nhs.uk/apis/gpconnect-0-7-3/integration_system_topologies.html) 
 
-[Appointment Management – System topologies](https://developer.nhs.uk/apis/gpconnect-1-2-4/integration_system_topologies.html)
+* [Appointment Management – System topologies](https://developer.nhs.uk/apis/gpconnect-1-2-4/integration_system_topologies.html)
 
-[Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html) 
+* [Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html) 
 
 > **Note:** GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.
 
-Supplier Conformance Assessment List (SCAL) 
+## Supplier Conformance Assessment List (SCAL)
+ 
 The SCAL is the document that contains all of the functional and non-functional requirements that need to be met in order to achieve technical conformance. The SCAL is used to onboard many NHS Digital products, so you may already have a working SCAL from another integration.
 
 The SCAL is used throughout the whole of the assurance process and certain requirements need to be met at certain Gates. This is identified in the SCAL.
@@ -61,6 +62,41 @@ Against each requirement in the SCAL, we will expect an explanation of complianc
 The SCAL is subject to a 10 working day review SLA. However, this may increase if we're experiencing a large number of SCALs being submitted. It is important to complete the document correctly and with as much detail as you can, as this will help reduce the number of reviews required for each Gate. 
 
 A copy of the SCAL and further guidance on how to complete it will be provided by a member of the GP Connect Assurance Team. 
+
+## Interoperability test data
+
+### Demonstrator test data
+
+* [GP Connect demonstrator test data](https://orange.testlab.nhs.uk/demonstrator-test-data.html)
+
+### Test scripts
+
+For the SCAL requirements, there is an associated test patient and test script accompanied with a test ID which then can be referenced from the test scripts below:
+
+* [Access Record: HTML](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-HTML)
+
+* [Appointment Management](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Appointments) 
+
+* [Access Record: Structured (Medications and Allergies)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Structured)
+
+* [Access Record: Structured (Full Record)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-for-Send-Document-and-ITK-Test-Harness)
+
+* [Send Document (Online Consultation and Consultation Summary)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-for-Send-Document-and-ITK-Test-Harness)
+
+* [Spine Integration](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Spine-Integration)
+
+* [Foundations](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Foundations)
+
+* [Access Record: Access Document](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Document)
+
+### Clinical safety review of the consumer supplier system
+
+As part of accepting the consumer supplier system, the consumer organisation must comply with [clinical risk management standard DCB0160](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems) and assess the system's clinical safety. As part of the obligation to comply with DCB0160, the consumer organisation should appoint a clinical safety officer (CSO) who must:
+
+* review the consumer supplier's clinical safety case report and hazard log and have accepted and mitigated any relevant clinical risks
+* establish their own clinical safety case report and hazard log in readiness for the implementation of GP Connect, making sure any relevant clinical risks and mitigations passed from the supplier have been included 
+
+Read more information on the [clinical risk management standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards).
 
 ### Temporary navigation links
 These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
