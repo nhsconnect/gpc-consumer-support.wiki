@@ -55,31 +55,29 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
   * [Access Record: Structured assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-Structured-assurance)
 
+  * [---- Gate 1](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-1)
+
+  * [---- Gate 2](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-2)
+
+  * [---- Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-3)
+
+  * [---- Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-4)
+
+  * [---- Clinical assurance for Access Record: Structured](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-assurance-for-Access-Record:-Structured)
+
   * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
+
+  * [---- Send Document prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-prerequisites)
+
+  * [---- Send Document – Mesh and ITK3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Mesh-and-ITK3)
+
+  * [---- Send Document – Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-3)
+
+  * [---- Send Document – Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-4)
 
 * [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
 * [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
-
-* [Gate 1](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-1)
-
-* [Gate 2](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-2)
-
-* [Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-3)
-
-* [Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-4)
-
-* [Clinical assurance for Access Record: Structured](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-assurance-for-Access-Record:-Structured)
-
-* [Send Document prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-prerequisites)
-
-* [Send Document – Mesh and ITK3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Mesh-and-ITK3)
-
-* [Send Document – Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-3)
-
-* [Send Document – Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-4)
-
-
 
 
 
