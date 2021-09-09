@@ -1,7 +1,12 @@
 **Draft**
 
+For each of the GP Connect products, there is an assurance approach tailored to ensure that the APIs are safe for use by NHS healthcare staff. Click on the links below to find the assurance approach for the products you are developing.
 
+  * [Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
 
+  * [Access Record: Structured assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-Structured-assurance)
+
+  * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
 
 
 ### Temporary navigation links
