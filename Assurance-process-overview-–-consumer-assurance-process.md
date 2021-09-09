@@ -39,7 +39,7 @@ GP Connect API is an FHIR® based API for communicating with GP IT systems. To h
 
 For further information, please see [Path to Live environments](https://digital.nhs.uk/services/path-to-live-environments/).
 
-Consumer topologies
+## Consumer topologies
 As you develop your consumer supplier system it is important to consider how your consumer system will interact with GP Connect.
 The specification pages below contain important information on consumer topologies and explain which organisations need ASIDS and party keys. Please review this information before you develop your product.
 
@@ -49,7 +49,7 @@ The specification pages below contain important information on consumer topologi
 
 [Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html) 
 
-###Note:
+### Note:
 GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header, and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.
 
 
