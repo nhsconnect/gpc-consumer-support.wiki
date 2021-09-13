@@ -1,6 +1,6 @@
 Draft
 
-Similar to the other GP Connect products, there are some prerequisites that consumers are required to meet for Send Document, which will vary depending on whether you are developing Consultation Summary or Online Consultation. Here are the key points.
+Similar to the other GP Connect products, there are some prerequisites that consumers are required to meet for Send Document, which will vary depending on whether you are developing Consultation Summary or Online Consultation. Here's a summary:
 
 | Requirement     | Consultation summary | Online consultation                                                                                                               |
 |-----------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
