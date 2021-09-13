@@ -55,7 +55,7 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
   * [Access Record: Structured assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-Structured-assurance)
 
-  * [---- Gate 1](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-1)
+  * [---- Gate 1](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-1-%E2%80%93-Test-in-internet-facing-demonstrator)
 
   * [---- Gate 2](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-2)
 
