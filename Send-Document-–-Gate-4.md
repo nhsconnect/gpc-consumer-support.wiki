@@ -1,16 +1,15 @@
 Draft
 
-Gate 4 Entry Criteria 
+**Gate 4 entry criteria:** 
 
-Successful completion of Gate 3 
-The purpose of this Gate is to be able to interact directly with the receivers of the document in an environment that will reflect the live environment. There is no test evidence required for this Gate, but an email confirming that end to end testing has been successful will be required. 
+* Successful completion of [Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-3) 
 
+The purpose of this gate is to be able to interact directly with the receivers of the document in an environment that will reflect the live environment. There is no test evidence required for this gate, but an email confirming that end-to-end testing has been successful will be required. 
 
+## Technical conformance
+When your SCAL has been approved, NHS Digital's Solutions Assurance team will create and issue a Technical Conformance Certificate which finalises the assurance process.
 
-Technical Conformance
-When your SCAL has been approved, NHS Digital's Solutions Assurance Team will create and issue a Technical Conformance Certificate which finalises the assurance process.
-
-The Technical Conformance Certificate gives you the approval to deploy your consumer product into live in conjunction with your end user once a Connection Agreement has been signed
+The Technical Conformance Certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user, once a connection agreement has been signed.
 
 ### Temporary links
 These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
