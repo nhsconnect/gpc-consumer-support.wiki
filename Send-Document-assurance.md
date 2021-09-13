@@ -1,12 +1,13 @@
 Draft
 
-Similar to the other GP Connect products, there are some prerequisites that consumers are required to meet for Send Document, which will vary depending on whether you are developing Consultation Summary or Online Consultation. Here's a summary:
+<img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/GP%20Connect%20consumer%20assurance%20process%20overview%201.png" alt="Consumer process overview for Access Record: HTML and Appointment Management" class="center"><br><br>
 
-| Requirement     | Consultation summary | Online consultation                                                                                                               |
-|-----------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| HSCN connection | Required             | Not required as accessed via the internet                                                                                         |
-| PDS compliant   | Required             | Not required but consumers must be able to use a method that provides enough information for a patient to be successfully matched |
-| Clinical safety | Required             | Required                                                                                                                          |
-| IG              | Required             | Required                                                                                                                          |
+Assurance for Send Document (Consultation Summary and Online Consultation) follows a slightly different process than the other GP Connect products.
 
-For further details, see [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest). 
+Click on these links for information about specific gates:
+
+* [Mesh and ITK3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Mesh-and-ITK3)
+
+* [Send Document Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-3)
+
+* [Send Document Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-%E2%80%93-Gate-4)
