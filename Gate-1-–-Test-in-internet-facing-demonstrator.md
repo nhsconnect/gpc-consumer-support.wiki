@@ -1,6 +1,6 @@
 Draft
 
-Gate 1 entry criteria: 
+**Gate 1 entry criteria:** 
 
 * must have a developed product ready that is ready to integrate 
 * must be meeting the clinical safety prerequisite 
