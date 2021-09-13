@@ -1,21 +1,19 @@
 Draft
 
-Gate 3 Entry Criteria 
+**Gate 3 entry criteria:** 
 
-MESH API or MESH Client 
-ITK3 Compliance 
-Must be able to meet the pre-requisites as outlined on the GP Connect Prerequisites page
+* MESH API or MESH Client 
+* ITK3 compliance 
+* Must be able to meet the [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest) page
 
-
-You will then be required to get access to the INT environment and a MESH mailbox set up and configured for the Send Document workflow and the ITK3 Test Harness. This is all completed by Platforms Support and all set up information is included in the Consumer Guide to Achieving Technical Conformance
+You will then be required to get access to the INT environment and a MESH mailbox set up and configured for the Send Document workflow and the ITK3 Test Harness. This is all completed by Platforms Support and all setup information is included in the [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) guide.
 
 Once these are in place you will then be able to complete the SCAL and run the required tests to provide evidence to support your SCAL submission. 
 
-Sign off by NHS Digital SMEs will be required before progressing to Gate 4.
+Sign-off by NHS Digital subject matter experts (SMEs) will be required before progressing to Gate 4.
 
-Test Scripts 
-
-Please refer to the link in assurance overview or the SCAL for the test scripts
+### Test scripts 
+Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
 
 ### Temporary links
 These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
