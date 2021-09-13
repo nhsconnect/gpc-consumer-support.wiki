@@ -40,7 +40,7 @@ For product-specific pages:
 
 **Note:** You are advised not to develop against specifications that are marked as beta until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk.
 
-### Temporary navigation links
+### Temporary links
 These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
 
 * [Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)
