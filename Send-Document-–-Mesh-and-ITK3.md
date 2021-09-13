@@ -1,30 +1,27 @@
 Draft
 
-Consumer Guide to Achieving Technical Conformance
-This document sets out the different assurance requirements you will need to follow based on the GP Connect pre-requisites (e.g. PDS) that you may or may not have in place.
+## Consumer guide to achieving technical conformance
+This document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (foe example, PDS) that you may or may not have in place.
 
-The intended audience for this document is the technical development team who would need details of the test tools, test environments and the test routes for achieving technical conformance.
+The intended audience for this document is the technical development team who would need details of the test tools, test environments, and the test routes for achieving technical conformance.
 
+It's really important at this stage that you familiarise yourself with the [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) guide and identify which test route to follow. 
 
-Its really important at this stage that you familiarise yourself with the Consumer Guide to Achieving Technical Conformance and identify which test route to follow. 
+## MESH API or MESH client  
+Message Exchange for Social Care and Health (MESH) gives the ability to securely transfer files between social and health care organisations. For further information, visit [MESH](https://digital.nhs.uk/services/message-exchange-for-social-care-and-health-mesh). 
 
+**Important:** The preferred method for sending online consultation reports is the MESH API. This is because the MESH API is more easily integrated into sending systems, and the MESH API Address Lookup function needs to be used to identify MESH mailbox IDs for community pharmacies. 
 
+If using the MESH client then you will be unable to send a message back to a community pharmacy.
 
-MESH API or MESH Client  
-Message Exchange for Social Care and Health (MESH) gives the ability to securely transfer files between social and health care organisations. For further information please visit Message Exchange for Social Care and Health (MESH) - NHS Digital. 
-
-Important: The preferred method for sending Online Consultation Reports is the MESH API, this is because the MESH API is more easily integrated into sending systems, and the MESH API Address Lookup function needs to used to identify MESH mailbox IDs for community pharmacies. 
-
-If using the MESH Client then you will be unable to send a message back to a community pharmacy
-
-ITK3 Compliance 
+## ITK3 Compliance 
 ITK3 Messaging Distribution is the term used for a set of generic FHIR messaging components. 
 
-For an introduction to ITK3 and the specifications please see Introduction to ITK3 Messaging Distribution (developer.nhs.uk). For further information on the requirements for compliance, contact itkconformance@nhs.net. 
+For an introduction to ITK3 and the specifications, see [Introduction to ITK3 Messaging Distribution](https://developer.nhs.uk/apis/itk3messagedistribution-2-9-0/). For further information on the requirements for compliance, contact itkconformance@nhs.net. 
 
-Once ITK3 and either MESH API or MESH Client is in place, consumers are to develop Send Document specifications GP Connect specifications for developers - NHS Digital.
+Once ITK3 and either MESH API or MESH Client is in place, consumers can develop ]Send Document specifications](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
 
-Note: currently only the specification for Consultation Summary is available to develop against. Online Consultation specification will be released in due course.
+**Note:** Currently only the specification for Consultation Summary is available to develop against. An Online Consultation specification will be released in due course.
 
 ### Temporary links
 These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
