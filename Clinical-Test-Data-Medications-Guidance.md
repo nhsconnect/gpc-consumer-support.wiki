@@ -7,18 +7,16 @@ We've answered some common questions in the pages below.
 * These pages contain examples of how the data _may_ be presented. Hopefully, you'll find them useful, but bear in mind they are only suggestions - the way your users need to see the data may be different from that shown here.
 * Both the consumer test data spreadsheet and hazard log are referred to in these pages.
 
-## [Building a user interface](#Building-a-user-interface)
-
+## Contents
+[Building a user interface](#Building-a-user-interface)
 * [Which fields do I need to display to my users?](#which-fields-do-i-need-to-display-to-my-users)
 * [If I need to display the prescription type what types are there?](#if-i-need-to-display-the-prescription-type-what-types-are-there)
 
-## [Using search and filters](#Using-search-and-filters)
-
+[Using search and filters](#Using-search-and-filters)
 * [How does the date filter work?](#how-does-the-date-filter-work)
 * [How do I know what the patient's current meds are?](#how-do-i-know-what-the-patients-current-meds-are)
 
-## [Understanding the medication prescribing and dispensing process](#Understand-the-medication-prescribing-and-dispensing-process)
-
+[Understanding the medication prescribing and dispensing process](#Understand-the-medication-prescribing-and-dispensing-process)
 * [How do I find out if a patient has been prescribed a certain medication?](#how-do-i-find-out-if-a-patient-has-been-prescribed-a-certain-medication)
 * [How can I tell whether the medication has been issued/was last issued?](#how-can-i-tell-whether-the-medication-has-been-issuedwas-last-issued)
 * [How do I know if the medication was being managed by an organisation other than the GP practice?](#how-do-i-know-if-the-medication-was-being-managed-by-an-organisation-other-than-the-gp-practice)
@@ -28,17 +26,15 @@ We've answered some common questions in the pages below.
 * [How are repeat-dispense medications represented?](#how-are-repeat-dispense-medications-represented)
 * [How should I interpret information about repeat courses?](#how-should-i-interpret-information-about-repeat-courses)
 
-## [Handling different types of medication, terminology, and device](#Handling-different-types-of-medication,-terminology,-and-device)
-
+[Handling different types of medication, terminology, and device](#Handling-different-types-of-medication,-terminology,-and-device)
 * [How should I process medications that are not SNOMED coded?](#how-should-i-process-medications-that-are-not-snomed-coded)
 * [How are medical devices treated in GP Connect?](#how-are-medical-devices-treated-in-gp-connect)
 
-## [Handling stopped medications and allergies](#Handling-stopped-medications-and-allergies)
-
+[Handling stopped medications and allergies](#Handling-stopped-medications-and-allergies)
 * [How should I handle stopped (actively discontinued) medication?](#how-should-i-handle-stopped-actively-discontinued-medication)
 * [How do I know if the patient is allergic to the medication?](#how-do-i-know-if-the-patient-is-allergic-to-the-medication)
 
-# Building a user interface
+## Building a user interface
 
 ![Mock up of medical record](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/Meds_mockup.png)
 
@@ -48,7 +44,7 @@ It's split into 4 different sections so the user/clinician who is interpreting t
 
 For repeats, it is possible to see when the drug was last issued and how many times it has been issued but does not clutter the screen with details of every repeat issue.
 
-## Which fields do I need to display to my users?
+### Which fields do I need to display to my users?
 
 In the majority of circumstances, the fields displayed on the diagram above would be obligatory when displaying medication data (with the possible exception of prescriber).  
 
@@ -80,9 +76,9 @@ All the items in the 2 medications records should be used to develop a user inte
 
 Hazards 11, 51, 52
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## If I need to display the prescription type what types are there?
+### If I need to display the prescription type what types are there?
 
 There are 4 different types of prescription:
  
@@ -109,11 +105,11 @@ All the items in the 2 medications test records are relevant to how to categoris
 
 Hazards 11, 51, 52
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-# Using search and filters
+## Using search and filters
 
-## How does the date filter work?
+### How does the date filter work?
 
 Medications can be requested for a given period - for example, a date in the past until today's date or, alternatively, all medications can be requested regardless of date.
 If a date range is required, the [medicationSearchFromDate](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_retrieve_patient_record.html#medication-search-date) field is used to identify the start date of the requested medication's search period. An end date cannot be requested so that all searches go to the end of the patient’s record. This ensures that all current and future medications are returned and are not missed for all searches carried out.
@@ -157,10 +153,10 @@ Below shows the expected results from the above test data. However, note that th
 
 None identified
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 
-## How do I know what the patient's current meds are?
+### How do I know what the patient's current meds are?
 
 In primary care, there is no consistent definition of what medications are current. Each of the GP system suppliers defines it slightly differently and in some clinical systems it is also configurable, so can vary from practice to practice that have the same system.
 
@@ -183,11 +179,11 @@ This would take into account any medications that may have in theory reached the
 
 Hazards 55 and 84 
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-# Understand the medication prescribing and dispensing process
+## Understand the medication prescribing and dispensing process
 
-## How do I find out if a patient has been prescribed a certain medication? 
+### How do I find out if a patient has been prescribed a certain medication? 
 
 Any check for medication history should include discussion with the patient and reference to as many information sources as possible.
 Whilst accessing the registered GP's full patient medication history via GP Connect is likely to provide the most complete source of medication details available, it may still be incomplete.
@@ -222,9 +218,9 @@ Text / transfer degraded medication
 
 7, 11, 37, 42, 85
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How can I tell whether the medication has been issued/was last issued?
+### How can I tell whether the medication has been issued/was last issued?
 
 It may be important to understand when the patient last received a prescription for a medication or to view the history of prescription issues for a medication.
 There may also be occasions where there is a medication prescription on a patient's record which has not been issued to the patient.
@@ -268,9 +264,9 @@ The following items are examples of issued repeat and repeat dispense medication
 
 7, 11, 37, 42, 85
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How do I know if the medication was being managed by an organisation other than the GP practice?
+### How do I know if the medication was being managed by an organisation other than the GP practice?
 
 Sometimes GPs need to record information about medication that was prescribed elsewhere, for example by a hospital or bought over the counter in a pharmacy. These types of records are highlighted in GP Connect using the prescribingAgency extension to the MedicationStatement resource. Depending on your use case it may be necessary to indicate the origin of these medications to the end-user of your system. 
 
@@ -290,9 +286,9 @@ Co-codamol 15mg/500mg tablets
 
 37, 38, 45, 86
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How do I know if the patient's dosage has changed over time?
+### How do I know if the patient's dosage has changed over time?
 
 Changes in medication dosage may be necessary as a result of monitoring a patient’s condition. 
 The information of a change in the dosage may be key to understanding changes in test results or other aspects of a patient’s condition or the clinician may want to check that the medication has been changed in response to such circumstances. 
@@ -331,9 +327,9 @@ The following medication records have a change across repeat courses and include
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How do I know if the patient's medication item has changed over time?
+### How do I know if the patient's medication item has changed over time?
 
 The medication item may be changed for example changes in medication strength or changes between generic and trade. 
 Being able to recognise these changes may be key to understanding how long a medication has been taken by the patient and how that medication has changed over time.
@@ -363,15 +359,15 @@ Separate (not linked) prescriptions for different strengths of the same medicati
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How do I know if the medication was dispensed/taken?
+### How do I know if the medication was dispensed/taken?
 
 At present, there is no way to determine whether a medication has been dispensed or taken.  Once the medication has been prescribed by the GP, it is up to the patient to decide whether to get the medication and take it.  As there is no link between the dispensing system and the GP System, it is not possible to determine whether medication has been dispensed or taken.
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How are repeat-dispense medications represented?
+### How are repeat-dispense medications represented?
 
 A repeat dispensed medication is for when a patient is expected to be on a medication for a prolonged period and is unlikely to be changed. 
 In these circumstances, the clinician will have pre-authorised a set of prescriptions which can be obtained from a pharmacy without further interaction with the GP practice.
@@ -401,9 +397,9 @@ Data type: extension (CodeableConcept)	Optionality: Mandatory	Cardinality
 
 87
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How should I interpret information about repeat courses?
+### How should I interpret information about repeat courses?
 
 ![Mock up of medical record](https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/Meds_mockup.png)
 
@@ -425,11 +421,11 @@ There are numerous repeat medication items in the medications test data record a
 
 Hazards 55, 84, 85 and 87
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-# Handle different types of medication, terminology, and device
+## Handle different types of medication, terminology, and device
 
-## How should I process medications that are not SNOMED coded?
+### How should I process medications that are not SNOMED coded?
 
 Some data that is returned by GP Connect may not be SNOMED coded. Details about the variations in coding and how to process them are available in the [Populating the codable concept](https://developer.nhs.uk/apis/gpconnect-1-6-0/pages/accessrecord_structured/GuidanceOnCodeableConcept.pdf) document. 
 
@@ -494,9 +490,9 @@ string from the code.text field to the user so they are able to see what the cli
 
 Hazard 2
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How is dosage represented in GP Connect?
+### How is dosage represented in GP Connect?
 
 Dosage information is always included as a text string. 
 GP systems don't hold dosage data in a structured format.
@@ -516,9 +512,9 @@ This applies to all test data items.
 
 #### Related hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How are medical devices treated in GP Connect?
+### How are medical devices treated in GP Connect?
 
 Medical devices are treated in the same way as any other medication in GP Connect. The vast majority will be dm+d coded and they can be any type of prescription acute, repeat, etc. They can be discontinued or unissued and behave identically to any other medication in GP Connect.
 
@@ -532,11 +528,11 @@ Medical devices are treated in the same way as any other medication in GP Connec
 
 #### Related hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-# Handling stopped medications
+## Handling stopped medications
 
-## How should I handle stopped (actively discontinued) medication?
+### How should I handle stopped (actively discontinued) medication?
 
 Medications which have been stopped or discontinued may provide significant information which may influence prescribing decisions. All GP systems capture a date and a reason when medications are stopped.
 A stopped or discontinued medication may provide details of adverse reactions to a medication although full details of allergies or adverse reaction are only available in the allergies and adverse reactions resource (further information below).
@@ -571,9 +567,9 @@ Some examples are:
 
 55
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
-## How do I know if the patient is allergic to the medication?
+### How do I know if the patient is allergic to the medication?
 
 To know what allergies a patient has the user/system must request the allergies from GP Connect. 
 
@@ -596,7 +592,7 @@ All the items in the GP Connect allergies record.
 
 Hazards 2, 7
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 ## Quick links
 
