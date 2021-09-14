@@ -5,9 +5,28 @@ We have prepared a set of test records for allergies and adverse reactions to re
 This page is intended to be a live document to support clinical assurance of allergies and adverse reactions in consuming systems and will be updated as new data is available or new scenarios are identified. 
 We welcome feedback to improve the scope and detail of this information and may add further items as appropriate.
 
-## [Introduction](##introduction)
+## Contents
+
+[Introduction](#introduction)
 * [Variation in recording allergy and intolerance information](#variation-in-recording-allergy-and-intolerance-information)
 * [Roadmap and vision](#roadmap-and-vision)
+
+[Understanding the allergy and adverse reaction records](#understanding-the-allergy-and-adverse-reaction-records)
+* [How are the allergy records coded?](#how-are-the-allergy-records-coded)
+* [How should I interpret the dates for the allergies?](#how-should-I-interpret-the-dates-for-the-allergies)
+* [How can I understand the severity, certainty or manifestation of an allergy or adverse reaction?](#how-can-I-understand-the-severity-certainty-or-manifestation-of-an-allergy-or-adverse-reaction)
+* [Can I see how the allergy or adverse reaction was identified?](#can-I-see-how-the-allergy-or-adverse-reaction-was-identified)
+* [I didn't receive any allergy records so can I take it the patient has no allergies?](#I-didnt-receive-any-allergy-records-so-can-I-take-it-the-patient-has-no-allergies)
+
+[Building a user interface](#building-a-user-interface)
+* [Which fields do I need to display to my users?](#which-fields-do-I-need-to-display-to-my-users)
+* [Should I separate drug and environmental allergies?](#should-I-separate-drug-and-environmental-allergies)
+
+[Using search and filters?](#using-search-and-filters)
+* [Should I request / display resolved allergies?](#Should-I-request--display-resolved-allergies)
+
+[Processing allergies and adverse reactions](#Processing-allergies-and-adverse-reactions)
+* [Can the allergy and adverse reaction records be used with decision support tools?](#can-the-allergy-and-adverse-reaction-records-be-used-with-decision-support-tools)
 
 ## Introduction
 
@@ -48,6 +67,8 @@ In some systems, allergy and intolerance information may be a post-coordinated t
 In other systems, a single pre-coordinated code serves to describe the allergy/intolerance concept and the causative agent. 
 In the former case, the AllergyIntolerance resource may not fully support the three coded concepts and in the latter case, there is currently no distinct identification of causative agent and reaction/manifestation.
 
+[Back to top](#contents)
+
 ## Understanding the allergy and adverse reaction records
 
 As described above, the GP Systems do not have a consistent way to record allergies. 
@@ -77,7 +98,7 @@ Allergy records could also be degraded in the source system, in which case the t
 
 #### Associated hazards
 
-[Back to top](#frequently-asked-questions)
+[Back to top](#contents)
 
 ### How should I interpret the dates for the allergies?
 
@@ -106,7 +127,7 @@ Consuming systems should be able to handle partial dates for any of these date e
 
 #### Associated hazards
 
-[Back to top](#frequently-asked-questions)
+[Back to top](#contents)
 
 ### How can I understand the severity, certainty or manifestation of an allergy or adverse reaction?
 
@@ -127,7 +148,7 @@ Additional clinically relevant qualifiers for an allergy which are not supported
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 ### Can I see how the allergy or adverse reaction was identified?
 
@@ -137,7 +158,7 @@ Additional clinically relevant qualifiers for an allergy which are not supported
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 ### I didn't receive any allergy records so can I take it the patient has no allergies?
 
@@ -161,7 +182,7 @@ Alternative test patient records must be requested to receive messages for no al
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 ## Building a user interface
 
@@ -194,7 +215,7 @@ The information below may provide details of specific use cases and related alle
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 ### Should I separate drug and environmental allergies?
 
@@ -215,7 +236,7 @@ Should the consuming system utilise the categorisation, then it must consider ho
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 ## Using search and filters?
 
@@ -240,7 +261,7 @@ All elements are applicable for resolved allergies, but the following elements a
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
+[Back to top](#contents)
 
 ## Processing allergies and adverse reactions
 
@@ -257,5 +278,4 @@ The consumer must ensure that manual processes are in place to check the data us
 
 #### Associated hazards
 
-[Back to top](#Frequently-asked-questions)
-
+[Back to top](#contents)
