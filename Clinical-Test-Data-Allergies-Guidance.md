@@ -279,3 +279,8 @@ The consumer must ensure that manual processes are in place to check the data us
 #### Associated hazards
 
 [Back to top](#contents)
+
+## Quick links
+
+* [Home - clinical test data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Test-Data)
+* [Hazard log](https://github.com/nhsconnect/gpc-consumer-support/raw/master/test_data_files/GP_Connect_Hazard_Log_Consumers_v0.8_DRAFT.xlsx)
