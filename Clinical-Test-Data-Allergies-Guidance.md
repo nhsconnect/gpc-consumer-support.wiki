@@ -5,7 +5,9 @@ We have prepared a set of test records for allergies and adverse reactions to re
 This page is intended to be a live document to support clinical assurance of allergies and adverse reactions in consuming systems and will be updated as new data is available or new scenarios are identified. 
 We welcome feedback to improve the scope and detail of this information and may add further items as appropriate.
 
-**_ADD MENU_**
+## [Introduction](##introduction)
+* [Variation in recording allergy and intolerance information](#variation-in-recording-allergy-and-intolerance-information)
+* [Roadmap and vision](#roadmap-and-vision)
 
 ## Introduction
 
