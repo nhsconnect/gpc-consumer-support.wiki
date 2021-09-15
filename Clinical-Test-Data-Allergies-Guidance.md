@@ -152,9 +152,20 @@ Additional clinically relevant qualifiers for an allergy which are not supported
 
 ### Can I see how the allergy or adverse reaction was identified?
 
+GP Systems generally do not create or retain a direct association between the allergy and any information as to how the allergy was identified or verified, if such information is even known.
+The verificationStatus element is therefore set to a fixed value (unconfirmed), but consumers must not actively use this element or attribute any meaning to it.
+GP Connect does not support the evidence extension.
+
+With further development of the GP Connect structured clinical areas, additional information may be available within the record to determine how the allergy was identified.
+The allergy may link to a consultation record where the allergy was first recorded, however information may be elsewhere in the record or not present at all.
+
 #### GP Connect FHIR&reg; elements
 
+No applicable elements
+
 #### GP Connect test data examples
+
+Not applicable
 
 #### Associated hazards
 
@@ -245,6 +256,8 @@ Should the consuming system utilise the categorisation, then it must consider ho
 GP Connect makes available resolved allergies.
 The concept of a resolved allergy is not supported by all systems.
 There is no requirement from GP Connect to request or to display resolved allergies provided their exclusion is clinically safe for the given use case.
+
+Where a consuming system requests resolved allergies it must ensure that it maintains clear distinction between active and resolved allergies.
 
 #### GP Connect FHIR&reg; elements
 
