@@ -280,14 +280,20 @@ All elements are applicable for resolved allergies, but the following elements a
 
 ### Can the allergy and adverse reaction records be used with decision support tools?
 
-User research identified the use of structured data to facilitate decision support tools as one of its key potential benefits.
+User research identified the use of structured data to facilitate decision support tools as one of its key benefits.
 The use of structured allergy records in conjunction with decision support tools must bear in mind the [allergy coding applied in GP Systems](#how-are-the-allergy-records-coded) and the clinically safety risks associated with this.
+
+Consuming systems processing allergy and adverse reaction records must degrade records which are not understood as an allergy or intolerance by its decision support system, that is the received code is not one recognised by the decision support system.
+The consuming system must prevent prescribing while degraded drug allergies are present in the patient record and inform users attempting prescribing actions that prescribing is prevented due to the presence of degraded drug allergies.
+
 Any consuming systems using the allergy information for decision support must ensure there is appropriate clinical oversight of the design and testing of the system.
 The consumer must ensure that manual processes are in place to check the data used in decision support for an appropriate period of time to prove the system before any end to end automation may be considered for clinical assurance.
-
-#### GP Connect FHIR&reg; elements
+See the [Allergy/intolerance interoperability and clinical safety](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergies_guidance.html#allergyintolerance-interoperability-and-clinical-safety) section of the GP Connect specification for full details.
 
 #### GP Connect test data examples
+
+* Transfer degrade - Latex allergy
+* Transfer degrade - Sensitivity to Multilex action group: Antibacterials (in eye preparations)
 
 #### Associated hazards
 
