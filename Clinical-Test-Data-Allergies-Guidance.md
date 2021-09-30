@@ -1,4 +1,4 @@
-The clinical importance of allergy and intolerance information coupled with the variability of implementations across GP systems means that there is a need for clear guidance on the utilisation of the GP Connect AllergyIntolerance resource.
+The clinical importance of allergy and intolerance information coupled with the variability of implementations across GP systems means that there is a need for clear guidance on the utilisation of the [GP Connect AllergyIntolerance resource](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-AllergyIntolerance-1). Detailed [implementation guidance](https://developer.nhs.uk/apis/gpconnect-1-5-0/accessrecord_structured_development_allergyintolerance.html) for GP System provider population of the resource is provided in the main specification.
 
 We have prepared a set of test records for allergies and adverse reactions to represent a wide variety of examples of how the FHIR&reg; resource may be populated. 
 
