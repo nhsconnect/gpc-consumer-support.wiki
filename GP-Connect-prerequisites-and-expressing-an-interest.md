@@ -60,7 +60,7 @@ These links are to help us while we redesign the Consumer Support Hub. They will
 
 * [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
 
-* [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
+* [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG)-(review-version))
 
 * [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
 
