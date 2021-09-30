@@ -199,11 +199,8 @@ Alternative test patient records must be requested to receive messages for no al
 
 ### Which fields do I need to display to my users?
 
-**_IMAGE_**
-
 The fields you need to display to your users will depend on the use case that your product has been built for. 
 Ultimately it should be the clinicians / users of the application who dictate what it is they need.
-The design provided here is intended to represent fields of data we believe will most commonly be required.
 
 When working with your users to build your application some things to consider are:
 
@@ -214,15 +211,10 @@ When working with your users to build your application some things to consider a
 
 The better you understand how the application will be used, the more appropriate your design can be.
 
-#### GP Connect FHIR&reg; elements
-
-The information presented in the example design uses the following FHIR elements, but any element may be applicable to a given use case
-* **_FHIR elements_**
-
 #### GP Connect test data examples
 
 All the allergy and adverse reactions in the test record should be used to evaluate your user interface. 
-The information below may provide details of specific use cases and related allergy or adverse reaction records, but you should utilise all the records to prove your user interface.
+This guidance may assist with specific use cases / scenarios and related allergy or adverse reaction records, but you should utilise all the records to prove your user interface.
 
 #### Associated hazards
 
@@ -231,10 +223,14 @@ The information below may provide details of specific use cases and related alle
 ### Should I separate drug and environmental allergies?
 
 As with all design choices, this should be a decision for your clinician users and based around your clinical use case.
-Some use cases may see potential benefit in focussing more on one category of allergy / adverse reaction to the other or simply to display them in separate groups.
-In considering this, you should be aware of the way the [allergy category definition](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#category) for use in GP Connect.
+Some use cases may see potential benefit in focussing more on one category of allergy / adverse reaction or the other or simply to display them in separate groups.
+In considering this, you should be aware of the way the category definition for use in GP Connect.
+If the allergy is not explicitly given a category of medication or environmental in the recording system, then it MUST be assigned a category of medication if the allergy/intolerance entry interacts with prescribing decision support in the source system. 
+Otherwise, the category of environment will be used.
 There are circumstances where a non-drug allergy is given a medication category and where an adverse reaction to a drug may be given an environmental category.
+
 Should the consuming system utilise the categorisation, then it must consider how it handles such data permutations.
+You may choose not to make use of the category and just present the detail of the allergy or intolerance.
 
 #### GP Connect FHIR&reg; elements
 
