@@ -1,6 +1,6 @@
 **Draft**
 
-## End user clinical safety review of the consumer supplier system
+## End-user clinical safety review of the consumer supplier system
 
 As part of accepting the consumer supplier system, the end-user organisation must comply with [Clinical Risk Management Standard DCB0160](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems) and assess the system's clinical safety. As part of the obligation to comply with DCB0160 the end-user organisation should appoint a Clinical Safety Officer who must:
 
