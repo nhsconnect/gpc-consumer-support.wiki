@@ -284,7 +284,7 @@ User research identified the use of structured data to facilitate decision suppo
 The use of structured allergy records in conjunction with decision support tools must bear in mind the [allergy coding applied in GP Systems](#how-are-the-allergy-records-coded) and the clinically safety risks associated with this.
 
 Consuming systems processing allergy and adverse reaction records must degrade records which are not understood as an allergy or intolerance by its decision support system, that is the received code is not one recognised by the decision support system.
-The consuming system must prevent prescribing while degraded drug allergies are present in the patient record and inform users attempting prescribing actions that prescribing is prevented due to the presence of degraded drug allergies.
+The consuming system must interrupt prescribing with a disruptive warning message while degraded drug allergies are present in the patient record and inform users attempting prescribing actions of the full details of the degraded allergy before prescribing is permitted.
 
 Any consuming systems using the allergy information for decision support must ensure there is appropriate clinical oversight of the design and testing of the system.
 The consumer must ensure that manual processes are in place to check the data used in decision support for an appropriate period of time to prove the system before any end to end automation may be considered for clinical assurance.
