@@ -258,6 +258,7 @@ Where a consuming system requests resolved allergies it must ensure that it main
 #### GP Connect FHIR&reg; elements
 
 A resolved allergy is identified by the GP Connect List resources (separate lists for active and resolved allergies) and by the [AllergyIntolerance.clinicalStatus](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#clinicalstatus) of 'resolved' on individual resources.
+Resolved allergies are intentionally unusual for GP Connect resources as they are provided as contained resources within the identifying list as opposed to being referenced resources within the bundle. 
 
 All elements are applicable for resolved allergies, but the following elements are specific to them
 * [allergyIntolerance.extension(allergyEnd.endDate)](https://developer.nhs.uk/apis/gpconnect-1-6-0/accessrecord_structured_development_allergyintolerance.html#extensionallergyendenddate)
