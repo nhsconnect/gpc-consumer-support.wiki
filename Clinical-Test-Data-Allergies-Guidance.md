@@ -98,6 +98,8 @@ Allergy records could also be degraded in the source system, in which case the t
 
 #### Associated hazards
 
+Hazard 2
+
 [Back to top](#contents)
 
 ### How should I interpret the dates for the allergies?
@@ -293,6 +295,8 @@ See the [Allergy/intolerance interoperability and clinical safety](https://devel
 * Transfer degrade - Sensitivity to Multilex action group: Antibacterials (in eye preparations)
 
 #### Associated hazards
+
+Hazard 2
 
 [Back to top](#contents)
 
