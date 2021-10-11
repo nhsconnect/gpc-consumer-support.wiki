@@ -190,8 +190,8 @@ Applicable elements for a no known allergies assertion.
 
 Alternative test patient records must be requested to receive messages for no allergy records or no known allergies.
 
-* No allergy records - Patient ---------
-* No known allergies - Patient ---------
+* No allergy records - Patient 9658218865
+* No known allergies - Patient 9658218989
 
 #### Associated hazards
 
