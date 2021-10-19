@@ -6,13 +6,13 @@ Assurance for Access Record: Structured follows a similar process to Access Reco
 
 Click on these links for information about specific gates and requirements:
 
-* [Gate 1](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-1)
+* [Gate 1](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-1-%E2%80%93-Test-in-internet-facing-demonstrator)
 
-* [Gate 2](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-2)
+* [Gate 2](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-2-%E2%80%93-Test-in-OpenTest-environment)
 
-* [Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-3)
+* [Gate 3](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-3-%E2%80%93-Test-in-Integration-(INT)-environment)
 
-* [Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-4)
+* [Gate 4](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-4-%E2%80%93-Test-in-Integration-(INT)-against-the-providers)
 
 * [Clinical assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-assurance-for-Access-Record:-Structured)
 
