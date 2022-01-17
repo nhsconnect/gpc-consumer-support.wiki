@@ -33,7 +33,7 @@ For product-specific pages:
 
 * [Access Record: HTML](https://developer.nhs.uk/apis/gpconnect-0-7-3/accessrecord.html)
 
-* [Access Record: Structured](https://developer.nhs.uk/apis/gpconnect-1-2-7/accessrecord_structured.html)
+* [Access Record: Structured](https://developer.nhs.uk/apis/gpconnect-1-5-0)
 
 * [Send Document](https://developer.nhs.uk/apis/gpconnect-messaging-1-3/senddocument.html)
 
