@@ -28,7 +28,7 @@ Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-con
 
 **Gate 2 entry criteria:** 
 
-* successful completion of [Gate 1](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-1-%E2%80%93-Test-in-internet-facing-demonstrator) 
+* successful completion of Gate 1
 * consumers who have not previously integrated with spine capabilities (SDS, PDS, LDAP)
 
 The purpose of this gate is to add in the Spine core functionality that makes up the end-to-end GP Connect message. This is done via the OpenTest environment and gives the consumer application access to LDAP, SSP, SDS and PDS messages as well as GP Connect. 
@@ -45,7 +45,7 @@ Depending on your PDS/SDS/LDAP status, this gate may not be required. The assura
 
 **Gate 3 entry criteria:** 
 
-* successful completion of [Gate 2](https://github.com/nhsconnect/gpc-consumer-support/wiki/Gate-2-%E2%80%93-Test-in-OpenTest-environment)
+* successful completion of Gate 2
 * HSCN connection 
 * consumer system topology has been decided to enable INT set up (see [Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)).
 * PDS compliance is complete or is available in INT for testing 
