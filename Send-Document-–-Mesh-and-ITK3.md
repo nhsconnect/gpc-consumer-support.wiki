@@ -1,7 +1,7 @@
 Draft
 
 ## Consumer guide to achieving technical conformance
-This document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (foe example, PDS) that you may or may not have in place.
+This document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (for example, PDS) that you may or may not have in place.
 
 The intended audience for this document is the technical development team who would need details of the test tools, test environments, and the test routes for achieving technical conformance.
 
