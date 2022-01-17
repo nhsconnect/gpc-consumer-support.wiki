@@ -79,7 +79,7 @@ For the SCAL requirements, there is an associated test patient and test script a
 
 * [Access Record: Structured (Medications and Allergies)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Structured)
 
-* [Access Record: Structured (Full Record)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-for-Send-Document-and-ITK-Test-Harness)
+* [Access Record: Structured (Full Record)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Record-Structured-(extended))
 
 * [Send Document (Online Consultation and Consultation Summary)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-for-Send-Document-and-ITK-Test-Harness)
 
