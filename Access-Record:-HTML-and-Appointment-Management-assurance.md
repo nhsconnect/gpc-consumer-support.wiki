@@ -22,7 +22,7 @@ Around 70% of the conformance requirements in the SCAL can be met at Gate 1 and 
 
 ### Test scripts 
 
-Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
+Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
 
 ## Gate 2
 
@@ -42,7 +42,7 @@ Similar to Gate 1, there are conformance requirements in the SCAL that you need 
 Depending on your PDS/SDS/LDAP status, this gate may not be required. The assurance team will be able to advise on this.
 
 ### Test scripts 
-Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
+Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
 
 ## Gate 3
 
@@ -64,7 +64,7 @@ We also have some guidance notes on [How to get INT set up](https://github.com/n
 Similar to the other gates, there are conformance requirements in the SCAL that you need to meet at Gate 3, and you should submit evidence from this environment to support these requirements. We require sign-off by NHS Digital subject matter experts (SMEs) before you can progress to the next gate.
 
 ### Test scripts 
-Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
+Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
 
 ## Gate 4
 
