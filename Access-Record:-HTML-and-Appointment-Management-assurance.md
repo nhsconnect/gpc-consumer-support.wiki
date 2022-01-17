@@ -1,8 +1,8 @@
 Draft
 
-<img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP Connect Consumer Assurance process overview NEW HTML APPTS.jpg" alt="Consumer process overview for Access Record: HTML and Appointment Management" class="center"><br><br>
+<img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP Connect Consumer Assurance process overview NEW HTML APPTS.jpg" alt="Consumer process overview for Access Record: HTML and Appointment Management" class="center"><br>
 
-Assurance for Access Record: HTML and Appointment Management products follows the same process and comprises 4 gates.
+Assurance for Access Record: HTML and Appointment Management products follows the same process and comprises 4 gates:
 
 ## Gate 1
 
