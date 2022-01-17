@@ -16,7 +16,7 @@ The internet-facing [demonstrator](https://orange.testlab.nhs.uk/) (or Orange Te
 
 The aim of this stage is to allow the consumer to integrate their product with the GP Connect API and ensure that the API requests and responses can be presented successfully. 
 
-There is no authentication required for this environment and is accessible via the internet - [GP Connect demonstrator and developer tools](https://orange.testlab.nhs.uk/)
+There is no authentication required for this environment and it is accessible via the internet - [GP Connect demonstrator and developer tools](https://orange.testlab.nhs.uk/).
 
 Around 70% of the conformance requirements in the SCAL can be met at Gate 1 and evidence from this environment will need to be submitted to support these requirements. Sign-off by NHS Digital subject matter experts (SMEs) will be required before you can progress to the next gate.
 
