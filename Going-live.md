@@ -17,10 +17,10 @@ Once technical conformance has been issued and the relevant clinical safety proc
   * expected go-live date
   * details of the CCG areas which will be affected
   * ODS codes of the organisations which will be accessing GP Connect via the new product
-* The GP Connect team will create live ASIDs for the ODS codes which will be accessing GP Connect via the new product
+* The GP Connect team will request live ASIDs for the ODS codes which will be accessing GP Connect via the new product (turnaround time can be up to 5 working days)
 * The end-user organisation goes live - NHS Digital does not dictate any specific testing at this stage
 * NHS Digital will monitor transactions immediately after go live and if no problems are detected will assume go live is successful - if any issues are observed we will contact the consumer supplier or end-user organisation
-* Once live, consumer suppliers should follow the NHS Digital support model
+* Once live, consumer suppliers should follow the GP incident support model
 
 If an end-user organisation wishes to extend the scope of its deployment to a new location or organisation, it should contact the GP Connect team.
 
