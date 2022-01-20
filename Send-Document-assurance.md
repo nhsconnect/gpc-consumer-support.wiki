@@ -8,7 +8,7 @@ Assurance for Send Document (Consultation Summary and Online Consultation) follo
 
 Prerequisites for Send Document vary depending on whether you are developing Consultation Summary, Online Consultation or Generic Send. Here's a summary:
 
-| Requirement     | Consultation summary | Online consultation |                                                                                                               |
+| Requirement     | Consultation summary | Online consultation | ddfdf                                                                                                               |
 |-----------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------| sdsd |
 | HSCN connection | Required             | Not required as accessed via the internet                                                                                         | kfkfk|
 | PDS compliant   | Required             | Not required but consumers must be able to use a method that provides enough information for a patient to be successfully matched | kfkfk |
