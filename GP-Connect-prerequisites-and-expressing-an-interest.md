@@ -29,6 +29,11 @@ NHS and social care organisations can safely locate health and care data, includ
 
 If you are confident that you can meet the prerequisites, please express an interest with the GP Connect team by submitting a use case.
 
+## Connection Agreement 
+To complete the assurance process and before going live, the connecting party will be required to sign a Connection Agreement. This agreement outlines the responsibilities, obligations and terms of use for the consumers. The Connection Agreement covers other NHS Digital products, so you may already have signed a copy from another integration. If you have, you will be required to sign again to agree to the GP Connect terms.
+
+You can see a draft copy at [Operations - NHS Digital](https://digital.nhs.uk/services/operations). A bespoke copy will be provided by your assurance lead during the assurance process.
+
 ## Expressing an interest
 
 The main purpose of the use case is to help the GP Connect team understand how you plan to use GP Connect APIs and the business issue you are looking to address. 
