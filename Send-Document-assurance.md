@@ -8,14 +8,13 @@ Assurance for Send Document (Consultation Summary and Online Consultation) follo
 
 Prerequisites for Send Document vary depending on whether you are developing Consultation Summary, Online Consultation or Generic Send. Here's a summary:
 
-| Requirement     | Consultation summary | Online consultation                                                                                                               |
-|-----------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| HSCN connection | Required             | Not required as accessed via the internet                                                                                         |
-| PDS compliant   | Required             | Not required but consumers must be able to use a method that provides enough information for a patient to be successfully matched |
-| Clinical safety | Required             | Required                                                                                                                          |
-| IG              | Required             | Required                                                                                                                          |
+| Requirement     | Consultation summary | Online consultation |                                                                                                               |
+|-----------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------| sdsd |
+| HSCN connection | Required             | Not required as accessed via the internet                                                                                         | kfkfk|
+| PDS compliant   | Required             | Not required but consumers must be able to use a method that provides enough information for a patient to be successfully matched | kfkfk |
+| Clinical safety | Required             | Required                                                                                                                          | fkfk |
+| IG              | Required             | Required                                                                                                                          | djdjdj |
 
-For further details, see [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest). 
 
 ## Mesh and ITK3
 
