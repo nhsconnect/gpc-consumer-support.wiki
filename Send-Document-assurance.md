@@ -6,7 +6,7 @@ Assurance for Send Document (Consultation Summary and Online Consultation) follo
 
 ## Prerequisites
 
-Prerequisites for Send Document vary depending on whether you are developing Consultation Summary or Online Consultation. Here's a summary:
+Prerequisites for Send Document vary depending on whether you are developing Consultation Summary, Online Consultation or Generic Send. Here's a summary:
 
 | Requirement     | Consultation summary | Online consultation                                                                                                               |
 |-----------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
