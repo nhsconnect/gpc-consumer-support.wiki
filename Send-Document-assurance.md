@@ -19,11 +19,11 @@ As well as the general [GP Connect prerequisites](https://github.com/nhsconnect/
 ## Mesh and ITK3
 
 ### Consumer guide to achieving technical conformance
-This document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (for example, PDS) that you may or may not have in place.
+The [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (for example, PDS) that you may or may not have in place.
 
 The intended audience for this document is the technical development team who would need details of the test tools, test environments, and the test routes for achieving technical conformance.
 
-It's really important at this stage that you familiarise yourself with the [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) guide and identify which test route to follow. 
+It's really important at this stage that you familiarise yourself with the document and identify which test route to follow. 
 
 ### MESH API or MESH client  
 Message Exchange for Social Care and Health (MESH) gives the ability to securely transfer files between social and health care organisations. For further information, visit [MESH](https://digital.nhs.uk/services/message-exchange-for-social-care-and-health-mesh). 
