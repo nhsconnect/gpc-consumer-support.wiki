@@ -6,7 +6,7 @@ Assurance for Send Document (Consultation Summary and Online Consultation) follo
 
 ## Prerequisites
 
-Prerequisites for Send Document vary depending on whether you are developing Consultation Summary, Online Consultation or Generic Send. Here's a summary:
+As well as the general [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest), there are specific prerequisites for Send Document, which vary depending on whether you are developing Consultation Summary, Online Consultation or Generic Send. Here's a summary:
 
 | Requirement          | Consultation Summary                                                                   | Online Consultation                                                                                                               | Generic Send Document                                                                                                             |
 |----------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -39,7 +39,7 @@ For an introduction to ITK3 and the specifications, see [Introduction to ITK3 Me
 
 Once ITK3 and either MESH API or MESH Client is in place, consumers can develop ]Send Document specifications](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
 
-**Note:** Currently only the specification for Consultation Summary is available to develop against. An Online Consultation specification will be released in due course.
+**Note:** Currently only the specification for Consultation Summary is available to develop against. Specifications for Online Consultation and Generic Send will be released in due course.
 
 ## Gate 3
 
@@ -47,7 +47,7 @@ Once ITK3 and either MESH API or MESH Client is in place, consumers can develop 
 
 * MESH API or MESH Client 
 * ITK3 compliance 
-* Must be able to meet the [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
+* Must be able to meet the GP Connect prerequisites
 
 You will then be required to get access to the INT environment and a MESH mailbox set up and configured for the Send Document workflow and the ITK3 Test Harness. This is all completed by Platforms Support and all setup information is included in the [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) guide.
 
