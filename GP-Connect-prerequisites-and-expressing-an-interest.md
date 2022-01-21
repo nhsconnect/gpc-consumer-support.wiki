@@ -4,7 +4,7 @@ The GP Connect Direct Care API products have basic interoperability requirements
 
 Before you start developing, read the [GP Connect specifications](http://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers) and the key prerequisites listed below.  
 
-Once you have read the information you will need to submit an expression of interest to the team for approval of your use case. You cannot commence assurance without this.
+Once you have read the information you will need to submit an expression of interest to the team for approval of your use case. You cannot begin assurance without this.
 
 ## Prerequisites
 
