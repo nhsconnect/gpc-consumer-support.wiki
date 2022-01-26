@@ -1,5 +1,3 @@
-**Draft**
-
 For each of the GP Connect products, there is an assurance approach tailored to ensure that the APIs are safe for use by NHS healthcare staff. Click on the links below to find the assurance approach for the products you are developing.
 
   * [Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
@@ -97,24 +95,3 @@ As part of accepting the consumer supplier system, the consumer organisation mus
 * establish their own clinical safety case report and hazard log in readiness for the implementation of GP Connect, making sure any relevant clinical risks and mitigations passed from the supplier have been included 
 
 Read more information on the [clinical risk management standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards).
-
-### Temporary links
-These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
-
-* [Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)
-
-* [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG)-(review-version))
-
-* [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
-
-* [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
-
-  * [Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
-
-  * [Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link to API Catalogue)
-
-  * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
-
-* [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
-
-* [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
