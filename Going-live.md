@@ -1,5 +1,3 @@
-**Draft**
-
 ## End-user clinical safety review of the consumer supplier system
 
 As part of accepting the consumer supplier system, the end-user organisation must comply with clinical risk management standards [DCB0129](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems) and [DCB0160](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems), and assess the system's clinical safety. As part of the obligation to comply with DCB0129 and DCB0160 the end-user organisation should appoint a Clinical Safety Officer who must:
@@ -26,24 +24,3 @@ Once technical conformance has been issued and the relevant clinical safety proc
 If an end-user organisation wishes to extend the scope of its deployment to a new location or organisation, it should contact the GP Connect team.
 
 A supplier wishing to explore further GP Connect use cases must engage from the beginning of the assurance process by contacting the GP Connect team. Once the new use case has been approved by GP Connect there will be an assessment as to whether elements of the SCAL can be reused.
-
-### Temporary links
-These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
-
-* [Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)
-
-* [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG)-(review-version))
-
-* [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
-
-* [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
-
-  * [Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
-
-  * [Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link to API Catalogue)
-
-  * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
-
-* [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
-
-* [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
