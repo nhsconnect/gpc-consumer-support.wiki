@@ -1,5 +1,3 @@
-Draft
-
 <img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP Connect Consumer Assurance process overview NEW HTML APPTS.jpg" alt="Consumer process overview for Access Record: HTML and Appointment Management" class="center"><br>
 
 Assurance for Access Record: HTML and Appointment Management products follows the same process and comprises 4 gates:
@@ -79,24 +77,3 @@ To exit this gate, we require an email statement confirming that testing has tak
 When your SCAL has been approved, NHS Digital's Solutions Assurance team will create and issue a technical conformance certificate that finalises the assurance process.
 
 The technical conformance certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user once a connection agreement has been signed.
-
-### Temporary links
-These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
-
-* [Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)
-
-* [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG)-(review-version))
-
-* [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
-
-* [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
-
-  * [Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
-
-  * [Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link to API Catalogue)
-
-  * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
-
-* [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
-
-* [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
