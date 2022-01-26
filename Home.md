@@ -1,6 +1,6 @@
 # GP Connect Consumer Support Hub
 
-## Welcome to the GP Connect Consumer Support Hub
+### Welcome to the GP Connect Consumer Support Hub
 
 This site is designed to help consumer organisations interested in developing GP Connect products understand the requirements and processes involved.
 You may be a consumer organisation working with an end-user organisation that wants to use GP Connect to support direct patient care or you may be looking to develop GP Connect APIs to secure a place in the healthcare market.
