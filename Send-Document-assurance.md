@@ -1,5 +1,3 @@
-Draft
-
 Assurance for Send Document (Consultation Summary, Online Consultation and Generic Send Document) follows a slightly different process than the other GP Connect products.
 
 <img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/GP%20Connect%20Consumer%20Assurance%20process%20overview%20SEND%20DOCUMENT.png" alt="Consumer process overview for Access Record: HTML and Appointment Management" class="center"><br>
@@ -70,24 +68,3 @@ The purpose of this gate is to be able to interact directly with the receivers o
 When your SCAL has been approved, NHS Digital's Solutions Assurance team will create and issue a Technical Conformance Certificate which finalises the assurance process.
 
 The Technical Conformance Certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user, once a connection agreement has been signed.
-
-### Temporary links
-These links are to help us while we redesign the Consumer Support Hub. They will eventually be deleted and replaced with links in the right-hand navigation.
-
-* [Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)
-
-* [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG)-(review-version))
-
-* [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
-
-* [Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
-
-  * [Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
-
-  * [Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link to API Catalogue)
-
-  * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
-
-* [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
-
-* [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
