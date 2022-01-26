@@ -1,26 +1,17 @@
-**[Home](https://github.com/nhsconnect/gpc-consumer-support/wiki)**
+**[Home (new)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)**
 
-[Information Governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-Governance-(IG))
+[Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG)-(review-version))
 
-[Assurance Process Overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview)
+[Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
 
-[Consumer Onboarding Guide](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Onboarding-Guide)
+[Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)
 
-[SCAL - Supplier Conformance Assessment List](https://github.com/nhsconnect/gpc-consumer-support/wiki/SCAL---Supplier-Conformance-Assessment-List)
+[Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
 
-[Demonstrator](https://orange.testlab.nhs.uk/)
+[Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link to API Catalogue)
 
-[INT Setup Guidance](https://github.com/nhsconnect/gpc-consumer-support/wiki/INT-setup)
+[Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
 
-[Assurance Test Data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Test-Data)
+[Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
-[Clinical Test Data](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Test-Data)
-
-[Clinical Safety and Hazard Log](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log)
-
-[DPIA - Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/wiki/DPIA---Data-Protection-Impact-Assessment)
-
-[Connection Agreement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Connection-Agreement)
-
-[Service Support](https://github.com/nhsconnect/gpc-consumer-support/wiki/Service-Support)
-
+[Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
