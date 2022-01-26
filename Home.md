@@ -1,9 +1,5 @@
 # GP Connect Consumer Support Hub
 
-Welcome to the GP Connect Consumer Support Hub. 
-
-*Draft
-
 ## Welcome to the GP Connect Consumer Support Hub
 
 This site is designed to help consumer organisations interested in developing GP Connect products understand the requirements and processes involved.
