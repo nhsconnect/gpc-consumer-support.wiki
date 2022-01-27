@@ -1,4 +1,4 @@
-**[Home](https://github.com/nhsconnect/gpc-consumer-support/wiki/Home-page)**
+**[Home](https://github.com/nhsconnect/gpc-consumer-support/wiki)**
 
 [Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG))
 
