@@ -24,7 +24,9 @@ Send Document provides a simple and standardised way of updating a patient recor
 ### Appointment Management   
 GP Connect Appointment Management is used to book appointments on behalf of a patient into their registered practice or another care setting. This is useful for services such as NHS 111 and Primary Care Networks.
 
-If you are interested in developing any of our GP Connect products please see the links below to the technical specifications and read the information held on our [GP Connect prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest) page.
+## Next steps
+
+If you are interested in developing any of our GP Connect products please see the links below to the technical specifications and read [GP Connect prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest).
 
 ### GP Connect technical specifications
 Our specification homepage can be found here: [GP Connect specifications for developers - NHS Digital](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
