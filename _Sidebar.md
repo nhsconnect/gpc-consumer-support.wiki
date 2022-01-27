@@ -4,7 +4,7 @@
 
 [Prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
 
-[Assurance process overview – consumer assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview)
+[Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview)
 
 * [Access Record: HTML and Appointment Management assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-and-Appointment-Management-assurance)
 
