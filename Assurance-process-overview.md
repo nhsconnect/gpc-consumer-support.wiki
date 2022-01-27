@@ -26,11 +26,11 @@ The documents below give further information on this requirement:
 * [IG Requirements V4](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0113%2001%20IG%20Requirements%20V4%20-%200%2092%20(1).docx) 
 
 ## Consumer Supplier Test Assurance for achieving Technical Conformance
-This document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (for example, PDS) that you may or may not have in place.
+The [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (for example, PDS) that you may or may not have in place.
 
 The intended audience for this document is the technical development team who would need details of the test tools, test environments, and the test routes for achieving technical conformance.
 
-It's really important at this stage that you familiarise yourself with the [Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Onboarding%20Consumer%20Supplier%20Assurance%20for%20Technical%20Conformance%20v2.1.pdf) and identify which test route to follow. 
+It's really important at this stage that you familiarise yourself with the document and identify which test route to follow. 
 
 ## Path to Live environments
 GP Connect API is an FHIR® based API for communicating with GP IT systems. To help you develop your consumer system, GP Connect has a demonstrator for each capability. There is a maximum of four testing environments that consumers will need to test in to achieve technical conformance. Each gate of the process has a different environment to test different requirements. Further information is included under each gate.
