@@ -10,4 +10,7 @@
 ### IG requirements
 * [IG Requirements (Word)](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0113%2001%20IG%20Requirements%20V4%20-%200%2092%20(1).docx)
 
+### Consumer Supplier Test Assurance for achieving Technical Conformance
+* [Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf)
+
 [Linking demo page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Linking-demo-page)
