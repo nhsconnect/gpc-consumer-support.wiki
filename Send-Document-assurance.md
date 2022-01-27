@@ -35,7 +35,7 @@ ITK3 Messaging Distribution is the term used for a set of generic FHIR messaging
 
 For an introduction to ITK3 and the specifications, see [Introduction to ITK3 Messaging Distribution](https://developer.nhs.uk/apis/itk3messagedistribution-2-9-0/). For further information on the requirements for compliance, contact itkconformance@nhs.net. 
 
-Once ITK3 and either MESH API or MESH Client is in place, consumers can develop ]Send Document specifications](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
+Once ITK3 and either MESH API or MESH Client are in place, consumers can develop [Send Document specifications](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
 
 **Note:** Currently only the specification for Consultation Summary is available to develop against. Specifications for Online Consultation and Generic Send will be released in due course.
 
