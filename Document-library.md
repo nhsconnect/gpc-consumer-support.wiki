@@ -16,5 +16,10 @@
 ### INT set-up guide
 * [INT set-up guide](https://github.com/nhsconnect/gpc-consumer-support/blob/master/INT%20Set%20Up%20Guide%20v2.pdf) (PDF) 
 
+### National Service Desk Discovery Form
+* [National Service Desk Discovery Form](https://github.com/nhsconnect/gpc-consumer-support/blob/master/NHS-Digital-National-Service-Desk-Discovery-Form-v6.0_Published.xlsx) (Excel)
+
+### Incident Support Model
+* [GP Connect Incident Support Model](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Support%20Model%20v1.1.pdf) (PDF)
 
 [Linking demo page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Linking-demo-page)
