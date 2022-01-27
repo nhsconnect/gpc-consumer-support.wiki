@@ -52,6 +52,6 @@ Following the approval of a use case, development work should be started within 
 
 Once your use case has been received, we will respond within 14 calendar days. Subject to approval of the use case, the next steps are:
 
-* The GP Connect team will support you through the assurance process through to go live. A GP Connect service practitioner will discuss the assurance process and artefacts with you to help you understand the requirements.
+* The GP Connect team will support you through the [assurance process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview) through to go live. A GP Connect service practitioner will discuss the assurance process and artefacts with you to help you understand the requirements.
 
 * Development work should be started within 6 months of use case approval. If this date is missed, a review or new submission of the use case will be required. Changes or additional development will also require a review or new use case submission.
