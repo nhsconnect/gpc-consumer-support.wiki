@@ -4,5 +4,8 @@
 ### Data protection impact assessment
 * [Data Protection Impact Assessment - IAR0000767 GP Connect externally facing (PDF)](https://github.com/nhsconnect/gpc-consumer-support/blob/master/Data%20Protection%20Impact%20Assessment%20%20-%20%20IAR0000767%20GP%20Connect%20externally%20facing%201.0.pdf)
 
+### [GP Systems Interface Mechanism Requirements (Word document)](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0110.01%20GP%20Systems%20Interface%20Mechanism%20Requirements%20V1%20-%200.10.docx)
+
+### [IG Requirements (Word document)](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0113%2001%20IG%20Requirements%20V4%20-%200%2092%20(1).docx)
 
 [Linking demo page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Linking-demo-page)
