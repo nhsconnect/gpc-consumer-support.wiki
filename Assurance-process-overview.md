@@ -87,6 +87,8 @@ For the SCAL requirements, there is an associated test patient and test script a
 
 * [Access Record: Access Document](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Document)
 
+* [Access Record/Documents Migrate](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Record-Documents-Migrate)
+
 ### Clinical safety review of the consumer supplier system
 
 As part of accepting the consumer supplier system, the consumer organisation must comply with clinical risk management standards [DCB0129](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems) and [DCB0160](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems), and assess the system's clinical safety. As part of the obligation to comply with DCB0129 and DCB0160, the consumer organisation should appoint a clinical safety officer (CSO) who must:
