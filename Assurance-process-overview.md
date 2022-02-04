@@ -87,7 +87,7 @@ For the SCAL requirements, there is an associated test patient and test script a
 
 * [Access Record: Access Document](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Document)
 
-* [Access Record/Documents Migrate](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Record-Documents-Migrate)
+* [Access Record: Structured/Documents Migrate](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Record-Documents-Migrate)
 
 ### Clinical safety review of the consumer supplier system
 
