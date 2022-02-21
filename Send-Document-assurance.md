@@ -47,7 +47,7 @@ Once ITK3 and either MESH API or MESH Client are in place, consumers can develop
 * ITK3 compliance 
 * Must be able to meet the GP Connect prerequisites
 
-You will then be required to get access to the INT environment and a MESH mailbox set up and configured for the Send Document workflow and the ITK3 Test Harness. This is all completed by Platforms Support and all setup information is included in the [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) guide.
+You will then be required to get access to the INT environment and a MESH mailbox set up and configured for the Send Document workflow and the ITK3 Test Harness. This is all completed by Platforms Support and all setup information is included in the [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.3.pdf) guide.
 
 Once these are in place you will then be able to complete the SCAL and run the required tests to provide evidence to support your SCAL submission. 
 
