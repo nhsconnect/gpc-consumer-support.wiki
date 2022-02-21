@@ -45,7 +45,7 @@ Depending on your PDS/SDS/LDAP status, this gate may not be required. The assura
 
 * successful completion of Gate 2
 * HSCN connection 
-* consumer system topology has been decided to enable INT set up (see [Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process)).
+* consumer system topology has been decided to enable INT set up (see [Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview)).
 * PDS compliance is complete or is available in INT for testing 
 
 The INT environment allows consumers to complete full end-to-end testing of their product and validation of the GP Connect requirements. 
