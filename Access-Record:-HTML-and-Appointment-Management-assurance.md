@@ -20,7 +20,7 @@ Around 70% of the conformance requirements in the SCAL can be met at Gate 1 and 
 
 ### Test scripts 
 
-Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
+Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview) or the SCAL for the test scripts.
 
 ## Gate 2
 
