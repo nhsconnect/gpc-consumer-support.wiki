@@ -22,4 +22,5 @@
 ### Incident Support Model
 * [GP Connect Incident Support Model](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Support%20Model%20v1.1.pdf) (PDF)
 
-[Linking demo page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Linking-demo-page)
+### Specification for Direction
+* [GP Connect Specification for Direction](https://github.com/nhsconnect/gpc-consumer-support/blob/8346c9007ffff9be745a833ed0a56887f43d4c38/GP%20Connect%20Specification%20for%20Direction%20v1.3.pdf) (PDF)
