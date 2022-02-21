@@ -31,5 +31,14 @@ Springfield Care Record is accessed at the following organisations:
 
 Users may work across these services, but when working on behalf of one service the Springfield Care Record populates the ODS Code of the organisation the user is working on behalf of and/or located at in the JWT header to fully comply with the audit requirements of GP Connect, and in turn comply with the GDPR legislation.
 
+**Newly agreed position (November 2021), agreed with NHSX IG, NHSD Caldicott Guardian and Shared Care Record Team:**
+
+To meet the specification for Access Record: HTML, Access Record: Structured and Appointment Management, you must provide the organisation in the JWT header which is reflective of the organisation or service from which the request originates. For example, you may send:
+
+* The legal entity responsible for employing the user at the time they use GP Connect products (cannot be ‘Shared Care Record X’)
+* The legal entity above must not cause surprise or alarm to patient or GP if seen in an audit train (e.g. where the council are providing social care services, the council would likely cause surprise and so a child code for social care should be sent)
+
+**Important:** Shared Care teams that have achieved the former model should not change, and consumers who can meet the more detailed model should continue to do so.
+
 ## DPIA - Data Protection Impact Assessment
 This [Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/blob/master/DPIA%20Direct%20Care%20API%20External.pdf) has been undertaken during the development of the GP Connect service to enable NHS Digital to systematically identify and minimise the privacy and data protection risks of the introduction of this new service. Organisations that use GP Connect and consumers who have developed a system that incorporates GP Connect capabilities should use this document to understand NHS Digital’s and their responsibilities as a controller or processor as part of GP Connect.
