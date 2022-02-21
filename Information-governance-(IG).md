@@ -42,3 +42,10 @@ To meet the specification for Access Record: HTML, Access Record: Structured and
 
 ## DPIA - Data Protection Impact Assessment
 This [Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/blob/master/DPIA%20Direct%20Care%20API%20External.pdf) has been undertaken during the development of the GP Connect service to enable NHS Digital to systematically identify and minimise the privacy and data protection risks of the introduction of this new service. Organisations that use GP Connect and consumers who have developed a system that incorporates GP Connect capabilities should use this document to understand NHS Digital’s and their responsibilities as a controller or processor as part of GP Connect.
+
+The Direction is the legal basis for an NHS Digital service as an instruction from NHS England or the Department of Health and fits with budget. The Direction is a short letter referencing the details contained within a Direction Specification. This Specification is changed to reflect developments as long as these changes are within the permissive envelope established by the Direction. The DPIA is an ICO requirement. It captures the service, data flows, legal basis risks and mitigations among other confidentiality obligations identified by the ICO. The DPIA changes over time as the service develops and context and understanding change. A Direction is fixed until it is replaced. A Direction Specification changes as the service is developed and the DPIA also reflects these developments.
+
+* GP connect direction: [Establishment of systems: digital interoperability platform 2019 - NHS Digital](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/secretary-of-state-directions/establishment-of-systems-digital-interoperability-platform-2019)
+* GP connect specification for the direction 
+
+
