@@ -2,7 +2,7 @@
 * [NHS and social care data: off-shoring and the use of public cloud services](https://github.com/nhsconnect/gpc-consumer-support/blob/master/guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf) (PDF)
 
 ### Data protection impact assessment
-* [Data Protection Impact Assessment - IAR0000767 GP Connect externally facing](https://github.com/nhsconnect/gpc-consumer-support/blob/master/Data%20Protection%20Impact%20Assessment%20%20-%20%20IAR0000767%20GP%20Connect%20externally%20facing%201.0.pdf) (PDF)
+* [Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consumer-support/blob/master/DPIA%20Direct%20Care%20API%20External.pdf) (PDF)
 
 ### GP systems interface mechanism requirements
 * [GP Systems Interface Mechanism Requirements](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0110.01%20GP%20Systems%20Interface%20Mechanism%20Requirements%20V1%20-%200.10.docx) (Word)
