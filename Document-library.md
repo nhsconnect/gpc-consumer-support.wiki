@@ -11,7 +11,7 @@
 * [IG Requirements](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0113%2001%20IG%20Requirements%20V4%20-%200%2092%20(1).docx) (Word)
 
 ### Consumer Supplier Test Assurance for achieving Technical Conformance
-* [Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.2.pdf) (PDF)
+* [Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.3.pdf) (PDF)
 
 ### INT set-up guide
 * [INT set-up guide](https://github.com/nhsconnect/gpc-consumer-support/blob/master/INT%20Set%20Up%20Guide%20v2.pdf) (PDF) 
