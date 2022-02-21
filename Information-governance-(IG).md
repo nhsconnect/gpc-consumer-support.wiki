@@ -46,7 +46,7 @@ This [Data Protection Impact Assessment](https://github.com/nhsconnect/gpc-consu
 The Direction is the legal basis for an NHS Digital service as an instruction from NHS England or the Department of Health and fits with budget. The Direction is a short letter referencing the details contained within a Direction Specification. This Specification is changed to reflect developments as long as these changes are within the permissive envelope established by the Direction. The DPIA is an ICO requirement. It captures the service, data flows, legal basis risks and mitigations among other confidentiality obligations identified by the ICO. The DPIA changes over time as the service develops and context and understanding change. A Direction is fixed until it is replaced. A Direction Specification changes as the service is developed and the DPIA also reflects these developments.
 
 * [GP Connect Direction](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/secretary-of-state-directions/establishment-of-systems-digital-interoperability-platform-2019)
-* [GP Cnnect Specification for the Direction](https://github.com/nhsconnect/gpc-consumer-support/blob/8346c9007ffff9be745a833ed0a56887f43d4c38/GP%20Connect%20Specification%20for%20Direction%20v1.3.pdf
+* [GP Connect Specification for the Direction](https://github.com/nhsconnect/gpc-consumer-support/blob/8346c9007ffff9be745a833ed0a56887f43d4c38/GP%20Connect%20Specification%20for%20Direction%20v1.3.pdf
 ) 
 
 
