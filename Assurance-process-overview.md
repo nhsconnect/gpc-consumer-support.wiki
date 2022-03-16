@@ -97,3 +97,5 @@ As part of accepting the consumer supplier system, the consumer organisation mus
 * establish their own clinical safety case report and hazard log in readiness for the implementation of GP Connect, making sure any relevant clinical risks and mitigations passed from the supplier have been included 
 
 Read more information on the [clinical risk management standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards).
+
+[Clinical safety](https://github.com/nhsconnect/gpc-consumer-support/wiki/Clinical-Safety-Guidance-and-Hazard-Log)
