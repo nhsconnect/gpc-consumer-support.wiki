@@ -12,6 +12,8 @@
 
 * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
 
+* [Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
+
 [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
 [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
