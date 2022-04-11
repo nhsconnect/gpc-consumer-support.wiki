@@ -5,7 +5,7 @@ This page shows you which roles and areas can be accessed at each of the differe
 ## Care home end-users
 
 ### Roles that can access the information
-The following non-clinical roles in CQC-registered care providers have been approved to access reduced view of Access Record: HTML:
+The following non-clinical roles in CQC-registered care providers have been approved to access a reduced view of Access Record: HTML:
 
 * CQC-registered manager
 * deputy home manager/care manager/deputy care manager/senior carer/team leader
