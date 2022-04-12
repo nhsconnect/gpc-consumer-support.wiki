@@ -77,3 +77,7 @@ To exit this gate, we require an email statement confirming that testing has tak
 When your SCAL has been approved, NHS Digital's Solutions Assurance team will create and issue a technical conformance certificate that finalises the assurance process.
 
 The technical conformance certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user once a connection agreement has been signed.
+
+### Information for community and social care consumers
+
+Recent agreements have enabled new care settings to access a reduced view of the patient record via Access Record: HTML. Please see the guidance page for information on the areas in which specific care settings can be accessed and by which roles.  
