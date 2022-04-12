@@ -80,4 +80,4 @@ The technical conformance certificate gives you the approval to deploy your cons
 
 ### Information for community and social care consumers
 
-Recent agreements have enabled new care settings to access a reduced view of the patient record via Access Record: HTML. Please see the [guidance page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view)guidance page for information on the areas in which specific care settings can be accessed and by which roles.  
+Recent agreements have enabled new care settings to access a reduced view of the patient record via Access Record: HTML. Please see the [guidance page](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view) for information on the areas in which specific care settings can be accessed and by which roles.  
