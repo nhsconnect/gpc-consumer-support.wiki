@@ -20,7 +20,7 @@ If consumer suppliers are developing both the full view for nurse access and a l
  
 The following parts of the record are allowed to be made available to authorised end-users:
 
-| **    GP Connect Access Record: HTML Profile   ** | **    Historical period**                            | **    Further detail**                                                                                                                                      |
+|     GP Connect Access Record: HTML Profile    |     Historical period                            |     Further detail                                                                                                                                      |
 |---------------------------------------------------|------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |     Summary                                       |     Last 3 encounters and current key information    |     Covers last 3 encounters, active problems and issues, current medications, current allergies. Free text notes are viewable where these are completed.   |
 |     Allergies and   adverse reactions             |     No historical restriction                        |     Contains free text notes relevant to allergies and adverse reactions.                                                                                   |
