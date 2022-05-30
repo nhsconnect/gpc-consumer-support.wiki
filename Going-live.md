@@ -24,3 +24,5 @@ Once technical conformance has been issued and the relevant clinical safety proc
 If an end-user organisation wishes to extend the scope of its deployment to a new location or organisation, it should contact the GP Connect team.
 
 A supplier wishing to explore further GP Connect use cases must engage from the beginning of the assurance process by contacting the GP Connect team. Once the new use case has been approved by GP Connect there will be an assessment as to whether elements of the SCAL can be reused.
+
+If your GP Connect certificate is due to expire, see [Renewing a GP Connect certificate](https://github.com/nhsconnect/gpc-consumer-support/wiki/Renewing-a-GP-Connect-certificate).
