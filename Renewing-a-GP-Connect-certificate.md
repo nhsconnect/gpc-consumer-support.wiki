@@ -10,7 +10,7 @@ Country: GB
 
 Leave all the other fields blank or as the default.
 
-*The FQDN on your endpoint will have the format: gpc-<ODS Code>.<Domain>.nhs.uk
+*The FQDN on your endpoint will have the format: gpc-\<ODS Code\>.\<Domain\>.nhs.uk
 
 Send the CSR to the DIR Team ([dir@nhs.net](mailto:dir@nhs.net)) along with your party key if you have that.
 
