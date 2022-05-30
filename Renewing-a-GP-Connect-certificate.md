@@ -13,4 +13,4 @@ Leave all the other fields blank or as the default.
 
 Send the CSR to the DIR Team ([dir@nhs.net](mailto:dir@nhs.net)) along with your party key if you have that.
 
-If your old certificate was issued by the NHS Level 1A SubCA, download the new Level 1 SubCA from here: [http://nww.digital.nhs.uk/dir/downloads/pki/](http://nww.digital.nhs.uk/dir/downloads/pki/).
+If your old certificate was issued by the NHS Level 1A SubCA, download the new Level 1C SubCA from here: [http://nww.digital.nhs.uk/dir/downloads/pki/](http://nww.digital.nhs.uk/dir/downloads/pki/).
