@@ -1,5 +1,3 @@
-# DRAFT version 
-
 Create a new certificate signing request (CSR) with the following details:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Common Name (CN): FQDN on your endpoint* (see ‘Issued To’ on your existing cert)
