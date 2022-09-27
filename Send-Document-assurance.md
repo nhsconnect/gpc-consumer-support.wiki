@@ -6,7 +6,7 @@ Assurance for Send Document follows a slightly different process than the other 
 
 Please refer to the [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest) for general requirements. However, for Send Document, there is no requirement to have:  
 
-* An HSCN connection as this is accessible via the internet
+* an HSCN connection as this is accessible via the internet
 * PDS compliance is not required, but consumers must be able to use a method that provides enough information for a patient to be successfully matched
                                                                                                               |
 ## Mesh and ITK3
