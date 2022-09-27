@@ -1,19 +1,14 @@
-Assurance for Send Document (Consultation Summary, Online Consultation and Generic Send Document) follows a slightly different process than the other GP Connect products.
+Assurance for Send Document follows a slightly different process than the other GP Connect products.
 
 <img src="https://github.com/nhsconnect/gpc-consumer-support/blob/master/images/GP%20Connect%20Consumer%20Assurance%20process%20overview%20SEND%20DOCUMENT.png" alt="Consumer process overview for Access Record: HTML and Appointment Management" class="center"><br>
 
 ## Prerequisites
 
-As well as the general [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest), there are specific Send Document prerequisites, which vary depending on whether you are developing Consultation Summary, Online Consultation or Generic Send. Here's a summary:
+Please refer to the [GP Connect prerequisites](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest) for general requirements. However, for Send Document, there is no requirement to have:  
 
-| Requirement          | Consultation Summary                                                                   | Online Consultation                                                                                                               | Generic Send Document                                                                                                             |
-|----------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| HSCN connection      | Not required (implicitly available as clinical system will be using this consultation) | Not required as accessed via the internet                                                                                         | Not required as accessed via the internet                                                                                         |
-| PDS compliance       | Not required (implicitly available as clinical system will be using this consultation) | Not required but consumers must be able to use a method that provides enough information for a patient to be successfully matched | Not required but consumers must be able to use a method that provides enough information for a patient to be successfully matched |
-| Clinical safety      | Required                                                                               | Required                                                                                                                          | Required                                                                                                                          |
-| IG                   | Required                                                                               | Required                                                                                                                          | Required                                                                                                                          |
-| Connection Agreement | Required                                                                               | Required                                                                                                                          | Required                                                                                                                          |
-
+* An HSCN connection as this is accessible via the internet
+* PDS compliance is not required, but consumers must be able to use a method that provides enough information for a patient to be successfully matched
+                                                                                                              |
 ## Mesh and ITK3
 
 ### Consumer guide to achieving technical conformance
