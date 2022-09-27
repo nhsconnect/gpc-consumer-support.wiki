@@ -36,17 +36,7 @@ You can see a draft copy at [Operations - NHS Digital](https://digital.nhs.uk/se
 
 The main purpose of the use case is to help the GP Connect team understand how you plan to use GP Connect APIs and the business issue you are looking to address. 
 
-You should email your use case to the GP Connect team ([gpconnect@nhs.net](mailto:gpconnect@nhs.net)), being sure to include the following information as a minimum:
-
-* Detail the business problem you are intending to solve using GP Connect (for Send Document, include evidence that GPs are already receiving this type of information in another format - for example, fax, letters, and so on)
-
-* Detail which of the products you intend to develop
-
-* Detail how GP Connect will be used in practice to benefit patients and staff
-
-* Detail any end-user organisations you are currently working with
-
-* Provide details of your clinical safety officer and, where available, send your clinical risk management process documentation
+You can submit your use case directly to the GP Connect team by completing a [use case submission form](https://digital.nhs.uk/services/gp-connect/direct-care-apis-use-case-submission-form).
 
 Following the approval of a use case, development work should be started within 6 months of use case approval. If this date is missed, a review or new submission of the use case will be required. Changes or additional development will also require a review or new use case submission.
 
