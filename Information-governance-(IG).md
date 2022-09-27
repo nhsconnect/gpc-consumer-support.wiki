@@ -31,7 +31,7 @@ Springfield Care Record is accessed at the following organisations:
 
 Users may work across these services, but when working on behalf of one service the Springfield Care Record populates the ODS Code of the organisation the user is working on behalf of and/or located at in the JWT header to fully comply with the audit requirements of GP Connect, and in turn comply with the GDPR legislation.
 
-### Newly agreed position (November 2021), agreed with NHSX IG, NHSD Caldicott Guardian and Shared Care Record Team:
+### Newly agreed position (November 2021), agreed with NHS England IG, NHSD Caldicott Guardian and Shared Care Record Team:
 
 To meet the specification for Access Record: HTML, Access Record: Structured and Appointment Management, you must provide the organisation in the JWT header which is reflective of the organisation or service from which the request originates. For example, you may send:
 
