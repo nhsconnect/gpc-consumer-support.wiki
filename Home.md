@@ -21,7 +21,7 @@ Access Record products allow authorised clinicians to access GP patient records.
 * Access Document is a complementary API that lets you retrieve documents from a patient’s registered GP practice. After you've found the relevant document references within Access Record returns, use Access Document to retrieve the documents. All documents can be requested separately.
 
 ### Send Document        
-Send Document provides a simple and standardised way of updating a patient record. It sends a consultation summary in PDF format that may have taken place away from the patient's registered practice. Each message sent using Send Document makes use of the GP Connect Messaging components ITK3 and MESH to deliver the message. 
+Send Document provides a simple and standardised way of updating a patient record. It sends a document for approved use cases, such as Consultation Summaries. Each message sent using Send Document makes use of the GP Connect Messaging components ITK3 and MESH to deliver the message. 
 
 ### Appointment Management   
 GP Connect Appointment Management is used to book appointments on behalf of a patient into their registered practice or another care setting. This is useful for services such as NHS 111 and Primary Care Networks.
