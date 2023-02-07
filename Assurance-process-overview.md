@@ -35,7 +35,7 @@ The intended audience for this document is the technical development team who wo
 It's really important at this stage that you familiarise yourself with the document and identify which test route to follow. 
 
 ## Path to Live environments
-GP Connect API is an FHIR® based API for communicating with GP IT systems. To help you develop your consumer system, GP Connect has a demonstrator for each capability. There is a maximum of four testing environments that consumers will need to test in to achieve technical conformance. Each gate of the process has a different environment to test different requirements. Further information is included under each gate.
+GP Connect API is an FHIR® based API for communicating with GP IT systems. To help you develop your consumer system, GP Connect has a demonstrator for each capability. There is a maximum of three testing environments that consumers will need to test in to achieve technical conformance. Each gate of the process has a different environment to test different requirements. Further information is included under each gate.
 
 For further information, please see [Path to Live environments](https://digital.nhs.uk/services/path-to-live-environments/).
 
