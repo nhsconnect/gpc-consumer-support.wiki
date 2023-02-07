@@ -34,9 +34,9 @@ Once ITK3 and either MESH API or MESH Client are in place, consumers can develop
 
 **Note:** Currently only the specification for Consultation Summary is available to develop against. Specifications for Online Consultation and Generic Send will be released in due course.
 
-## Gate 3
+## Gate 2
 
-**Gate 3 entry criteria:** 
+**Gate 2 entry criteria:** 
 
 * MESH API or MESH Client 
 * ITK3 compliance 
@@ -46,16 +46,16 @@ You will then be required to get access to the INT environment and a MESH mailbo
 
 Once these are in place you will then be able to complete the SCAL and run the required tests to provide evidence to support your SCAL submission. 
 
-Sign-off by NHS Digital subject matter experts (SMEs) will be required before progressing to Gate 4.
+Sign-off by NHS Digital subject matter experts (SMEs) will be required before progressing to Gate 3.
 
 ### Test scripts 
 Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
 
-## Gate 4
+## Gate 3
 
-**Gate 4 entry criteria:** 
+**Gate 3 entry criteria:** 
 
-* Successful completion of Gate 3 
+* Successful completion of Gate 2 
 
 The purpose of this gate is to be able to interact directly with the receivers of the document in an environment that will reflect the live environment. There is no test evidence required for this gate, but an email confirming that end-to-end testing has been successful will be required. 
 
