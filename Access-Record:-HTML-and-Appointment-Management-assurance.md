@@ -27,25 +27,8 @@ Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-con
 **Gate 2 entry criteria:** 
 
 * successful completion of Gate 1
-* consumers who have not previously integrated with spine capabilities (SDS, PDS, LDAP)
-
-The purpose of this gate is to add in the Spine core functionality that makes up the end-to-end GP Connect message. This is done via the OpenTest environment and gives the consumer application access to LDAP, SSP, SDS and PDS messages as well as GP Connect. 
-
-OpenTest is a closed environment accessible only via the VPN token supplied, with predefined endpoints and products. There is no requirement for registration, MPV, DNS registrations or IA client installation to be completed.
-
-Access is requested by contacting the [Platforms support desk](mailto:itoc.supportdesk@nhs.net). You can read more information at [OpenTest environment](https://digital.nhs.uk/services/path-to-live-environments/opentest-environment).
-
-Similar to Gate 1, there are conformance requirements in the SCAL that you need to meet at Gate 2, and you should submit evidence from this environment to support these requirements. We require sign-off by NHS Digital subject matter experts (SMEs) before you can progress to the next gate. 
-
-Depending on your PDS/SDS/LDAP status, this gate may not be required. The assurance team will be able to advise on this.
-
-## Gate 3
-
-**Gate 3 entry criteria:** 
-
-* successful completion of Gate 2
 * HSCN connection 
-* consumer system topology has been decided to enable INT set up (see [Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview)).
+* consumer system topology has been decided to enable INT setup (see [Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview)).
 * PDS compliance is complete or is available in INT for testing 
 
 The INT environment allows consumers to complete full end-to-end testing of their product and validation of the GP Connect requirements. 
@@ -56,16 +39,16 @@ Setup is managed by the NHS Digital Platforms team. Find out more at [Integratio
 
 We also have some guidance notes on [How to get INT set up](https://github.com/nhsconnect/gpc-consumer-support/blob/master/INT%20Set%20Up%20Guide%20v2.pdf). 
 
-Similar to the other gates, there are conformance requirements in the SCAL that you need to meet at Gate 3, and you should submit evidence from this environment to support these requirements. We require sign-off by NHS Digital subject matter experts (SMEs) before you can progress to the next gate.
+Similar to the other gates, there are conformance requirements in the SCAL that you need to meet at Gate 2, and you should submit evidence from this environment to support these requirements. We require sign-off by NHS Digital subject matter experts (SMEs) before you can progress to the next gate.
 
-## Gate 4
+## Gate 3
 
-**Gate 4 entry criteria:**
+**Gate 3 entry criteria:**
 
-* successful completion of Gate 3 
+* successful completion of Gate 2 
 * Solutions Assurance to provide provider test data 
 
-The purpose of Gate 4 is to allow consumers to interact directly with the GP Connect providers in an environment that they have provisioned which reflects the live environment and the validation rules each provider has implemented.
+The purpose of Gate 3 is to allow consumers to interact directly with the GP Connect providers in an environment that they have provisioned which reflects the live environment and the validation rules each provider has implemented.
 
 Testing takes place in the INT environment so there is no additional setup required. Additional test data will be provided by Solutions Assurance to allow for this testing.
 
