@@ -53,7 +53,7 @@ The specification pages below contain important information on consumer topologi
 
 ## Supplier Conformance Assessment List (SCAL)
  
-The SCAL is the document that contains all of the functional and non-functional requirements that need to be met in order to achieve technical conformance. The SCAL is used to onboard many NHS Digital products, so you may already have a working SCAL from another integration.
+The SCAL is the document that contains all of the functional and non-functional requirements that need to be met in order to achieve technical conformance. The SCAL is used to onboard many NHS England products, so you may already have a working SCAL from another integration.
 
 The SCAL is used throughout the whole of the assurance process and certain requirements need to be met at certain Gates. This is identified in the SCAL.
 
