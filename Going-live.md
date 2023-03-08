@@ -10,15 +10,15 @@ Read [more information on the clinical risk management standards](https://digita
 Once technical conformance has been issued and the relevant clinical safety processes are complete, the following steps are required to bring a product into live use:
 
 * Under current COPI regulations, there is no obligation to have a data-sharing agreement in place
-* The consumer supplier or end-user organisation must inform NHS Digital via email of their intention to go live, including:  
+* The consumer supplier or end-user organisation must inform NHS England via email of their intention to go live, including:  
   * a brief use case
   * expected go-live date
   * details of the CCG areas which will be affected
   * ODS codes of the organisations which will be accessing GP Connect via the new product
 * The GP Connect team will request live ASIDs for the ODS codes which will be accessing GP Connect via the new product (turnaround time can be up to 5 working days)
-* The end-user organisation goes live - NHS Digital does not dictate any specific testing at this stage
-* NHS Digital will monitor transactions immediately after go live and if no problems are detected will assume go live is successful - if any issues are observed we will contact the consumer supplier or end-user organisation
-* Use the [National Service Desk Discovery Form](https://github.com/nhsconnect/gpc-consumer-support/blob/master/NHS-Digital-National-Service-Desk-Discovery-Form-v6.0_Published.xlsx) to register the contact and/or local service desk details for organisations that require the ability to log incidents with NHS Digital. Organisations must register separately for each NHS Digital Service that they consume, even if the contact details are the same.
+* The end-user organisation goes live - NHS England does not dictate any specific testing at this stage
+* NHS England will monitor transactions immediately after go live and if no problems are detected will assume go live is successful - if any issues are observed we will contact the consumer supplier or end-user organisation
+* Use the [National Service Desk Discovery Form](https://github.com/nhsconnect/gpc-consumer-support/blob/master/NHS-Digital-National-Service-Desk-Discovery-Form-v6.0_Published.xlsx) to register the contact and/or local service desk details for organisations that require the ability to log incidents with NHS England. Organisations must register separately for each NHS England Service that they consume, even if the contact details are the same.
 * Once live, consumer suppliers should follow the [GP Connect Incident Support Model](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Support%20Model%20v1.1.pdf)
 
 If an end-user organisation wishes to extend the scope of its deployment to a new location or organisation, it should contact the GP Connect team.
