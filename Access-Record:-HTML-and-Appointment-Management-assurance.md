@@ -16,7 +16,7 @@ The aim of this stage is to allow the consumer to integrate their product with t
 
 There is no authentication required for this environment and it is accessible via the internet - [GP Connect demonstrator and developer tools](https://orange.testlab.nhs.uk/).
 
-Around 70% of the conformance requirements in the SCAL can be met at Gate 1 and evidence from this environment will need to be submitted to support these requirements. Sign-off by NHS Digital subject matter experts (SMEs) will be required before you can progress to the next gate.
+Around 70% of the conformance requirements in the SCAL can be met at Gate 1 and evidence from this environment will need to be submitted to support these requirements. Sign-off by NHS England subject matter experts (SMEs) will be required before you can progress to the next gate.
 
 ### Test scripts 
 
@@ -33,13 +33,13 @@ Refer to the links in [assurance overview](https://github.com/nhsconnect/gpc-con
 
 The INT environment allows consumers to complete full end-to-end testing of their product and validation of the GP Connect requirements. 
 
-To enter this environment, consumers need to have a minimum viable product and the setup allows consumers to carry out a full endpoint registration, as it will be in Live. You may already have access to INT from another NHS Digital integration. If this is the case your product can be updated with the relevant GP Connect interactions. 
+To enter this environment, consumers need to have a minimum viable product and the setup allows consumers to carry out a full endpoint registration, as it will be in Live. You may already have access to INT from another NHS England integration. If this is the case your product can be updated with the relevant GP Connect interactions. 
 
-Setup is managed by the NHS Digital Platforms team. Find out more at [Integration environments](https://digital.nhs.uk/services/path-to-live-environments/integration-environment).
+Setup is managed by the NHS England Platforms team. Find out more at [Integration environments](https://digital.nhs.uk/services/path-to-live-environments/integration-environment).
 
 We also have some guidance notes on [How to get INT set up](https://github.com/nhsconnect/gpc-consumer-support/blob/master/INT%20Set%20Up%20Guide%20v2.pdf). 
 
-Similar to the other gates, there are conformance requirements in the SCAL that you need to meet at Gate 2, and you should submit evidence from this environment to support these requirements. We require sign-off by NHS Digital subject matter experts (SMEs) before you can progress to the next gate.
+Similar to the other gates, there are conformance requirements in the SCAL that you need to meet at Gate 2, and you should submit evidence from this environment to support these requirements. We require sign-off by NHS England subject matter experts (SMEs) before you can progress to the next gate.
 
 ## Gate 3
 
@@ -57,7 +57,7 @@ There are unlikely to be any requirements left in the SCAL to meet at this point
 To exit this gate, we require an email statement confirming that testing has taken place with all provider systems in INT and no issues have been found. 
 
 ### Technical conformance
-When your SCAL has been approved, NHS Digital's Solutions Assurance team will create and issue a technical conformance certificate that finalises the assurance process.
+When your SCAL has been approved, NHS England's Solutions Assurance team will create and issue a technical conformance certificate that finalises the assurance process.
 
 The technical conformance certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user once a connection agreement has been signed.
 
