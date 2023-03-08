@@ -1,4 +1,4 @@
-The GP Connect Direct Care API products have basic interoperability requirements so that they can integrate with other NHS Digital APIs.
+The GP Connect Direct Care API products have basic interoperability requirements so that they can integrate with other NHS England APIs.
 
 Before you start developing, read the [GP Connect specifications](http://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers) and the key prerequisites listed below.  
 
@@ -10,7 +10,7 @@ Once you have read the information you will need to submit an expression of inte
 
 * You must have access to the [Health and Social Care Network (HSCN)](https://digital.nhs.uk/services/health-and-social-care-network). The HSCN provides a reliable, efficient, and flexible way for health and care organisations to access and exchange electronic information.
 
-* You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics)-compliant or capable of performing a PDS search via NHS Digital or a third-party provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS number - also known as demographic information. 
+* You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics)-compliant or capable of performing a PDS search via NHS England or a third-party provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS number - also known as demographic information. 
 
 ### Information governance (IG)
 * Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
@@ -28,7 +28,7 @@ NHS and social care organisations can safely locate health and care data, includ
 If you are confident that you can meet the prerequisites, please express an interest with the GP Connect team by submitting a use case.
 
 ### Connection Agreement 
-To complete the assurance process and before going live, the connecting party will be required to sign a Connection Agreement. This agreement outlines the responsibilities, obligations and terms of use for the consumers. The Connection Agreement covers other NHS Digital products, so you may already have signed a copy from another integration. If you have, you will be required to sign again to agree to the GP Connect terms.
+To complete the assurance process and before going live, the connecting party will be required to sign a Connection Agreement. This agreement outlines the responsibilities, obligations and terms of use for the consumers. The Connection Agreement covers other NHS England products, so you may already have signed a copy from another integration. If you have, you will be required to sign again to agree to the GP Connect terms.
 
 You can see a draft copy at [Operations - NHS Digital](https://digital.nhs.uk/services/operations). A bespoke copy will be provided by your assurance lead during the assurance process.
 
