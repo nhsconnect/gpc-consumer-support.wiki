@@ -46,7 +46,7 @@ You will then be required to get access to the INT environment and a MESH mailbo
 
 Once these are in place you will then be able to complete the SCAL and run the required tests to provide evidence to support your SCAL submission. 
 
-Sign-off by NHS Digital subject matter experts (SMEs) will be required before progressing to Gate 3.
+Sign-off by NHS England subject matter experts (SMEs) will be required before progressing to Gate 3.
 
 ### Test scripts 
 Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
@@ -60,6 +60,6 @@ Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-cons
 The purpose of this gate is to be able to interact directly with the receivers of the document in an environment that will reflect the live environment. There is no test evidence required for this gate, but an email confirming that end-to-end testing has been successful will be required. 
 
 ### Technical conformance
-When your SCAL has been approved, NHS Digital's Solutions Assurance team will create and issue a Technical Conformance Certificate which finalises the assurance process.
+When your SCAL has been approved, NHS England's Solutions Assurance team will create and issue a Technical Conformance Certificate which finalises the assurance process.
 
 The Technical Conformance Certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user, once a connection agreement has been signed.
