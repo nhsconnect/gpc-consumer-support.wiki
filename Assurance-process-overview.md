@@ -25,7 +25,7 @@ The documents below give further information on this requirement:
 
 * [GP Systems Interface Mechanism Requirements V1](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0110.01%20GP%20Systems%20Interface%20Mechanism%20Requirements%20V1%20-%200.10.docx)
 
-* [IG Requirements V4](https://github.com/nhsconnect/gpc-consumer-support/blob/master/HSCIC-FNT-TO-TAR-0113%2001%20IG%20Requirements%20V4%20-%200%2092%20(1).docx) 
+* [Information Governance - Digital Care Services (DCS) Capabilities & Standards - Confluence (atlassian.net)](https://gpitbjss.atlassian.net/wiki/spaces/DCSDCS/pages/1391134230/Information+Governance)
 
 ## Consumer Supplier Test Assurance for achieving Technical Conformance
 The [GP Connect Consumer Supplier Test Assurance for achieving Technical Conformance](https://github.com/nhsconnect/gpc-consumer-support/blob/master/GP%20Connect%20Consumer%20Supplier%20Test%20Pathways%20For%20Achieving%20Technical%20Conformance%20v2.3.pdf) document sets out the different assurance requirements you will need to follow based on the GP Connect prerequisites (for example, PDS) that you may or may not have in place.
