@@ -10,7 +10,7 @@ You should follow these steps to report an issue:
 
 3. If the System Supplier Helpdesk cannot resolve or they suspect it is an issue with the GP Connect APIs then the incident should be raised with the National Service Desk (NSD)
 
-## How to contact the National Service Desk 
+### How to contact the National Service Desk 
 
 Email: [ssd.nationalservicedesk@nhs.net](mailto:ssd.nationalservicedesk@nhs.net)
 
