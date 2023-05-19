@@ -16,4 +16,6 @@
 
 [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
+[Reporting a Live Service Incident](https://github.com/nhsconnect/gpc-consumer-support/wiki/Reporting-a-Live-Service-Incident)
+
 [Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
