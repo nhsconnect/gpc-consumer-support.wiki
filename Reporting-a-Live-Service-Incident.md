@@ -24,7 +24,7 @@ Please provide as much information as possible to help the service desk direct y
 
 It is also helpful to provide as much detail on the error that is being received and any error codes or error messages. **Do not** provide patient identifiable data via non-secure NHS email.   
 
-More information on the service support model in contained within GP Connect Incident Support Model
+More information on the service support model in contained within GP Connect Incident Support Model 
 
 ### National Service Status 
 
