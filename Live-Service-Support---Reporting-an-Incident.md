@@ -1,6 +1,6 @@
 The Incident Support Model for GP Connect makes sure that there is a clear route for end users and system suppliers to raise queries or report technical or data issues through to the appropriate place for resolution. 
 
-## Reporting an Issue 
+# Reporting an Issue 
 
 You should follow these steps to report an issue: 
 
