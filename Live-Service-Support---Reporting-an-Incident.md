@@ -24,6 +24,6 @@ It is also helpful to provide as much detail on the error that is being received
 
 More information on the service support model in contained within GP Connect Incident Support Model
 
-## National Service Status 
+### National Service Status 
 
 View the [status of all of our services and sign up for national service updates](https://nww.digital.nhs.uk/servicemanagement/status/)
