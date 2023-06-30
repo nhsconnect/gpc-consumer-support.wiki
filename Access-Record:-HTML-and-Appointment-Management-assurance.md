@@ -37,7 +37,7 @@ To enter this environment, consumers need to have a minimum viable product and t
 
 Setup is managed by the NHS England Platforms team. Find out more at [Integration environments](https://digital.nhs.uk/services/path-to-live-environments/integration-environment).
 
-We also have some guidance notes on [How to get INT set up](https://github.com/nhsconnect/gpc-consumer-support/blob/master/INT%20Set%20Up%20Guide%20v2.pdf). 
+We also have some guidance notes on [how to get INT set up](https://github.com/nhsconnect/gpc-consumer-support/blob/master/INT%20Set%20Up%20Guide%20v3.pdf)
 
 Similar to the other gates, there are conformance requirements in the SCAL that you need to meet at Gate 2, and you should submit evidence from this environment to support these requirements. We require sign-off by NHS England subject matter experts (SMEs) before you can progress to the next gate.
 
