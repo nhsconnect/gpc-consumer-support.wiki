@@ -31,7 +31,7 @@ GP Connect Appointment Management is used to book appointments on behalf of a pa
 If you are interested in developing any of our GP Connect products please see the links below to the technical specifications and read [GP Connect prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest).
 
 ### GP Connect technical specifications
-Our specification homepage can be found here: [GP Connect specifications for developers - NHS Digital](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
+Our specification homepage can be found here: [GP Connect specifications for developers - NHS England](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
 
 For product-specific pages:
 
