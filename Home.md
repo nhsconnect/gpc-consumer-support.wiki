@@ -43,4 +43,4 @@ For product-specific pages:
 
 * [Appointment Management](https://developer.nhs.uk/apis/gpconnect-1-2-7/appointments.html)
 
-**Note:** You are advised not to develop against specifications that are marked as beta until they are baselined and published. If you choose to develop ahead of this, you do so at your own risk.
+**Note:** Any specification marked as 'beta' may be subject to change until initial implementations are proven in Live deployments. 
