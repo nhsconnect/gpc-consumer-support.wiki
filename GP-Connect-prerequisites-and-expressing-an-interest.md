@@ -23,7 +23,7 @@ NHS and social care organisations can safely locate health and care data, includ
 * GP Connect products can only be used to support direct patient care of NHS-funded patients, and the care must be clinically led (that is, patient-facing services are not currently supported).
 
 ### Clinical safety
-* Your organisation must have a clinical safety officer (CSO) and be compliant with [DCB0129 and DCB0160 standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards) under the Health and Social Care Act 2021. For more information on clinical risk management standards, please visit the [NHS Digital Clinical Safety Team page](https://digital.nhs.uk/services/clinical-safety). Compliance with DCB0129 and DCB0160 is mandatory under the Health and Social care Act 2012.
+* Your organisation must have a clinical safety officer (CSO) and be compliant with [DCB0129 and DCB0160 standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards) under the Health and Social Care Act 2021. For more information on clinical risk management standards, please visit the [NHS England Clinical Safety Team page](https://digital.nhs.uk/services/clinical-safety). Compliance with DCB0129 and DCB0160 is mandatory under the Health and Social care Act 2012.
 
 If you are confident that you can meet the prerequisites, please express an interest with the GP Connect team by submitting a use case.
 
