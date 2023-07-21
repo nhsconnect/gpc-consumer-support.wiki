@@ -30,7 +30,7 @@ If you are confident that you can meet the prerequisites, please express an inte
 ### Connection Agreement 
 To complete the assurance process and before going live, the connecting party will be required to sign a Connection Agreement. This agreement outlines the responsibilities, obligations and terms of use for the consumers. The Connection Agreement covers other NHS England products, so you may already have signed a copy from another integration. If you have, you will be required to sign again to agree to the GP Connect terms.
 
-You can see a draft copy at [Operations - NHS Digital](https://digital.nhs.uk/services/operations). A bespoke copy will be provided by your assurance lead during the assurance process.
+You can see a draft copy at [Operations - NHS England](https://digital.nhs.uk/services/operations). A bespoke copy will be provided by your assurance lead during the assurance process.
 
 ## Expressing an interest
 
