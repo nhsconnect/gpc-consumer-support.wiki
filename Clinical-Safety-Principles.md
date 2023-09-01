@@ -4,7 +4,7 @@ Clinical safety is about promoting and helping to embed clinically safer working
 The development of the GP Connect specification is supported by a team of clinicians at NHS Digital. The clinicians are responsible for decision-making relating to requirements that have a clinical safety impact. A clinical safety officer oversees all the development of GP Connect products and maintains a hazard log through direct engagement and regular hazard workshops. Hazard workshops will include clinicians from outside of the GP Connect team, wherever possible, to provide a wider perspective on the assessment of clinical safety of the products.
 
 ## Who is responsible for the clinical safety of consumer systems?
-The assurance and assessment of clinical risk in the development of consuming systems are outside the remit of NHS Digital. Therefore:
+The assurance and assessment of clinical risk in the development of consuming systems are outside the remit of NHS England. Therefore:
 
 * all consuming systems **MUST** nominate a clinical safety officer
 * this person **MUST** be a suitably qualified and experienced clinician
