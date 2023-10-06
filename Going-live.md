@@ -9,7 +9,6 @@ Read [more information on the clinical risk management standards](https://digita
 
 Once technical conformance has been issued and the relevant clinical safety processes are complete, the following steps are required to bring a product into live use:
 
-* Under current COPI regulations, there is no obligation to have a data-sharing agreement in place
 * The consumer supplier or end-user organisation must inform NHS England via email of their intention to go live, including:  
   * a brief use case
   * expected go-live date
