@@ -12,6 +12,8 @@ Once you have read the information you will need to submit an expression of inte
 
 * You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics)-compliant or capable of performing a PDS search via NHS England or a third-party provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS number - also known as demographic information. 
 
+* From May 2023 it will now be mandatory that all User Interfaces are compliant with 'AA' standard of the WCAG2.1 guidelines. You will be asked to confirm this as part of the assurance process. There is further information in the [NHS Service Manual](https://service-manual.nhs.uk/). 
+
 ### Information governance (IG)
 * Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
 NHS and social care organisations can safely locate health and care data, including confidential patient information, in the public cloud. This includes solutions that make use of data offshoring. The [NHS and social care data: off-shoring and the use of public cloud services](https://github.com/nhsconnect/gpc-consumer-support/blob/master/guidance_on_nhs_and_social_care_use_of_public_cloud_services1.pdf) guide explains the safeguards that must be put in place to do so, including considerations about where the data can be located. 
