@@ -59,7 +59,7 @@ To exit this gate, we require an email statement confirming that testing has tak
 ### Technical conformance
 When your SCAL has been approved, NHS England's Solutions Assurance team will create and issue a technical conformance certificate that finalises the assurance process.
 
-The technical conformance certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user once a connection agreement has been signed.
+The technical conformance certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user once a Connection Agreement and National Data Sharing Arrangement has been signed.
 
 ### Information for community and social care consumers
 
