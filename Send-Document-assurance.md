@@ -62,4 +62,4 @@ The purpose of this gate is to be able to interact directly with the receivers o
 ### Technical conformance
 When your SCAL has been approved, NHS England's Solutions Assurance team will create and issue a Technical Conformance Certificate which finalises the assurance process.
 
-The Technical Conformance Certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user, once a connection agreement has been signed.
+The Technical Conformance Certificate gives you the approval to deploy your consumer product into Live in conjunction with your end-user, once a Connection Agreement and National Data Sharing Arrangement has been signed.
