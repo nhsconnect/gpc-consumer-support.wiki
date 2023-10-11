@@ -8,7 +8,7 @@ End User organisations will be required to have a current standards met Data Sec
 
 End user organisations can sign up through the [NDSA sign up portal](https://apply.ndsp.gpconnect.nhs.uk/)
 
-There is some step-by-step guidance on how to sign – LINK TO GUIDANCE DOCUMENT 
+There is some step-by-step guidance on how to sign – 
 
 Consumer Suppliers are required to ensure their end users have signed as part of the onboarding process.
 
