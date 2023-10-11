@@ -14,7 +14,7 @@ Once technical conformance has been issued and the relevant clinical safety proc
   * expected go-live date
   * details of the CCG areas which will be affected
   * ODS codes of the organisations which will be accessing GP Connect via the new product
-* End User Organisation(s) need to sign the National Data Sharing Arrangement 
+* End User Organisation(s) need to [Sign up to National Data Sharing](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement)
 * The GP Connect team will request live ASIDs for the ODS codes which will be accessing GP Connect via the new product (turnaround time can be up to 5 working days)
 * The end-user organisation goes live - NHS England does not dictate any specific testing at this stage
 * NHS England will monitor transactions immediately after go live and if no problems are detected will assume go live is successful - if any issues are observed we will contact the consumer supplier or end-user organisation
