@@ -14,6 +14,8 @@
 
 * [Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
+[Completing the Data Sharing Arrangement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement)
+
 [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
 
 [Reporting a Live Service Incident](https://github.com/nhsconnect/gpc-consumer-support/wiki/Reporting-a-Live-Service-Incident)
