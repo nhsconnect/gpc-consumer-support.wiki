@@ -14,6 +14,8 @@
 
 * [Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
+[Developing a restricted Access Record: HTML view](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view)
+
 [Completing the Data Sharing Arrangement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement)
 
 [Going live](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live)
