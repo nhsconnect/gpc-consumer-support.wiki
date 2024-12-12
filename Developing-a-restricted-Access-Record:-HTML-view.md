@@ -2,9 +2,9 @@ Some consumer suppliers may be able to develop a restricted view of the Access R
 
 This page shows you which roles and areas can be accessed at each of the different care settings. 
 
-## Care home end-users
+## 1. Care home end-users
 
-### Roles that can access the information
+### Roles that can access the information:
 The following non-clinical roles in CQC-registered care providers have been approved to access a reduced view of Access Record: HTML:
 
 * CQC-registered manager
@@ -26,4 +26,21 @@ The following parts of the record are allowed to be made available to authorised
 |     Allergies and   adverse reactions             |     No historical restriction                        |     Contains free text notes relevant to allergies and adverse reactions.                                                                                   |
 |     Medications                                   |     No historical restriction                        |     There may be very historical free text notes relating to prescribing.                                                                                   |
 |     Immunisations                                 |     No historical restriction                        |     Contains free text notes relevant to immunisations.                                                                                                     |
+
+## 2. Optometry end-users
+
+### Roles that can access the information:
+
+Dispensing and contact lens opticians have been approved to have access to a tailored and restricted view of the clinical record via GP Connect Access Record: HTML.
+
+## Access Record: HTML sections that can be accessed
+
+|     GP Connect Access Record: HTML Profile     |     Historical period                                                                     |
+|------------------------------------------------|-------------------------------------------------------------------------------------------|
+|     Summary                                    |     Last 3 encounters and current key information                                         |
+|     Allergies and adverse reactions            |     No historical restriction                                                             |
+|     Medications                                |     No historical restriction                                                             |
+|     Referrals                                  |     5 years                                                                               |
+|     Immunisations                              |     5 years (will be changed to no restrictions following 17/5/23 committee meeting)      |
+
 
