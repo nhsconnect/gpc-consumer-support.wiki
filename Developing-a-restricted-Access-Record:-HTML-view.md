@@ -12,7 +12,7 @@ The following non-clinical roles in CQC-registered care providers have been appr
 * pharmacist/pharmacy technician
 * social worker
 
-Nurses working within care homes can access the *full* record.
+Nurses working within care homes can access the **full** record.
 
 If consumer suppliers are developing both the full view for nurse access and a limited view for non-clinical users, they must ensure appropriate role-based access controls are applied such that only appropriate users are able to access the right level of information. This will need to be evidenced as part of the assurance process.
 
