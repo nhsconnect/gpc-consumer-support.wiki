@@ -48,4 +48,5 @@ The Direction is the legal basis for an NHS England service as an instruction fr
 * [GP Connect Direction](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/secretary-of-state-directions/establishment-of-systems-digital-interoperability-platform-2019)
 * [GP Connect Specification for the Direction](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/secretary-of-state-directions/establishment-of-systems-digital-interoperability-platform-2019) 
 
-
+## Medical Examiners Use Case
+The Medical Examiners Use Case is the use of GP Connect to enable healthcare providers to comply with their obligations under the Access to Health Records Act 1990, which requires them to provide medical examiners with medical records relating to deceased individuals for the purposes of reviewing a death pursuant to the Coroners and Justice Act 2009.
