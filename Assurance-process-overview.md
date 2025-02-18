@@ -6,7 +6,7 @@ For each of the GP Connect products, there is an assurance approach tailored to 
 
   * [Send Document assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Send-Document-assurance)
 
-  * [Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (External link)
+  * [Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-document-fhir) (External link)
 
 Prior to starting any of the assurance processes or development of the products, it is essential that you read and understand the following information.
 
