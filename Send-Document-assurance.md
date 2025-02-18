@@ -49,7 +49,7 @@ Once these are in place you will then be able to complete the SCAL and run the r
 Sign-off by NHS England subject matter experts (SMEs) will be required before progressing to Gate 3.
 
 ### Test scripts 
-Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview-%E2%80%93-Consumer-Assurance-Process) or the SCAL for the test scripts.
+Refer to the link in [assurance overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-Process-Overview) or the SCAL for the test scripts.
 
 ## Gate 3
 
