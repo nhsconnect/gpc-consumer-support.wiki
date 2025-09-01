@@ -12,7 +12,7 @@ Once you have read the information you will need to submit an expression of inte
 
 * You must be [Personal Demographics Service (PDS)](https://digital.nhs.uk/Demographics)-compliant or capable of performing a PDS search via NHS England or a third-party provider. PDS is the national electronic database of NHS patient details such as name, address, date of birth and NHS number - also known as demographic information. 
 
-* From May 2023 it will now be mandatory that all User Interfaces are compliant with 'AA' standard of the WCAG2.1 guidelines. You will be asked to confirm this as part of the assurance process. There is further information in the [NHS Service Manual](https://service-manual.nhs.uk/) and on the [NHSE Standards for web products](https://digital.nhs.uk/about-nhs-digital/standards-for-web-products) guidance. 
+* From May 2023 it will now be mandatory that all User Interfaces are compliant with 'AA' standard of the WCAG2.2 guidelines. You will be asked to confirm this as part of the assurance process. There is further information in the [NHS Service Manual](https://service-manual.nhs.uk/) and on the [NHSE Standards for web products](https://digital.nhs.uk/about-nhs-digital/standards-for-web-products) guidance. 
 
 ### Information governance (IG)
 * Data should be stored or processed within the UK. If not, you may have to undergo a risk assessment to ensure the appropriate controls are in place.
