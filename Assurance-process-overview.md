@@ -45,8 +45,6 @@ The specification pages below contain important information on consumer topologi
 
 * [Access Record: HTML – System topologies](https://developer.nhs.uk/apis/gpconnect-0-7-3/integration_system_topologies.html) 
 
-* [Appointment Management – System topologies](https://developer.nhs.uk/apis/gpconnect-1-2-4/integration_system_topologies.html)
-
 * [Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html) 
 
 > **Note:** GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.
@@ -74,8 +72,6 @@ A copy of the SCAL and further guidance on how to complete it will be provided b
 For the SCAL requirements, there is an associated test patient and test script accompanied with a test ID which then can be referenced from the test scripts below:
 
 * [Access Record: HTML](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-HTML)
-
-* [Appointment Management](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Appointments) 
 
 * [Access Record: Structured (Medications and Allergies)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Structured)
 
