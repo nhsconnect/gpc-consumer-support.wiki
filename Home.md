@@ -23,9 +23,6 @@ Access Record products allow authorised clinicians to access GP patient records.
 ### Send Document        
 Send Document provides a simple and standardised way of updating a patient record. It sends a document for approved use cases, such as Consultation Summaries. Each message sent using Send Document makes use of the GP Connect Messaging components ITK3 and MESH to deliver the message. 
 
-### Appointment Management   
-GP Connect Appointment Management is used to book appointments on behalf of a patient into their registered practice or another care setting. This is useful for services such as NHS 111 and Primary Care Networks.
-
 ## Next steps
 
 If you are interested in developing any of our GP Connect products please see the links below to the technical specifications and read [GP Connect prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-Prerequisites-and-expressing-an-interest).
@@ -40,7 +37,5 @@ For product-specific pages:
 * [Access Record: Structured](https://developer.nhs.uk/apis/gpconnect-1-5-0)
 
 * [Send Document](https://developer.nhs.uk/apis/gpconnect-messaging-1-3/senddocument.html)
-
-* [Appointment Management](https://developer.nhs.uk/apis/gpconnect-1-2-7/appointments.html)
 
 **Note:** Any specification marked as 'beta' may be subject to change until initial implementations are proven in Live deployments. 
