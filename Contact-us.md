@@ -1,4 +1,4 @@
 <img src="https://raw.githubusercontent.com/nhsconnect/gpc-consumer-support/4e100a707b4a11daa6747a170b2549dac70c4e68/images/mail.svg" width="30" height="30"> 
 
-Email us at: [gpconnect@nhs.net](mailto:gpconnect@nhs.net)
+Email us at: [gpconnect@nhs.net](mailto:england.gpconnect@nhs.net)
 
