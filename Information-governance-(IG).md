@@ -1,4 +1,4 @@
-In order to meet the specification for Access Record: HTML, Access Record: Structured and Appointment Management, you must provide the organisation in the JWT header which is reflective of the organisation or service from which the request originates. For example, you may send:
+In order to meet the specification for Access Record: HTML and Access Record: Structured you must provide the organisation in the JWT header which is reflective of the organisation or service from which the request originates. For example, you may send:
 
 a) the physical location where the user is logged in
 
@@ -33,7 +33,7 @@ Users may work across these services, but when working on behalf of one service 
 
 ### Newly agreed position (November 2021), agreed with NHS England IG, NHSD Caldicott Guardian and Shared Care Record Team:
 
-To meet the specification for Access Record: HTML, Access Record: Structured and Appointment Management, you must provide the organisation in the JWT header which is reflective of the organisation or service from which the request originates. For example, you may send:
+To meet the specification for Access Record: HTML and Access Record: Structured you must provide the organisation in the JWT header which is reflective of the organisation or service from which the request originates. For example, you may send:
 
 * The legal entity responsible for employing the user at the time they use GP Connect products (cannot be ‘Shared Care Record X’)
 * The legal entity above must not cause surprise or alarm to patient or GP if seen in an audit train (for example, where the council are providing social care services, the council would likely cause surprise and so a child code for social care should be sent)
