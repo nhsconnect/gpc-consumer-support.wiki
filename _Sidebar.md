@@ -2,7 +2,7 @@
 
 [1. Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
 
-[1b. Information governance (IG)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG))
+* [1b. Information governance - Further Information](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG))
 
 [Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview)
 
