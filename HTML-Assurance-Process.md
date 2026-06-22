@@ -96,8 +96,9 @@ Progression to the next gate requires sign-off by NHS England SMEs.
 
 For requirements with associated test cases, scripts can be found below: (They will also be detailed in your Digital Onboarding Service application).
 
-[HTML Test Scripts](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-HTML)
-[Spine Integration Test Scripts](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Spine-Integration)
+-[HTML Test Scripts](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-HTML)
+
+-[Spine Integration Test Scripts](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Spine-Integration)
 
 # Gate 2
 
@@ -110,7 +111,9 @@ For requirements with associated test cases, scripts can be found below: (They w
 
 ## Environment Overview
 
-The [Integration environment](https://digital.nhs.uk/services/path-to-live-environments/integration-environment allows full end-to-end testing and validation of GP Connect requirements.
+The Integration environment allows full end-to-end testing and validation of GP Connect requirements.
+
+Instructions on how to establish a connection in the Integration environment can be found here: [Integration environment Set-up Instructions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Integration-Environment-Set%E2%80%90up-Guidance)
 
 Following registration and ASID creation:
 
