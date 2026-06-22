@@ -1,4 +1,4 @@
-**[1. Introduction](https://github.com/nhsconnect/gpc-consumer-support/wiki)**
+**[Home](https://github.com/nhsconnect/gpc-consumer-support/wiki)**
 
 [2. Prerequisites and expressing an interest](https://github.com/nhsconnect/gpc-consumer-support/wiki/GP-Connect-prerequisites-and-expressing-an-interest)
 
