@@ -14,11 +14,14 @@ You should follow these steps to report an issue:
 
 ### How to contact the National Service Desk 
 
-Email: [ssd.nationalservicedesk@nhs.net](mailto:ssd.nationalservicedesk@nhs.net)
+You can raise a case via the NHS National IT Customer Support Portal [Customer Service Portal - Customer Support](https://www.support.digitalservices.nhs.uk/csm)
 
-Telephone: 0300 303 5035
+Alternatively:
 
-Alternatively, you can log the incident yourself using the [service portal](https://nhsdigitallive.service-now.com/csm) - if you don't have a log-in, use the phone number above to set up an account. 
+* Email: [ssd.nationalservicedesk@nhs.net](mailto:ssd.nationalservicedesk@nhs.net)
+
+* Telephone: 0300 303 5035
+
 
 Please provide as much information as possible to help the service desk direct your enquiry including the name of the supplier, the product that is experiencing the issue and the impact of the issue. 
 
