@@ -4,13 +4,11 @@
 
 * [1b. Information governance - Further Information](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG))
 
-[Assurance process overview](https://github.com/nhsconnect/gpc-consumer-support/wiki/Assurance-process-overview)
+[HTML Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/HTML-Assurance-Process)
 
-* [Access Record: HTML assurance](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-HTML-assurance)
+[Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
-* [Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
-
-* [Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
+[Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
 [Developing a restricted Access Record: HTML view](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view)
 
