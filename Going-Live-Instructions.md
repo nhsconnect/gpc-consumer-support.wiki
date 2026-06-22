@@ -1,8 +1,8 @@
 # Going Live Instructions
 
-# End-User Clinical Safety Review of the Consumer Supplier System
+## End-User Clinical Safety Review of the Consumer Supplier System
 
-As part of accepting the consumer supplier system, the end-user organisation must comply with clinical risk management standards **DCB0129** and **DCB0160**, and assess the system's clinical safety.
+As part of accepting the consumer supplier system, the end-user organisation must comply with clinical risk management standards [DCB0129](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems) and [DCB0160](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems), and assess the system's clinical safety.
 
 As part of the obligation to comply with DCB0129 and DCB0160, the end-user organisation should appoint a **Clinical Safety Officer (CSO)** who must:
 
@@ -11,7 +11,7 @@ As part of the obligation to comply with DCB0129 and DCB0160, the end-user organ
 - Establish their own clinical safety case report and hazard log in readiness for GP Connect implementation.
 - Ensure any relevant clinical risks and mitigations passed from the supplier are included in the local safety documentation.
 
-For further information, refer to the Clinical Risk Management Standards documentation.
+For further information, refer to the Clinical Risk Management Standards documentation - [more information on the clinical risk management standards](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-standards).
 
 ---
 
@@ -47,9 +47,11 @@ Provide the following details to your onboarding lead:
 | Third-Party Supplier ODS Code (if different) | `<ODS Code>` |
 | Test App ID (used during assurance) | `<Test App ID>` |
 
-### Authentication Details Required
+### Authentication Details Required. 
 
-Please confirm whether you are using one of the following options.
+[Application-restricted RESTful APIs - signed JWT authentication - NHS England Digital](https://digital.nhs.uk/developer/guides-and-documentation/security-and-authorisation/application-restricted-restful-apis-signed-jwt-authentication#step-3-register-your-public-key-with-us)
+
+Please confirm which option (A or B) you would like to proceed with and provide the relevant information:
 
 #### Option A – Self-Hosting
 
@@ -68,17 +70,6 @@ Provide:
 <Public Key>
 ```
 
-Reference:
-
-**Application-restricted RESTful APIs – Signed JWT Authentication**
-
-Delete the option that does not apply:
-
-```text
-A – Self-Hosting <JWKS Endpoint URL>
-
-B – APIM Hosting <KID> & <Public Key>
-```
 
 ### Completion
 
@@ -92,9 +83,7 @@ The consumer supplier or end-user organisation must notify NHS England by email 
 
 ### Required Information
 
-1. Chosen topology:
-
-   https://developer.nhs.uk/apis/gpconnect-0-7-4/integration_system_topologies.html
+1. Chosen [Topology](https://webarchive.nationalarchives.gov.uk/ukgwa/20240628210803/https://developer.nhs.uk/apis/gpconnect-0-7-4/integration_system_topologies.html)
 
 2. Expected go-live date.
 
@@ -104,7 +93,7 @@ The consumer supplier or end-user organisation must notify NHS England by email 
 
 ## Step 3 – National Data Sharing Agreement (NDSA)
 
-All end-user organisations must have signed the **National Data Sharing Agreement (NDSA)** before requesting live access.
+All end-user organisations must have signed the [Sign up to National Data Sharing](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement) before requesting live access.
 
 It is the responsibility of the consumer supplier to ensure this has been completed before requesting live endpoints.
 
@@ -187,12 +176,8 @@ proxy.national.ncrs.nhs.uk
 
 # National Service Desk Registration
 
-Use the National Service Desk Discovery Form to register:
+You must register to enable access to the NHS National IT Customer Support Portal [Customer Service Portal - Customer Support](https://www.support.digitalservices.nhs.uk/csm)
 
-- Organisation contact details, and/or
-- Local service desk details.
-
-This registration is required for organisations that need the ability to log incidents with NHS England.
 
 > Organisations must register separately for each NHS England service they consume, even if the same contact details are used.
 
@@ -200,7 +185,7 @@ This registration is required for organisations that need the ability to log inc
 
 # Incident Reporting
 
-Once live, consumer suppliers should follow the GP Connect Incident Reporting Process.
+Once live, consumer suppliers should follow the [GP Connect Incident Reporting process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Reporting-a-Live-Service-Incident)
 
 ---
 
@@ -230,4 +215,4 @@ Once the proposed use case has been approved:
 
 If your GP Connect certificate is approaching expiry, refer to the guidance for:
 
-**Renewing a GP Connect Certificate**
+[Renewing a GP Connect certificate](https://github.com/nhsconnect/gpc-consumer-support/wiki/Renewing-a-GP-Connect-certificate).
