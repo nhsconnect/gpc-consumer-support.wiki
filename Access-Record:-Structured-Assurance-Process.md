@@ -1,5 +1,8 @@
 # Access Record: Structured Assurance Process 
 
+**Please note this process is not yet live - please refer back to your Onboarding Lead for the current 'as-is' process**. 
+
+
 [API Overview Page: Access Record Structured](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir)
 
 <img width="940" height="604" alt="image" src="https://github.com/user-attachments/assets/d559a65a-0aaf-4034-850b-ab208cf0f04a" />
