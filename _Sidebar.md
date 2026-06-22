@@ -12,10 +12,12 @@
 
 [4. Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
-[5. Going Live - Next steps](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live-%E2%80%90-Next-steps)
+[5. Inegration Environment Set-up Instructions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Integration-Environment-Set%E2%80%90up-Guidance)
 
-[6. Completing the Data Sharing Arrangement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement)
+[6. Going Live - Next steps](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live-%E2%80%90-Next-steps)
 
-[7. Reporting a Live Service Incident](https://github.com/nhsconnect/gpc-consumer-support/wiki/Reporting-a-Live-Service-Incident)
+[7. Completing the Data Sharing Arrangement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement)
 
-[8. Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
+[8. Reporting a Live Service Incident](https://github.com/nhsconnect/gpc-consumer-support/wiki/Reporting-a-Live-Service-Incident)
+
+[9. Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
