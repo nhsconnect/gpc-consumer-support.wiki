@@ -44,11 +44,11 @@ Read more about [clinical safety and the hazard log](https://github.com/nhsconne
 ### Consumer Topologies
 As you develop your consumer supplier system it is important to consider how your consumer system will interact with GP Connect. The specification pages below contain important information on consumer topologies and explain which organisations need ASIDs and party keys. Please review this information before you develop your product.
 
-•	[Access Record: HTML – System topologies](https://developer.nhs.uk/apis/gpconnect-0-7-3/integration_system_topologies.html)
+* [Access Record: HTML - System Topologies](https://webarchive.nationalarchives.gov.uk/ukgwa/20240628210803/https://developer.nhs.uk/apis/gpconnect-0-7-4/integration_system_topologies.html)
 
-•	[Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html)
+* [Access Record: Structured – System topologies](https://gpc-structured-1-5-0.netlify.app/integration_system_topologies.html)
 
-Note: GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.
+> **Note: GP Connect consumer supplier systems must have a unique ASID per organisation using the consumer system. Where GP Connect consumer applications are hosted or provisioned by another organisation, the ASID sent in the Ssp-From header and the requesting_organization resource sent in the JWT must reflect the organisation from where the request originated, rather than the hosting organisation.**
 
 
 ### Connection Agreement 
