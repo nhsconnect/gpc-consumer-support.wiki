@@ -1,5 +1,7 @@
 # Access Record: Structured Assurance Process 
 
+[API Overview Page: Access Record Structured](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir)
+
 <img width="940" height="604" alt="image" src="https://github.com/user-attachments/assets/d559a65a-0aaf-4034-850b-ab208cf0f04a" />
 
 # Digital Onboarding Service (DOS)
@@ -71,18 +73,27 @@ Once your onboarding lead has granted access to the GP Connect APIs, the relevan
 
 ## Gate 1 Submission Requirements
 
-| Section | Sub-Section | Gate 1 Submission Requirement |
-|----------|-------------|------------------------|
-| **Check Your Eligibility** | Product Details | Complete in full prior to Gate 1 submission. |
-| **Check Your Eligibility** | Organisation Details | Complete in full prior to Gate 1 submission. |
-| **Shared Sections** | Declare Data Security and Information Security | Aim to submit for Gate 1 (not mandatory for Gate 1 review, but suppliers are advised to complete at the earliest opportunity). |
-| **Shared Sections** | Implement a Clinical Risk Management Process | Aim to submit for Gate 1 (not mandatory for Gate 1 review, but suppliers are advised to complete at the earliest opportunity). |
-| **Shared Sections** | Register for Service and Incident Management | Aim to submit for Gate 1 (not mandatory for Gate 1 review, but suppliers are advised to complete at the earliest opportunity). |
-| **Shared Sections** | Declare Your Medical Device Status | Aim to submit for Gate 1 (not mandatory for Gate 1 review, but suppliers are advised to complete at the earliest opportunity). |
-| **Shared Sections** | Demonstrate Your Product Meets the Core Conformance Criteria | Aim to submit for Gate 1 (not mandatory for Gate 1 review, but suppliers are advised to complete at the earliest opportunity). |
-| **Shared Sections** | Approved Connection Agreement | Submit for Gate 3 review. The Onboarding Lead will request the Connection Agreement. |
-| **Complete API Assurance** | GP Connect – Access Record Structured: Core Mandatory<br>Demonstrate technical conformance for the GPC Access Record: HTML – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 submission. |
-| **Complete API Assurance** | GP Connect – Spine<br>Demonstrate technical conformance for the GPC Spine Integration (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 submission. |
+| Section | Sub-section | Gate 1 Submission Requirements | Notes |
+|----------|------------|-------------------|------------------|
+| Check your eligibility | Product details | Complete in full prior to Gate 1 |  |
+| Check your eligibility | Organisation details | Complete in full prior to Gate 1 |  |
+| Shared sections | Declare Data Security and Information Security | Aim to submit (not mandatory for Gate 1 review, but advised to complete as early as possible) |  |
+| Shared sections | Implement a clinical risk management process | Aim to submit (not mandatory for Gate 1 review, but advised to complete as early as possible) |  |
+| Shared sections | Register for service and incident management | Aim to submit (not mandatory for Gate 1 review, but advised to complete as early as possible) |  |
+| Shared sections | Declare your medical device status | Aim to submit (not mandatory for Gate 1 review, but advised to complete as early as possible) |  |
+| Shared sections | Demonstrate your product meets the core conformance criteria | Aim to submit (not mandatory for Gate 1 review, but advised to complete as early as possible) |  |
+| Shared sections | Approved Connection Agreement | Onboarding Lead will request the connection agreement | |
+| Complete API assurance | **GP Connect – Spine Integration** Demonstrate technical conformance for the GPC Spine Integration (Gate 1 – Internet Facing Environment) |Complete in full for Gate 1 Submission |  |
+| Complete API assurance | **GP Connect – Access Record Structured: Core Mandatory** Demonstrate technical conformance for the GPC Access Record: Structured: Core Mandatory – FHIR API (Gate 1 – Internet Facing Environment)  | Complete in full for Gate 1 Submission |
+| Complete API assurance | **GP Connect – Access Record Structured: Medications** Demonstrate technical conformance for the GPC Access Record: Structured: Medications – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Medications|
+| Complete API assurance | **GP Connect – Access Record Structured: Allergies** Demonstrate technical conformance for the GPC Access Record: Structured: Allergies – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Allergies|
+| Complete API assurance | **GP Connect – Access Record Structured: Investigations** Demonstrate technical conformance for the GPC Access Record: Structured: Investigations – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Investigations|
+| Complete API assurance | **GP Connect – Access Record Structured: Uncategorised** Demonstrate technical conformance for the GPC Access Record: Structured: Uncategorised – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Uncategorised|
+| Complete API assurance | **GP Connect – Access Record Structured: Immunisations** Demonstrate technical conformance for the GPC Access Record: Structured: Immunisations – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Immunisations|
+| Complete API assurance | **GP Connect – Access Record Structured: Problems** Demonstrate technical conformance for the GPC Access Record: Structured: Problems – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Problems|
+| Complete API assurance | **GP Connect – Access Record Structured: Consultations/Encounters** Demonstrate technical conformance for the GPC Access Record: Structured: Consultations/Encounters – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Consultations/Encounters|
+| Complete API assurance | **GP Connect – Access Record Structured: Diary Entries** Demonstrate technical conformance for the GPC Access Record: Structured: Diary Entries – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Diary Entries|
+| Complete API assurance | **GP Connect – Access Record Structured: Referrals** Demonstrate technical conformance for the GPC Access Record: Structured: Referrals – FHIR API (Gate 1 – Internet Facing Environment) | Complete in full for Gate 1 Submission | Only applicable if implementing Referrals
 
 Approximately **70% of conformance requirements** can be met during Gate 1. Evidence from this environment must be submitted to support those requirements.
 
@@ -140,14 +151,21 @@ Navigate to:
 
 ## Gate 2 Submission Requirements
 
+| Section | Sub-section | Gate 2 Submission Requirements | Notes |
+|----------|------------|-------------------|------------------|
+| Complete API assurance | **GP Connect – Spine Integration** Demonstrate technical conformance for the GPC Spine Integration (Gate 2 – Integration Environment) |Complete in full for Gate 2 Submission |  |
+| Complete API assurance | **GP Connect – Access Record Structured: Core Mandatory** Demonstrate technical conformance for the GPC Access Record: Structured: Core Mandatory – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission |
+| Complete API assurance | **GP Connect – Access Record Structured: Medications** Demonstrate technical conformance for the GPC Access Record: Structured: Medications – FHIR API (Gate 2 – Integration Environment) | Complete in full for Gate 2 Submission | Only applicable if implementing Medications|
+| Complete API assurance | **GP Connect – Access Record Structured: Allergies** Demonstrate technical conformance for the GPC Access Record: Structured: Allergies – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Allergies|
+| Complete API assurance | **GP Connect – Access Record Structured: Investigations** Demonstrate technical conformance for the GPC Access Record: Structured: Investigations – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Investigations|
+| Complete API assurance | **GP Connect – Access Record Structured: Uncategorised** Demonstrate technical conformance for the GPC Access Record: Structured: Uncategorised – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Uncategorised|
+| Complete API assurance | **GP Connect – Access Record Structured: Immunisations** Demonstrate technical conformance for the GPC Access Record: Structured: Immunisations – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Immunisations|
+| Complete API assurance | **GP Connect – Access Record Structured: Problems** Demonstrate technical conformance for the GPC Access Record: Structured: Problems – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Problems|
+| Complete API assurance | **GP Connect – Access Record Structured: Consultations/Encounters** Demonstrate technical conformance for the GPC Access Record: Structured: Consultations/Encounters – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Consultations/Encounters|
+| Complete API assurance | **GP Connect – Access Record Structured: Diary Entries** Demonstrate technical conformance for the GPC Access Record: Structured: Diary Entries – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Diary Entries|
+| Complete API assurance | **GP Connect – Access Record Structured: Referrals** Demonstrate technical conformance for the GPC Access Record: Structured: Referrals – FHIR API (Gate 2 – Integration Environment)  | Complete in full for Gate 2 Submission | Only applicable if implementing Referrals
 
-| Section | Sub-Section | Gate 2 Submission Requirement |
-|----------|-------------|------------------------|
-| **Complete API Assurance** | GP Connect – HTML<br>Demonstrate technical conformance for the GPC Access Record: HTML – FHIR API (Gate 2 – Integration Environment) | Complete in full for Gate 2 submission following approval of Gate 1. Integration environment access is required to perform testing. |
-| **Complete API Assurance** | GP Connect – Spine<br>Demonstrate technical conformance for the GPC Spine Integration (Gate 2 – Integration Environment) | Complete in full for Gate 2 submission following approval of Gate 1. Integration environment access is required to perform testing. |
 
-- Complete in full following Gate 1 approval.
-- Integration environment access required.
 
 ---
 
