@@ -4,7 +4,7 @@
 
 * [1b. Information governance - Further Information](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG))
 
-[2. HTML Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/HTML-Assurance-Process)
+[2. Access Record: HTML Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/HTML-Assurance-Process)
 
 * [2b - Developing a restricted access HTML view](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view)
 
