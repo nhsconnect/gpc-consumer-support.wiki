@@ -19,7 +19,7 @@ Once technical conformance has been issued and the relevant clinical safety proc
 
 ## Step 1 – Request Access to the Spine Directory Service (SDS) FHIR API
 
-The consumer supplier must request access to the SDS FHIR API via the Developer Hub.
+You must request access to the SDS FHIR API via the Developer Hub.
 
 ### Create a Production Application
 
