@@ -4,18 +4,18 @@
 
 * [1b. Information governance - Further Information](https://github.com/nhsconnect/gpc-consumer-support/wiki/Information-governance-(IG))
 
-[HTML Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/HTML-Assurance-Process)
+[2. HTML Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/HTML-Assurance-Process)
 
-[Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
+* [2b - Developing a restricted access HTML view](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view)
 
-[Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
+[3. Access Record: Structured assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
-[Developing a restricted Access Record: HTML view](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view)
+[4. Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
-[Completing the Data Sharing Arrangement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement)
+[5. Going Live - Next steps](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live-%E2%80%90-Next-steps)
 
-[Going Live - Next steps](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live-%E2%80%90-Next-steps)
+[6. Completing the Data Sharing Arrangement](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement)
 
-[Reporting a Live Service Incident](https://github.com/nhsconnect/gpc-consumer-support/wiki/Reporting-a-Live-Service-Incident)
+[7. Reporting a Live Service Incident](https://github.com/nhsconnect/gpc-consumer-support/wiki/Reporting-a-Live-Service-Incident)
 
-[Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
+[8. Contact us](https://github.com/nhsconnect/gpc-consumer-support/wiki/Contact-Us)
