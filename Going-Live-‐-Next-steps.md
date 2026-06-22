@@ -194,7 +194,7 @@ If an end-user organisation wishes to extend its deployment to:
 - A new location, or
 - A new organisation,
 
-the organisation should contact the GP Connect Team.
+the organisation should contact the GP Connect Team at england.gpconnectonboarding@nhs.net
 
 ---
 
