@@ -8,7 +8,7 @@
 
 * [2b - Developing a restricted access HTML view](https://github.com/nhsconnect/gpc-consumer-support/wiki/Developing-a-restricted-Access-Record:-HTML-view)
 
-[3. Access Record: Structured Assurance Process](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
+[3. Access Record: Structured Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-Structured-Assurance-Process)
 
 [4. Access Document Assurance Process](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
