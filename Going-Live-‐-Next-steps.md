@@ -93,7 +93,7 @@ The consumer supplier or end-user organisation must notify NHS England by email 
 
 All end-user organisations must have signed the [Sign up to National Data Sharing](https://github.com/nhsconnect/gpc-consumer-support/wiki/Completing-the-National-Data-Sharing-Arrangement) before requesting live access.
 
-It is the responsibility of the consumer supplier to ensure this has been completed before requesting live endpoints.
+It is the responsibility of you, as the consumer supplier, to ensure this has been completed by your end-user organisations before you request live endpoints.
 
 ---
 
