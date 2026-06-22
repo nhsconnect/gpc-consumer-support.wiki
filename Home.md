@@ -18,7 +18,7 @@ Access Record products allow authorised clinicians to access GP patient records.
 
 * Access Record: Structured provides access to a patient’s record in a machine-readable, structured, and coded format. Structured data allows the consuming system to import and process patient data provided that it's only used for direct care, and where the system meets the specified GP Connect consumer requirements, including information governance and clinical safety standards.
 
-* Access Document is a complementary API that lets you retrieve documents from a patient’s registered GP practice. After you've found the relevant document references within Access Record returns, use Access Document to retrieve the documents. All documents can be requested separately.
+* Access Document allows retrieval of unstructured documents from a patient’s GP practice record. Unstructured documents are usually clinical documents received from various health and care settings and held by a patient's registered GP practice.
 
 
 ## Next steps
@@ -27,12 +27,5 @@ If you are interested in developing any of our GP Connect products please see th
 
 ### GP Connect technical specifications
 Our specification homepage can be found here: [GP Connect specifications for developers](https://digital.nhs.uk/services/gp-connect/gp-connect-specifications-for-developers).
-
-For product-specific pages:
-
-* [Access Record: HTML](https://developer.nhs.uk/apis/gpconnect-0-7-3/accessrecord.html)
-
-* [Access Record: Structured](https://developer.nhs.uk/apis/gpconnect-1-5-0)
-
 
 **Note:** Any specification marked as 'beta' may be subject to change until initial implementations are proven in Live deployments. 
