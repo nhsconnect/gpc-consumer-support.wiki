@@ -10,7 +10,14 @@ Onboarding to GP Connect is performed via the [Digital Onboarding Service](https
 
 There are a few generic DOS guides available which cover creating an account, managing your application and amending users which can be found here: [Digital assurance user guides - NHS England Digital](https://digital.nhs.uk/developer/assurance/digital-assurance-for-apis-and-services/user-guides).
 
-Once your application has successfully been set up (instructions in Gate 1 below) you will see several different sections that you will need to complete. Towards the bottom of the page, you will find the API-specific sections. Each requirement will detail what evidence you are required to submit. Several requirements will also have a test case referenced which you will need complete using the relevant test patients and test environments before uploading the supporting evidence. Each gate of assurance will be subject to a review and sign-off by our Technical Assurance team and any relevant subject matter experts (SMEs) before you can progress to the next gate. 
+Once your application has successfully been set up (instructions in Gate 1 below) you will see several different sections that you will need to complete. 
+
+To commence the assurance process you will first need to submit the following sections: 
+* Product Details
+* Organisation Details
+
+Towards the bottom of the page, you will find the API-specific sections which will become available once your Onboarding Lead has approved the two sections mentioned above. Each requirement will detail what evidence you are required to submit. Several requirements will also have a test case referenced which you will need complete using the relevant test patients and test environments before uploading the supporting evidence. Each gate of assurance will be subject to a review and sign-off by our Technical Assurance team and any relevant subject matter experts (SMEs) before you can progress to the next gate. 
+
 
 > **Review SLA:** Each submission is subject to a 10-working-day review SLA. This may increase during periods of high submission volume.
 
@@ -70,6 +77,8 @@ You will be redirected to the Products section.
 ### 4. Complete Assurance Sections
 
 Once your onboarding lead has granted access to the GP Connect APIs, the relevant assurance sections will become available.
+
+> Please note, for Access Record: Structured, there will be a 'Structured: Core Mandatory' section to complete in addition to the individual sections for the area's of the Structured record you are looking to develop (e.g medications, allergies etc). 
 
 ## Gate 1 Submission Requirements
 
