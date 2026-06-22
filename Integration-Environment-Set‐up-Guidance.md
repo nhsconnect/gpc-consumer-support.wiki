@@ -1,4 +1,4 @@
-# GP Connect – Integration Environment Setup Instructions
+# GP Connect – Integration Environment Set-up Guidance
 
 Details on the Integration environment can be found here:
 
@@ -19,27 +19,27 @@ However, not all steps in the above guide apply to GP Connect. This document pro
 
 Register your messaging product with Spine using the MPV registration form - https://digital.nhs.uk/services/path-to-live-environments/path-to-live-forms/manufacturer-product-version-registration-request
 
-## Complete the Form as Follows
+Complete the Form as Follows:
 
-### Section 1: Your Details
+## Section 1: Your Details
 
 - Name
 - Organisation
 - Telephone Number
 - Email Address
 
-### Section 2: Environments
+## Section 2: Environments
 
 - Select **Integration**
 
-### Section 3: New MPV Details
+## Section 3: New MPV Details
 
 - Manufacturing/Deployer Organisation
 - Manufacturer/Developer Organisation ODS Code
 - Product Name
 - Version Name
 
-### Sections 4 & 5: Message Sets
+## Sections 4 & 5: Message Sets
 
 Select the message sets applicable to the GP Connect capability being assured.
 
@@ -97,7 +97,7 @@ Provide a certificate request with:
 
 ---
 
-# Creating a CSR File
+### Creating a CSR File
 
 Before generating a Certificate Signing Request (CSR):
 
@@ -110,7 +110,7 @@ https://digital.nhs.uk/services/path-to-live-environments/integration-environmen
 
 ---
 
-## 1. Open Command Prompt
+#### 1. Open Command Prompt
 
 Open Command Prompt and navigate to the desired folder:
 
@@ -122,7 +122,7 @@ cd C:\Users\johnsmith\Desktop
 
 ---
 
-## 2. Generate the CSR and Private Key
+#### 2. Generate the CSR and Private Key
 
 Replace `<FQDN>` with your domain name:
 
@@ -148,7 +148,7 @@ writing new private key to 'client.ncrs.nhs.uk.key'
 
 ---
 
-## 3. Complete the Certificate Request Details
+#### 3. Complete the Certificate Request Details
 
 You will be prompted for certificate information.
 
@@ -164,7 +164,7 @@ Common Name (e.g. server FQDN or YOUR name) []: <FQDN>
 Email Address []:
 ```
 
-### Important
+#### Important
 
 For **Common Name**, enter the FQDN that the certificate will be issued for:
 
@@ -175,7 +175,7 @@ client.ncrs.nhs.uk
 
 ---
 
-## 4. Leave Additional Attributes Blank
+#### 4. Leave Additional Attributes Blank
 
 Press Enter when prompted:
 
@@ -187,14 +187,14 @@ An optional company name []:
 
 ---
 
-## Output Files
+#### Output Files
 
 | File | Description |
 |--------|------------|
 | `<FQDN>.csr` | CSR file to submit with registration forms |
 | `<FQDN>.key` | Private key (keep secure) |
 
-### Example
+#### Example
 
 ```text
 client.ncrs.nhs.uk.csr
@@ -219,7 +219,7 @@ Provide:
 - Manufacturer Product
 - Manufacturer Product Version
 
-### Note
+#### Note
 
 For INT testing, the recipient ODS code can be:
 
@@ -268,7 +268,7 @@ In addition to ASN requirements, allow access to:
 
 ---
 
-# Installing Root CA and Sub CA Certificates
+## Installing Root CA and Sub CA Certificates
 
 To establish trust with the Integration environment:
 
@@ -278,7 +278,7 @@ To establish trust with the Integration environment:
 4. Rename the extension from `.txt` to `.der`.
 5. Import into the local certificate store.
 
-## Certificate Store Locations
+### Certificate Store Locations
 
 | Certificate | Store |
 |------------|--------|
@@ -289,9 +289,9 @@ To establish trust with the Integration environment:
 
 ---
 
-# Creating a PKCS#12 (.pkcs12) or PFX (.pfx) Certificate Bundle
+## Creating a PKCS#12 (.pkcs12) or PFX (.pfx) Certificate Bundle
 
-## Required Files
+#### Required Files
 
 You will need:
 
@@ -304,9 +304,9 @@ You will need:
 
 ---
 
-## Step 1 – Create the Certificate Chain File
+### Step 1 – Create the Certificate Chain File
 
-### Option A – Text Editor
+#### Option A – Text Editor
 
 Combine certificates in the following order:
 
@@ -320,7 +320,7 @@ Save as:
 my_cert_chain.txt
 ```
 
-### Option B – Command Line
+#### Option B – Command Line
 
 ```bash
 cat end_point_certificate.crt subCA.crt rootCA.crt > my_cert_chain.txt
@@ -328,7 +328,7 @@ cat end_point_certificate.crt subCA.crt rootCA.crt > my_cert_chain.txt
 
 ---
 
-## Step 2 – Create the PKCS#12 or PFX File
+### Step 2 – Create the PKCS#12 or PFX File
 
 Using OpenSSL and:
 
@@ -337,7 +337,7 @@ Using OpenSSL and:
 
 You will be prompted to create an export password.
 
-### Create a PKCS#12 File
+#### Create a PKCS#12 File
 
 ```bash
 openssl pkcs12 -export -inkey private_key.txt -in my_cert_chain.txt -out my_pkcs12.pkcs12
@@ -349,7 +349,7 @@ Output:
 my_pkcs12.pkcs12
 ```
 
-### Create a PFX File
+#### Create a PFX File
 
 ```bash
 openssl pkcs12 -export -inkey private_key.txt -in my_cert_chain.txt -out my_pfx.pfx
@@ -361,7 +361,7 @@ Output:
 my_pfx.pfx
 ```
 
-## Output Files
+#### Output Files
 
 | File | Description |
 |--------|------------|
