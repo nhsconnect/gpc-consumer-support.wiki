@@ -12,7 +12,7 @@
 
 [4. Access Document assurance](https://digital.nhs.uk/developer/api-catalogue/gp-connect-access-record-structured-fhir) (external link)
 
-[5. Inegration Environment Set-up Instructions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Integration-Environment-Set%E2%80%90up-Guidance)
+[5. Integration Environment Set-up Instructions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Integration-Environment-Set%E2%80%90up-Guidance)
 
 [6. Going Live - Next steps](https://github.com/nhsconnect/gpc-consumer-support/wiki/Going-Live-%E2%80%90-Next-steps)
 
