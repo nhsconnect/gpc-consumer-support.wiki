@@ -1,5 +1,3 @@
-# Going Live Instructions
-
 ## End-User Clinical Safety Review of the Consumer Supplier System
 
 As part of accepting the consumer supplier system, the end-user organisation must comply with clinical risk management standards [DCB0129](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems) and [DCB0160](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems), and assess the system's clinical safety.
