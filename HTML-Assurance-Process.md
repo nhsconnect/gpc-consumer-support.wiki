@@ -171,7 +171,26 @@ Navigate to:
 
 Gate 3 allows consumers to interact directly with GP Connect providers in provider-provisioned environments that closely reflect live production environments. Testing continues within the INT environment and no additional environment setup is required.
 
-Additional test data will be supplied by your onboarding lead.
+## Provider Test Data:
+
+### TPP - Test Data
+
+| NHS Number     | Patient Name        | Date of Birth | GP ODS Code | Notes                                                         |
+|----------------|---------------------|--------------|------------------------|---------------------------------------------------------------|
+| 944 450 0764   | Ms Orpha Gracie     | 13-Aug-56    | J82132                 | Test Patient has a Revised Mobile Number                      |
+| 945 006 3869   | Mr Yi Yeh           | 24-Jan-06    | J82132                 | Configured for 0.7.3                                           |
+| 945 005 6234   | Ms Adelle Gregor    | 03-Jul-10    | J82132                 | This patient has not consented to share out her data.        |
+
+
+### EMIS - Test Data
+
+ NHS Number     | Patient Name        | Date of Birth | GP ODS Code | Notes                                                         |
+|----------------|---------------------|--------------|------------------------|---------------------------------------------------------------|
+|  TBC | TBC  | TBC  | TBC               | TBC                     |
+| TBC | TBC          | TBC   | TBC               | TBC                                         |
+|  TBC | TBC    | TBC  | TBC             | TBC       |
+
+
 
 ## Gate 3 Submission Requirements
 
