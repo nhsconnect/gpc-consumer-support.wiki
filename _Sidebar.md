@@ -10,7 +10,7 @@
 
 [3. Access Record: Structured Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Record:-Structured-Assurance-Process)
 
-[4. Access Document Assurance Process]
+[4. Access Document Assurance Process](https://github.com/nhsconnect/gpc-consumer-support/wiki/Access-Document-Assurance-Process)
 
 [5. Integration Environment Set-up Instructions](https://github.com/nhsconnect/gpc-consumer-support/wiki/Integration-Environment-Set%E2%80%90up-Guidance)
 
