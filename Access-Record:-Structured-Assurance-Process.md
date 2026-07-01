@@ -115,9 +115,7 @@ Progression to the next gate requires sign-off by NHS England SMEs.
 
 For requirements with associated test cases, scripts can be found below: (They will also be detailed in your Digital Onboarding Service application).
 
--[Access Record: Structured (Medications and Allergies)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Structured)
-
--[Access Record: Structured (Full Record)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Record-Structured-(extended))
+-[Access Record: Structured (Full Record)](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Access-Record-Structured-extended)
 
 -[Spine Integration Test Scripts](https://github.com/nhsconnect/gpc-consumer-support/wiki/Consumer-Test-Scripts-Spine-Integration)
 
