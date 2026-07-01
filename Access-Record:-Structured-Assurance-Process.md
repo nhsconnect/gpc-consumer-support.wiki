@@ -215,7 +215,7 @@ Gate 3 allows consumers to interact directly with GP Connect providers in provid
 | Section | Sub-Section | Gate 3 Submission Requirement |
 |----------|-------------|------------------------|
 | **Shared Sections** | Approved Connection Agreement | Submit for Gate 3 review. The Onboarding Lead will request the Connection Agreement for you. |
-| **Complete API Assurance** | GP Connect – HTML<br>Demonstrate technical conformance for the GPC Access Record: HTML – FHIR API (Gate 3 – Provider Environment) | Complete in full for Gate 3 submission following approval of Gate 2. Integration environment access is required to perform testing. |
+| **Complete API Assurance** | **GP Connect – Access Record Structured: Core Mandatory**  Demonstrate technical conformance for the GPC Access Record: Structured: Core Mandatory– FHIR API (Gate 3 – Provider Environment) | Complete in full for Gate 3 submission following approval of Gate 2. Integration environment access is required to perform testing. |
 
 
 You should also ensure that all remaining sections within:
